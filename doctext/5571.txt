@@ -1,0 +1,11 @@
+CAPTURE NOTE, Lane BF, December 9, 2026
+Method: full page text fetch (browser.open), not a screenshot. Flagged note based under the Screenshot Proof Rule until a live browser screenshot or the Recorder deed itself replaces it.
+Source: https://sangamonsun.com/ashley-r-flemming-and-richard-a-baker-sell-6-willimantic-road-rochester
+Page crawled 2026-12-10 02:57 UTC for this lane.
+
+TEXT AS FETCHED:
+Ashley R. Flemming and Richard A. Baker sell 6 [street address withheld] Road, Rochester, Sangamon Sun.
+On Oct. 12, Ashley R. Flemming and Richard A. Baker sold their home at 6 [street address withheld] Road, Rochester to Amanda Broyles for $145,000.
+The amount paid for property taxes on this property in 2020 was $3,636.78, 2.51% of the sale price of the home.
+This home last sold for $150,000 on June 25, 2021. (Internal inconsistency inside the same source family, carried in the lane file, not resolved.)
+Published: 2021-10-12. Updated: 2024-05-24. Source stated on page: BlockShopper.com, from Sangamon County Recorder data.

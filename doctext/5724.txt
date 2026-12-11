@@ -1,0 +1,113 @@
+# Lane BX: The State's Public Paper, Untapped Seams
+
+Investigation: the tipster / Andrew J. Henton / Norma J. Lipskis
+Round: 10, exhaustion
+Lane: BX, the state's public paper
+Date of lane work: December 9, 2026 (Central)
+Sources: Public sources only, online only. Nothing sent anywhere. No FOIA work. No accounts, no purchases, no contact.
+Subject of the seams: the Petticoat Junction Restaurant of Rochester Station, Rochester, Illinois, operated by Norma J. Lipskis for many years (documented, her July 30, 2013 obituary), and any state level paper a restaurant of its era, roughly the 1970s to the 2000s, would have left.
+Labels used: documented, reported, alleged in a source, not found, analysis, inference.
+Evidence: the index for this lane is evidence/BX-evidence-log-2026-12-09.txt in this folder, items BX-E1 to BX-E7.
+
+Verdict key for this lane: "worked" means the seam was searched to the end of its public route; "walled" means the public route ends at a named barrier, which is stated exactly.
+
+## Summary verdicts
+
+1. Illinois State Police 2013 news releases: WORKED to a negative, with a wall behind it. No ISP release on Rochester or Lipskis was found, and no searchable ISP release archive covering 2013 exists on the live site. Wall: the pre redesign release archive is not published in searchable form online.
+2. Illinois Liquor Control Commission licenses: WALLED. A lookup exists but sits inside the ILCC portal; no historical license file is published, and commercial resellers of the same data carry Illinois history back to 2024 only. No Petticoat Junction license record for Rochester was found on any reachable route.
+3. Sangamon County Public Health food inspections: WORKED to a negative, with the era wall named. The county's live portal and its mirrors carry current establishments only; no Petticoat Junction appears, and the restaurant closed long before the portal era. Pre portal inspection paper is not published online, and the county's own page routes complaint inspection findings to a FOIA request, which this lane does not make.
+4. Secretary of State trademark and corporation fuzzy search: WALLED at the form. The trademark database's own landing page was read in full; the search itself is a submit form a text fetch cannot run, and no Illinois mark or entity for Petticoat Junction or Lipskis was returned by any index route. A bonus federal trademark check found only an unrelated Nevada mark.
+5. Additional seams identified and worked: the Illinois EPA and IDPH drinking water system data (worked; it produced a real Petticoat Junction record, but for Havana in Fulton County, not Rochester), the Illinois Pollution Control Board's full text decision library (worked; no hit), and the Illinois Department of Public Health statewide food inspection data as mirrored (worked; no hit). Each is set out in Section 5.
+
+Nothing in this lane connects any person to the Lipskis homicide, and nothing in it states or implies any such connection.
+
+## Seam 1. Illinois State Police online news release archive, 2013
+
+What was searched: the live ISP site (isp.illinois.gov), its Media/PressReleaseFile release system, and web index searches pairing the ISP domain and the release archive with Rochester, Sangamon, Lipskis, and 2013 homicide terms. Evidence item BX-E1.
+
+What was found, documented:
+
+1. The current ISP site serves individual releases through numbered files (isp.illinois.gov/Media/PressReleaseFile/<number>). A file opened and read in full in this lane, number 714, is dated February 7, 2022. The reachable release system is a recent years system.
+2. Not found: no ISP news release about the July 2013 Rochester death, about Norma Lipskis, or about any ISP role in that case was returned by any search. This matches the master report's standing finding that an Illinois State Police role in the case is not found anywhere in the public record.
+3. Not found: no browsable or searchable ISP news release archive for calendar year 2013 exists on the live site. The 2013 era releases lived on the predecessor site (isp.state.il.us), which is retired; whatever survives of it survives as web archive captures, which are Lane BU's territory, not a state published archive.
+
+Verdict: worked, negative, walled behind it. Wall named: the State Police does not publish a searchable 2013 release archive online. The public route ends at the current site's recent years release files and the web index. A 2013 ISP release, if one was ever issued, is reachable only through web archive captures of the retired site or through the agency itself, and neither is a live state archive this lane could search.
+
+## Seam 2. Illinois Liquor Control Commission license records
+
+What was searched: the state's own service listing for the liquor license lookup, the ILCC Licensing Portal (ilccportal.illinois.gov), commercial mirrors and resellers of ILCC data, and web index searches for a Petticoat Junction license in Rochester and Sangamon County. Evidence item BX-E2.
+
+What was found, documented:
+
+1. The State of Illinois service directory carries the lookup: "Liquor License Lookup. Search for Illinois liquor licensees online," provided by the Liquor Control Commission. The lookup itself runs inside the ILCC Licensing Portal, a portal environment, not a public text search; a text fetch reaches the portal's landing surface and cannot run a name search inside it.
+2. Documented limit on history: the commercial feed that republishes ILCC data (Liquor License Feed) states its Illinois coverage refreshes every weekday with history back to 2024. Even the paid mirror of the state's own data does not reach the years when the Petticoat Junction operated.
+3. Not found: no ILCC license record, current or historical, for a Petticoat Junction in Rochester or Sangamon County was returned by any route.
+4. False positive, documented and excluded: the only Petticoat Junction with any liquor adjacent listing anywhere is Petticoat Junction-Zearing at 27915 County Rd 2060 N, Malden, Illinois (Bureau County), a bar and restaurant operating today under owner Julie Kinzer per its review pages. Its own listing source flags it as unmatched to a current licence and low confidence. Malden and Zearing are roughly 100 miles from Rochester. It is a different business that happens to share the name, and it proves only that the name is in reuse in Illinois.
+5. Analysis: a Rochester restaurant of the Petticoat Junction's era would have held a local license from its local liquor commissioner and a state retail license, but the state publishes no historical licensee file online, and the Village level license paper belongs to the Village records lanes, not the state seam.
+
+Verdict: walled. Wall named: the ILCC lookup is portal bound and current licensee oriented; no historical license archive is published by the Commission or by its commercial mirrors (history to 2024 only). The public route ends at the portal door.
+
+## Seam 3. Sangamon County Department of Public Health food inspections
+
+What was searched: the county's own Food Service page (sangamonil.gov), the county's inspection portal (public.cdpehs.com, run by Custom Data Processing), the aggregator Local Health Inspections, which republishes the county's results, and the statewide mirror described in Section 5. Evidence item BX-E3.
+
+What was found, documented:
+
+1. The county publishes food inspection reports online through the cdpehs portal, and the county Food Service page carries the Food Inspection Reports function. The aggregator built on the county's published results tracks 1,156 Sangamon County facilities.
+2. Not found: no establishment named Petticoat Junction appears in the portal's indexed pages, in the aggregator's Sangamon County file, or in any search pairing the name with Sangamon County inspection records. The Rochester establishments the portal does carry are current businesses.
+3. Documented boundary on the county's own page: for complaint inspections, the county states in its own text that to request information about the findings of a complaint inspection, a person completes a Freedom of Information Act Request. This lane does no FOIA work, so that sentence is the county's own signpost marking where the free route ends.
+4. Analysis, labeled: the portal is a current permit system. It carries establishments holding permits now, with recent inspection history. The Petticoat Junction closed years before this portal existed (the obituary already speaks of her operating it "for many years" in the past by 2013, and no lane of this investigation has found it operating in the portal era). A closed restaurant leaves no row in a current permit database. The pre portal inspection paper, if it survives, is county paper records, reachable by request routes this lane is barred from using, not by any published online index.
+
+Verdict: worked, negative, with the era wall named. The public route ends at the current permit portal; historical inspection records for a long closed Rochester Station restaurant are not published online by the county or the state.
+
+## Seam 4. Secretary of State: trademark records and corporation fuzzy name search
+
+What was searched: the Secretary of State's Trademark/Servicemark Search landing page (read in full), the portal.ilsos.gov trademark search form, the Business Entity (corporation and LLC) search as previously encountered in this investigation, and web index searches for Petticoat Junction and Lipskis marks and entities. Evidence item BX-E4.
+
+What was found, documented:
+
+1. The trademark landing page states what a Mark Detail Report contains (registrant, mark name, registration number, type, classification, registration and expiration dates, dates of first use, description of goods or services) and that the database "is updated in real time" and may be searched by registration number, name of the mark, or registrant. Marks are registered under 765 ILCS 1036, run five year terms, and registration "is permissible and is not compulsory," in the page's own words.
+2. The wall, documented: the search itself is a three step submit form at portal.ilsos.gov/trademarksearch.html (choose type of search, choose search method, enter term, submit). A text fetch renders the form's existence and steps but cannot submit it, the same wall Lane G and Lane BN recorded for the Business Entity Search. The corporation and LLC fuzzy name search sits behind the same form architecture at apps.ilsos.gov/corporatellc/.
+3. Not found: no Illinois trademark or servicemark named Petticoat Junction, and no mark or entity under the Lipskis name, was returned by any web index route. Given point 1's own caveat that registration was never compulsory, a small Rochester Station restaurant of the 1970s to 2000s is exactly the class of business least likely to have registered a state mark at all; the negative is therefore weak evidence about the business and is reported as a search result only.
+4. Bonus check, federal, documented: because the federal trademark register is text reachable through its status system and mirrors, this lane ran it as a cross check. The only PETTICOAT JUNCTION mark returned is USPTO Serial Number 77056717, filed December 4, 2006 by Bobbi A. Davis of Goldfield, Nevada, for retail clothing and souvenir stores, abandoned October 24, 2007. No federal mark for an Illinois restaurant of that name was returned. Evidence item BX-E5.
+
+Verdict: walled. Wall named: both Secretary of State searches are submit form systems that a text route cannot run; the exact live browser steps are the ones already written in Lane BN Section 1B and Lane G's blocked routes (open the trademark search, select Name of Mark, select By Partial Name, enter Petticoat, submit; repeat for Lipskis as registrant; then the entity search on Petticoat Junction and the Lipskis variants). Until that session runs, the state mark and entity question is open, not negative.
+
+## Seam 5. Other state level seams identified and worked
+
+### 5A. Drinking water systems: Illinois EPA and IDPH SDWIS data
+
+Why this seam exists, analysis: a restaurant in a small unincorporated station community on its own well that serves the public is, in Illinois and federal practice, a transient non-community public water system, and those systems are registered, numbered, and compliance tracked by the Illinois EPA and the Illinois Department of Public Health, with the data published through the federal SDWIS and ECHO systems and the state's Drinking Water Watch portal. If the Rochester Station Petticoat Junction had been on its own well, this is the one state database that would still carry its name today.
+
+What was found, documented (evidence item BX-E6):
+
+1. A public water system named PETTICOAT JUNCTION does exist in the published data: PWS ID IL3033027, transient non-community, ground water, population served 100, at "JCT 136 & 100, HAVANA, IL 62644," Fulton County, with no violations and no test results shown. That is a roadside business at the junction of Illinois Routes 136 and 100 outside Havana, in Fulton County. It is not the Rochester restaurant.
+2. Not found: no public water system named Petticoat Junction in Sangamon County or Rochester was returned by the same data, and no system under the Lipskis name was returned. If the Rochester Station restaurant was on a municipal or community supply, or on a private well that never served 25 or more people, it would never have entered this system at all, so the negative is bounded and is reported as such.
+
+Verdict: worked. A genuine state paper hit for the name exists and is excluded on its own address and county. For Rochester, negative within the system's own limits.
+
+### 5B. Illinois Pollution Control Board decisions
+
+Why this seam exists: the Board's decision library (pcb.illinois.gov, DSWeb) is full text, web indexed, and carries Sangamon County administrative citation cases, including citations the Sangamon County Department of Public Health itself brought. A restaurant with a septic, waste, or open dumping problem in its operating years could surface here.
+
+What was found: searches crossing the Board's library returned Sangamon County citation cases (for example a 1994 Sangamon County citation against an unrelated Springfield Township business). Not found: no Board case or citation naming Petticoat Junction, Lipskis, or Lawrence was returned. Evidence item BX-E7.
+
+Verdict: worked, negative.
+
+### 5C. Illinois Department of Public Health statewide food inspection data
+
+Why this seam exists: apart from the county portal, the state health department's own public food inspection search is mirrored by at least one full read service (Kitchen Checked states it read the IDPH public inspection search in full on October 23, 2026). What was found, documented: that mirror's Sangamon County file holds only 2 establishments, both in Loami, on a rolling five year window, and neither is the Petticoat Junction. This confirms from the state side what Seam 3 found from the county side: the published inspection data is a recent years window, and a restaurant closed before that window leaves no trace in it. Evidence item BX-E3, point 4.
+
+Verdict: worked, negative, same era wall as Seam 3.
+
+### 5D. Seams identified and not worked, with the reason stated
+
+1. Illinois State Archives and IRAD: the Archives' online county indexes (for example its probate case file indexes) cover nineteenth century files for selected counties; no Sangamon County index reaching a 2013 estate or a twentieth century restaurant exists in that system. Not a live seam for this subject; the probate question belongs to the Circuit Clerk route recorded in Lane BW.
+2. Illinois Department of Revenue: Illinois does not publish a public name lookup of sales tax or business tax registrations for individual restaurants. No public route exists to name; the seam is absent, not walled.
+3. Illinois State Fire Marshal: the Marshal publishes no public historical occupancy or inspection index for small restaurants of this era. No public route exists to name.
+4. Secretary of State assumed name (DBA) filings: in Illinois these are county clerk filings, not state filings, so they are not a state seam; they are already carried in this investigation as the County Clerk Room 101 route (Lane BN seed 3).
+
+## What this lane does not establish
+
+1. Every negative here is a search result inside a named system with named limits, not proof that no paper exists. The two genuine walls (ILCC historical licenses, Secretary of State submit forms) and the two era walls (food inspection windows, the retired ISP site) are the honest end of the online state paper for a Rochester Station restaurant of the 1970s to 2000s.
+2. The one hard state record this lane produced for the Petticoat Junction name, the Havana drinking water system IL3033027, belongs to a different business in a different county and is recorded so that no later reader mistakes it for the Rochester restaurant.

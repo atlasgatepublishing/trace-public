@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot)
+Source: Illinois Times, "Sheriff's deputy receives multiple citations," by Dean Olsen
+URL: https://www.illinoistimes.com/news/sheriffs-deputy-receives-multiple-citations/
+Published: November 24, 2026 (page metadata: Published 2026-11-24T20:57:07+00:00)
+Capture date: December 9, 2026
+Captured by: Lane AE evidence capture, Round 4, text fetch
+
+Relevant passage, in substance from the fetched page text:
+The tickets Sunley received followed the ticketing of another off duty deputy, Andrew Henton, 36, who was driving a work issued vehicle Sept. 24 that struck a pedestrian shortly before 9 a.m. at Monroe and Ninth streets in downtown Springfield.
+Henton was issued a traffic citation by Springfield police for failure to yield to a man who was on foot and using a crosswalk on Monroe. Henton did not face discipline by his employer.
+Springfield police have not released the name of the pedestrian. Sangamon County Sheriff's Office spokesperson Jeff Wilhite said in October that Springfield police told the sheriff's office that the man suffered non life threatening injuries.
+Social media posts at the time identified the man as homeless and suffering a ruptured spleen and broken ribs.
+
+Finding supported: this is the November 24, 2026 Illinois Times item the lane cites as the last coverage of Henton, restating the crash, the citation, the no discipline status, and that the pedestrian's name has not been released.

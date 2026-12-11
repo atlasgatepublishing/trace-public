@@ -1,0 +1,35 @@
+Evidence captures, Lane BB, collected December 9, 2026 (CST).
+
+A. Rochester as an AT&T Illinois exchange.
+URL: https://cpr-stage-tmp.att.com/pdf/il/0004-0002.pdf
+Document: AT&T Illinois Guidebook, Part 4, Exchange Access Services, Section 2, Exchange Lines and Usage. Effective dates on sheets include May 1, 2014 (ATT TN IL-14-0021) and later revisions. Access Area Designations table lists: "Rochester | C" alongside Riverton C, Springfield area exchanges. Part 9 rate center table in same guidebook family lists "ROCHESTER 9" (Market Service Area 9, Springfield).
+URL: https://cpr.att.com/pdf/il/0009-0004.pdf (AT&T Illinois Guidebook Part 9, Message Toll Services, Section 4, Rate Centers, ATT TN IL-14-0021, effective May 1, 2014): "ROCHESTER 9", "RIVERTON 9", "PETERSBURG 9".
+
+B. ICC filing contemporaneous with 2013.
+URL: https://icc.illinois.gov/docket/P2008-0570/documents/129605/files/231577.pdf
+Document: Attachment B, list of exchanges in "the AT&T Illinois ILEC service area" within MSA 9, Springfield LATA, includes "ROCHESTER" alongside ATHENS, BUFFALO, CANTRALL, DECATUR, PETERSBURG, RIVERTON, SPRINGFIELD, TALLULA.
+URL: https://cpr.att.com/pdf/iw/filings/appr/IW-13-0050.pdf
+Document: AT&T Illinois Advice No. IW-13-0050, November 22, 2013, to Illinois Commerce Commission, 527 East Capitol Avenue, Springfield: "The accompanying tariff sheet listed and issued by Illinois Bell Telephone Company dba AT&T Illinois dba AT&T Wholesale is transmitted to you for filing. Telecommunications Services Tariff, Ill. C.C. No. 22" (directory extra listings, effective January 6, 2014).
+
+C. Numbering assignment for Rochester rate center.
+URL: https://numberingdata.com/area-code/217/rate-center/rochester
+Source stated on page: NANPA CO Code Assignment Records, verified November 1, 2026.
+Table: 217-498 held by ILLINOIS BELL TEL CO (AT&T brand); 217-471 TELEPORT COMMUNICATIONS AMERICA, LLC, IL (AT&T); 217-576 AT&T ENTERPRISES, LLC; 217-660 COMCAST IP PHONE, LLC. Page caution, quoted: "The holder is who received the block from the numbering administrator. It is not necessarily the carrier serving a given number."
+Use in Lane BB: 217-498 is the historic Rochester prefix associated with Illinois Bell. It does not prove any individual subscriber's carrier.
+
+D. Aggregator claim about her number, NOT a directory, NOT adopted.
+URL: https://unmask.com/Norma-Lipskis/
+Search result text, December 9, 2026: "Phone Numbers: (217) 498-8777, (217) 498-1082" and "Norma Lipskis's number is (217) 498-8777" and address history including 6 [street address withheld] Road, Rochester, IL 62563.
+URL: https://www.familytreenow.com/records/people/address/3930-walnut-st-n_springfield-il-62707
+Search result text: Phone: (217) 498-8777, (217) 498-1082, plus two other numbers, with addresses including 6 [street address withheld] Rd and PO Box 592, Rochester.
+Label in Lane BB: Alleged in a source (people search aggregator data, unverified, undated, no directory shown). Lane R's rule and finding are followed: aggregator data is relied on for nothing. These numbers are recorded only to show what the aggregator claims and why the lane does not print them as her directory number. No 2013 printed directory listing was obtained by web routes.
+
+E. Petticoat Junction number and business line.
+Searches December 9, 2026 for "Petticoat Junction Restaurant Rochester Illinois phone number" returned only the obituary line and unrelated same name businesses in other states. No Rochester, Illinois listing, number, advertisement, or directory entry for the restaurant was returned. Label: Not found by web routes.
+Lane R, Section 3, already on file: "No source obtained in any round gives the restaurant its own street address, opening year, closing date, telephone number, menu, or hours."
+
+F. Podcast transcript phone search.
+File in hand: lane-a-lipskis-case/podcast-episode-55-transcript.md, searched December 9, 2026 for phone, telephone, call log, landline.
+Hits, complete: host at [02:13] about "the officer that took the phone call initially" (her own call to the department about the podcast); Sommers at [15:24] general statement that families "just recently might have saw them or talked to them on the phone" (general death notification remark, not about Norma Lipskis's calls); Sommers at [21:57] tips received "through email phone calls" and in person; host at [38:18] "the officer that took the initial phone call" (again her podcast inquiry call).
+No hit mentions Norma Lipskis's phone, her number, her call logs, records obtained from a carrier, a subpoena, or any call she made or received.
+Guest book contact item, from Lane R Section 6, in hand: Mel and Pat Creviston, July 30, 2013: "We just talked to Norma 2 weeks ago and her happy spirit was evident." The entry does not say by phone or in person.

@@ -1,0 +1,8 @@
+CAPTURE NOTE, Lane BF, December 9, 2026
+Method: full page text fetch (browser.open), not a screenshot. The same notice was saved as itself in earlier lanes (Lane S evidence file 01, Lane R evidence file 09).
+Source: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
+
+TEXT AS FETCHED:
+Victim: Norma Lipskis. Location of Incident: 6 [street address withheld] Dr. Rochester, IL. Date of Incident: July 25th, 2013.
+On July 25th 2013 at approximately 9:38 pm, Rochester Police Department responded to 6 [street address withheld] Road in reference to a 70 year old female lying on the bathroom floor. The female, later identified as Norma Lipskis, was found by responding Officers lying unconscious on the bathroom floor. After medical personnel had arrived at the house, it was determined Norma had passed away.
+On the morning of July 29th 2013, the Sangamon County Sheriff's Office was contacted by the Rochester Police Department and the Sangamon County Coroner's Office and was asked to assist with the investigation. After a review of the evidence, the death of Norma Lipskis was determined to be a Homicide.

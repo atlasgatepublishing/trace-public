@@ -1,0 +1,177 @@
+# Lane BL: Erin or Liz
+
+## The granddaughter name conflict in the Norma Lipskis record
+
+Atlas Gate Publishing investigation, the tipster, Henton, Lipskis. Round 9, Lane BL only.
+Run December 9, 2026 (CST). Work folder: round-9-board-seeds/lane-bl-erin-or-liz/.
+Ordered by: Round 8 seed 5, a records only lane on the granddaughter name conflict.
+Method: records only. Every file in the investigation base folder was searched for both names, the named Round 6, Round 7 and Round 8 records were read, and four fresh public web searches were run. No live browser was used. No person was contacted. No attempt was made to reach any person. Nothing was sent. No FOIA was filed by this lane.
+
+## Framing, mandatory and controlling
+
+This lane is about the reliability of the record, not about her. The woman at the centre of the conflict is a private person. On paper she is a witness only: the public record indicates she found her grandmother. Being the finder is a fact of the record, nothing more. No source obtained in any round accuses her of anything, and nothing in this file states or implies that she, or any member of her family, did anything wrong. No private contact detail is collected here. The only personal details in this file are the names and relationships that the cited public records themselves publish.
+
+## Label key
+
+* Documented: taken from a primary public record read directly, or from a capture of it held in this investigation.
+* Reported: stated by a named secondary source.
+* Alleged in a source: a claim one source makes that no other record obtained confirms.
+* Not found: searched for in the sources named, and not located. A scoped negative, never proof that no record exists anywhere.
+
+## Verdict
+
+**Unresolvable on public paper. Label: not found, for every record that could merge, separate, or correct the two names.**
+
+The whole conflict rests on exactly two primary sources, and each carries only one of the names:
+
+1. Documented: Norma J. Lipskis's obituary, The State Journal Register, July 30, 2013, carried on Legacy.com with Wilson Park Funeral Home of Rochester named, names exactly one granddaughter: Liz Lawrence.
+2. Alleged in a source, single source: Chief Tim Sommer, in the Notorious Escapades episode 55 podcast, published February 2, 2025, names the granddaughter who found her as Erin Lawrence.
+
+No public record obtained in nine rounds carries both names, gives the granddaughter a full legal name, or states that the two names are one person or two people. The sections below give the full record behind that verdict, the three possible readings, and the exact records that would resolve it.
+
+## Section 1. The obituary, in full, and what it carries
+
+Documented, from the full text capture held at Lane R evidence file 06, Lane S evidence file 03, Round 5 Lane AO evidence file 19, and Round 6 Lane AX evidence capture 06 and Lane AU evidence (copies at this lane's evidence files 01, 05 and 06). Source: Legacy.com republication of The State Journal Register obituary, July 30, 2013, https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824, funeral home Wilson Park Funeral Home, Rochester.
+
+The obituary text as published:
+
+"ROCHESTER - Norma J. Lipskis, 78, of Rochester, passed away on Thursday, July 25, 2013, at her home. She was born on April 9, 1935, in Athens, the daughter of Corydon and Nona Dowell Fisher. Norma was preceded in death by her two husbands, Blaine Provance and Eugene Lipskis, four brothers and two sisters. She was owner and operator of the Petticoat Junction Restaurant in the Rochester Station for many years. She is survived by her son, Mike Lawrence; grandson, Chris Lawrence; granddaughter, Liz Lawrence; and stepson, Dean Lipskis. Visitation will be on Saturday, August 10, from 6 p.m. until time of memorial services at 7 p.m. at the Wilson Park Funeral Home in Rochester. Memorial contributions may be made to the American Cancer Society. Wilson Park Funeral Home in Rochester is serving the Lipskis Family."
+
+Findings from that document:
+
+* Documented: the survivor list in full is four people: son Mike Lawrence, grandson Chris Lawrence, granddaughter Liz Lawrence, stepson Dean Lipskis. One granddaughter is named, and only one.
+* Documented: the name Erin does not appear anywhere in the obituary. The name Elizabeth does not appear anywhere in it. No middle name or initial is given for any survivor.
+* Documented: the obituary is the family's own primary document, published five days after the death, through the funeral home that served the family. That is the weight Lane R, Lane S, Lane AX and the Round 8 board all give it, and this lane gives it the same weight.
+* Documented: the obituary says nothing about who found her. It is a survivor list, not a scene account.
+
+### The guest book on the same page
+
+Documented, from the same captures: the page carries 11 guest book entries, July 30 and 31, 2013, signed by Deborah and Wayne Heitmann, Malou McQuillan, Conne Wagner, Tracey Gragg, Mel and Pat Creviston, Amy McBride, Susan Irwin, Robert and Carol Welch, Mary and Ron Carter (two entries), and Bill Jackson.
+
+* Documented: no guest book entry is signed by any Lawrence, and no entry names Liz Lawrence, Erin Lawrence, or any granddaughter. The guest book therefore neither confirms nor corrects the survivor list. It is a complete negative on this question, and it is the whole of the funeral home guest book record captured in Round 6 (Lanes AR, AU and AX evidence), rechecked by this lane: Lane AR's Facebook captures and Lane AU's news captures contain no occurrence of either name either (see Section 4).
+
+## Section 2. The podcast naming, and the condition of that record
+
+Alleged in a source, from the episode 55 transcript, Lane A (copies at this lane's evidence files 02 and 03):
+
+* At 04:21, Sommer states that on July 25, 2013 he was training a new officer, that they were dispatched at probably 9:38 p.m. to 6 Willamantic Road, and: "Her granddaughter, Erin Lawrence, found her in the residence that night when she was coming back to check on her."
+* At 05:11, Sommer states that the dispatcher relayed that Lawrence appeared very upset, that he and Officer Johnson found Lawrence in the front yard, and that she said her grandmother Norma was in the bathroom, not breathing, with no pulse she could find.
+* At 06:04, Sommer states: "Officer Johnson stayed with Miss Lawrence to get more information. I proceeded into the house."
+* At 08:06, Sommer states, with no name given: "Her son was out of town. And her daughter-in-law was actually live down the road at the time. And her daughter-in-law met us at the scene."
+* At 34:26, Sommer states, with no name given: "Her granddaughter moved out of state years ago. Detective Harris and Simon County detective flew out there to follow up interview with her."
+
+Findings on the condition of this record, all documented from the transcript's own method note and text (evidence file 02):
+
+* Documented: the transcript was made locally with the Whisper small model from the saved audio. Its method note states that spellings of names and places follow the transcription as heard. The transcript renders the victim's surname as "Liskis" for Lipskis, the county as "Simon County" for Sangamon County, one word at 05:11 as the garbled "peristirical," the street as "Willamantic Road," and the guest's own surname in the speaker labels as "Sommers."
+* Documented: the transcript renders the trainee as "Officer Caleb Johnson" at 04:21. Village of Rochester paper, worked in Lane AA and closed in the Round 8 addendum, fixes the trainee as Kaleb Dane Johnson. The one other personal name the transcript renders at the scene is therefore demonstrably wrong in its spelling, corrected only by an official record outside the podcast.
+* Documented: Sommer spoke in February 2025 about a night in July 2013, eleven and a half years earlier, from memory, in an interview. No document is quoted or shown in the episode for the granddaughter's name.
+* Conclusion stated plainly: "Erin Lawrence" is a name carried by one oral recollection, preserved through a machine transcription that is proven unreliable on names in the same passage. That does not make the name wrong. It makes it unverified, and it means the conflict may sit in any one of three places: Sommer's memory, Sommer's speech, or the transcription.
+
+## Section 3. The three readings, tested against the paper
+
+### Reading A: one person, two renderings of one name
+
+* Not found: any record giving a full legal name that contains both forms, for example a first name of Elizabeth with a middle name of Erin, or the reverse. This lane's fresh search for "Elizabeth Lawrence" with Springfield, Rochester and Lipskis terms returned no such record (evidence file 12).
+* Documented limit on the nickname theory: Liz is a conventional short form of Elizabeth. Erin is not a form of Elizabeth or of Liz. No source obtained offers any nickname, middle name, or alternate name for this person. A one person reading therefore cannot rest on the names themselves. It would have to rest on an error by one of the two sources, which is Reading B.
+
+### Reading B: one person, and one source is simply wrong on the first name
+
+* This is the reading the shape of the paper most easily fits, and it is still not provable on the paper. The obituary names one granddaughter and the podcast describes one granddaughter, in the same role, in the same family, with the same surname. Neither source mentions a second granddaughter. Sommer's account at 34:26 speaks of "her granddaughter" in the singular, of the out of state interview, which matches a single granddaughter who was later interviewed.
+* But fit is not proof. Which source erred, if either did, cannot be determined from anything public, and this lane does not pick one. The obituary is nearer in time and is the family's document. The podcast is a first responder's own account of a night he worked. Both statements stand exactly as their sources give them.
+
+### Reading C: two different people
+
+* Not found: any record of a second Lawrence granddaughter of Norma Lipskis. The obituary's survivor list, the only family list on public paper, names one granddaughter. No coverage, court record, property record, or family obituary obtained names a second one. If two granddaughters existed, the second is invisible in every public record this investigation holds, and the podcast's singular "her granddaughter" language cuts against the reading as well.
+* Verdict on the readings: the record allows none of the three to be stated as fact. Reading C has the least support. Readings A and B collapse into one practical position, one granddaughter whose first name the public record states two ways and cannot settle.
+
+## Section 4. Every record found carrying either name, complete inventory
+
+A full text search of the investigation base folder was run by this lane on December 9, 2026, across all rounds, for "Erin Lawrence," "Liz Lawrence" and "Elizabeth Lawrence." Every hit traces to one of the two primary sources in Sections 1 and 2, or to a lane file quoting one of them. The distinct records are:
+
+| # | Record | Name carried | Label |
+|---|---|---|---|
+| 1 | Norma J. Lipskis obituary, State Journal Register, July 30, 2013, Legacy.com, Wilson Park Funeral Home | Liz Lawrence, granddaughter, survivor list | Documented |
+| 2 | Guest book on the same Legacy page, 11 entries, July 30 to 31, 2013 | Neither name; no Lawrence signs | Documented (negative) |
+| 3 | Notorious Escapades episode 55, "Norma Lipskis," February 2, 2025, Sommer interview, transcript at 04:21, 05:11, 06:04 | Erin Lawrence, granddaughter, finder; then "Lawrence" and "Miss Lawrence" | Alleged in a source |
+| 4 | Same episode, at 34:26 | No name; "her granddaughter," moved out of state, interviewed by Detective Harris and a county detective | Alleged in a source |
+| 5 | Same episode, at 08:06 | No name; a daughter in law who lived down the road and met officers at the scene | Alleged in a source |
+| 6 | Crime Stoppers notice, cashfortips.us, "Seeking information about 2013 death of Norma Lipskis" | Neither name; no granddaughter mentioned; the finding is credited to the responding officers | Documented (negative) |
+| 7 | WCIA, "Cold case of murder reopened," June 29, 2016 | Neither name; no granddaughter mentioned | Reported (negative) |
+| 8 | State Journal Register, August 4, 2014, police pursuing leads coverage | Not readable: the Round 6 Lane AU capture returned an HTTP 402 page and no article text (evidence file note in Lane AU). Whether it names any family member is not established either way | Not found (route blocked, see Section 7) |
+| 9 | Social and forum coverage captured in Round 6 Lanes AR, AS and AU (Springfield Leaks, Springfield Unsolved, Midwest Crime Ledger, American Dread, podcasters group posts) | Neither name; no occurrence of Lawrence or granddaughter in the captures | Documented (negative, as captured) |
+| 10 | Eugene J. Lipskis obituary, short version, State Journal Register, September 5, 2008, and its 10 guest book entries (evidence file 11) | Neither name; the short version carries no survivor list at all | Documented (negative) |
+| 11 | Eugene J. Lipskis obituary, fuller Legacy Remembers version, September 8, 2008, as read in Lane R | Neither Lawrence name; Lane R records it as naming a surrogate granddaughter, Keenan Gil-McQuillan, as chief acolyte, a different person under a different description, and that version is flagged note based and not captured (Lane R evidence inventory) | Reported (negative, note based) |
+| 12 | Faloon obituaries, Darlene Joy Faloon, August 2018, and John O. "Jack" Faloon, Sr., May 2020 (evidence files 09 and 10) | No Lawrence at all. Both name a granddaughter Erin Faloon. See Section 5 | Documented (negative for Lawrence; positive for a separate Erin) |
+| 13 | Linkage matrix, Round 7 Lane BA, Sections 2.11, 2.12 and 3 | Liz and Erin are not carried as principals. Mike Lawrence is carried, with no parcel, sale, or holding found for him, and the 2013 to 2016 holder of 6 [street address withheld] expressly not fixed | Documented and not found |
+| 14 | Probate work, Round 2 Lane K and Round 8 Lane BG | Neither name. No probate case for Norma Lipskis was found by the web routes run; the Clericus Magnus pull, including a Lawrence petitioner variant, remains an unrun route (Round 8 addendum, seed list item 3) | Not found |
+| 15 | Court records in any round | Neither name appears as a party, petitioner, witness, or filer in any court record any lane holds | Not found |
+| 16 | Lane AX workup 5, Round 6 | Both names, quoted from records 1 and 3 above, with the verdict that no source obtained merges them | Documented summary of 1 and 3 |
+| 17 | Lane R, Lane S, Lane K, Lane AA, Lane BC, Lane BD, Lane BE, Lane BH, Lane BI, Lane BB, the master report, and the Round 2, 4 and 8 addenda | Both names, each time quoted from records 1 and 3 and carried unmerged | Documented summaries of 1 and 3 |
+
+No other record carrying either name exists in the investigation's files. This lane's four fresh web searches (evidence file 12) added nothing: no news, obituary, court, property, or family record outside the two primary sources connects either name to Norma Lipskis, to Rochester, or to this case. People search aggregator results were returned, were not opened, and are not relied on for any fact.
+
+## Section 5. The other Erin in the orbit: Erin Faloon
+
+Documented, from both Faloon obituaries (evidence files 09 and 10): John O. "Jack" Faloon, Sr. (died May 14, 2020) and Darlene Joy Faloon (died August 20, 2018) each list nine grandchildren, and each list includes "Seth and Erin Faloon." Erin Faloon is a grandchild of the Faloons, of Springfield and Rochester, in the Henton family paper assembled in Round 7 Sublane C.
+
+* Documented: no record connects Erin Faloon to Norma Lipskis, to the Lawrence family, or to July 25, 2013. The surname is different, the family is different, and Sublane C states the limits of that paper in its own file.
+* Why she is in this file at all: she is the only other Erin in the investigation's family paper, and a reader moving between lanes could conflate the two first names. The records do not. This lane flags the pair as a research confusion hazard only. Nothing here suggests Sommer, speaking in 2025, had any connection to the Faloon obituaries, and no such suggestion is made.
+
+## Section 6. The Lawrence family paper as published, assembled
+
+Documented, the complete published family paper this investigation holds for Norma Lipskis's Lawrence family is:
+
+1. Her own obituary, July 30, 2013 (Section 1): son Mike Lawrence, grandson Chris Lawrence, granddaughter Liz Lawrence, stepson Dean Lipskis.
+2. Eugene Lipskis's obituaries, 2008 (inventory items 10 and 11): no Lawrence named in either version as read.
+3. The Crime Stoppers notice and the WCIA report (inventory items 6 and 7): no family member named.
+
+Not found, in any round and in this lane's fresh searches:
+
+* Any obituary for Mike Lawrence, Chris Lawrence, or the granddaughter, under any first name.
+* Any obituary for a Lawrence parent, spouse, or other relative that names Norma Lipskis or her grandchildren.
+* Any public statement by Mike Lawrence, Chris Lawrence, Liz Lawrence, or Dean Lipskis about the case (Lane K, Section 6A, carried forward in Lane S: not found, for all four).
+* Any marriage record or marriage date on public paper explaining the Lawrence surname in her family (Lane R, Section 2: not found). Her obituary names two husbands, Blaine Provance and Eugene Lipskis, and no source obtained gives the Lawrence connection a date or a document.
+* Any court, probate, deed, assessor, or treasurer record naming the granddaughter in either form (inventory items 13, 14 and 15).
+
+That is the whole of it. The Lawrence family paper is one survivor list in one obituary, and it carries the name Liz exactly once.
+
+## Section 7. The records that would resolve it, and the blocked routes
+
+The conflict is resolvable in principle. It is not resolvable from the open web. The records that would resolve it, in order of directness:
+
+1. **The Rochester Police Department incident report for July 25, 2013, and the Sangamon County Sheriff's Office case file.** The responding and investigating agencies' own paper would name the finder and the family members contacted, in the spelling the agencies recorded at the time. Not obtained in any round. Lane M holds unsent FOIA drafts covering this material. This is the single record most likely to settle the name outright.
+2. **The Sangamon County Central Dispatch CAD printout for the 9:38 p.m. call, and any 911 caller record in the case file.** Round 8 Lane BC established that Sommer never states who placed the call, and that the Crime Stoppers notice never mentions a call at all. Lane AP's retention work, carried in Lane BC, indicates the 911 audio itself is gone unless a copy was pulled into a case file in 2013. The CAD printout, if it survives in the case file, would name or describe the caller.
+3. **A human re-listen to the saved episode 55 audio at the 04:21 passage.** The audio file itself is on file at lane-a-lipskis-case/podcast-episode-55-norma-lipskis.m4a. A listener checking that one passage against the Whisper transcript would resolve the transcription half of the question: whether Sommer said Erin, or said a name the machine rendered as Erin. It would not resolve whether what he said was correct. Blocked in this lane only in the sense that this lane worked from the transcript and captures; the file is in hand and the check is short. Listed as a Round 10 seed below.
+4. **The Sangamon County Circuit Clerk probate pull, widened per Round 8 seed 3:** Clericus Magnus, case type P, Norma Lipskis 2013 to 2016, plus a will deposit search and a Lawrence petitioner variant. An estate filing, if one exists, would name heirs in legal form. Route: live session on the Clerk's Records Lookup, or the in person counter route Lane R specifies. Blocked for this lane: interactive portal, no live browser available. Exact steps are in Lane R, Section 9, item 2, and Lane BG.
+5. **The funeral home's own site rendering.** Wilson Park Funeral Home is a Park Funeral Homes location, and its own site, parkfuneralhomesinc.com, renders its obituary listings by script. Exact blocked steps: open the site, open its obituaries index, search Lipskis, open the Norma Lipskis page if the archive reaches 2013, and screenshot the obituary and any guest book in full. Lane R, Section 9, item 8 records that no Lipskis page was found on that site by text search and that the archive may not reach 2013. Legacy.com remains the surviving published funeral home record. A live pass would either confirm the Legacy text against the funeral home's own rendering or close the route.
+6. **The State Journal Register article of August 4, 2014, in readable form.** The Round 6 capture is an HTTP 402 stub (inventory item 8). Exact blocked steps: open the article at the URL in Lane AU's evidence index in a live browser, or run the NewsBank route the Round 8 board lists as seed 10, and read the full text for any family naming. Until it is read, this lane claims nothing about its contents.
+
+## Section 8. What this lane does not do
+
+* It does not merge the names. Every lane before this one carried both names exactly as each source gives them, and this lane does the same.
+* It does not shorten Liz to a presumed Elizabeth, and it does not treat Erin as a presumed error, in either direction.
+* It does not use people search aggregators, and it reproduces no aggregator detail.
+* It makes no contact recommendation. Round 8 seed 5 ordered a records only lane, and the framing at the head of this file controls: the record is the subject, not the person.
+
+## Evidence inventory
+
+All files in evidence/ in this lane's folder. Copies are labeled as copies; the originals remain in their home lanes.
+
+1. 01-norma-lipskis-obituary-and-guest-book-legacy-copy.txt: Norma Lipskis obituary and all 11 guest book entries, full text capture, copied from Lane R evidence file 06.
+2. 02-podcast-episode-55-transcript-copy.md: episode 55 transcript, copied from Lane A, including its method note on name spellings.
+3. 03-podcast-episode-55-claims-extraction-copy.md: episode 55 claims extraction, copied from Lane A.
+4. 04-lane-a-case-fact-sheet-copy.md: Lane A case fact sheet, copied from Lane A.
+5. 05-round6-ax-legacy-obituary-guestbook-capture-copy.txt: Round 6 Lane AX capture 06 of the same Legacy page.
+6. 06-round6-au-legacy-obituary-guestbook-capture-copy.txt: Round 6 Lane AU capture of the same Legacy page.
+7. 07-crimestoppers-lipskis-notice-capture-copy.txt: Round 6 Lane AU capture note for the Crime Stoppers notice.
+8. 08-wcia-2016-capture-copy.txt: Round 6 Lane AU capture note for the WCIA report.
+9. 09-faloon-obituary-john-2020-copy.txt: John O. Faloon, Sr. obituary, full text, copied from Round 7 Sublane C evidence.
+10. 10-faloon-obituary-darlene-2018-copy.txt: Darlene Joy Faloon obituary, full text, copied from Round 7 Sublane C evidence.
+11. 11-eugene-lipskis-obituary-and-guest-book-copy.txt: Eugene J. Lipskis obituary, short version, and all 10 guest book entries, copied from Lane R evidence file 07.
+12. 12-this-lane-search-log-2026-12-09.txt: this lane's own search log, a text capture labeled as such, covering the four fresh web searches and the in file searches.
+
+Screenshot note, per the Screenshot Proof Rule: this lane cannot run a live browser, so no new screenshots exist. The captures above are document texts and page text captures made by earlier lanes, copied in as themselves and labeled. The two interactive routes that remain, the funeral home's own site rendering and the Circuit Clerk portal, are listed as blocked in Section 7 with exact steps.
+
+## Sources read for this lane
+
+Lane A case fact sheet, episode 55 transcript and claims extraction; Lane R file and evidence files 06 and 07; Lane S file and evidence file 03; Round 5 Lane AO evidence file 19; Round 6 Lane AX file (workup 5 and its inventory) and evidence capture 06, Lane AR file and evidence folder, Lane AU file and evidence folder; Round 7 Lane BA linkage matrix (Sections 2.11, 2.12 and 3), Lane BB file, Round 7 Sublane C file and both Faloon obituary evidence files; Round 8 Lane BC file, Lane BD file, Lane BE file, Lane BG file, Lane BH file, Lane BI file, and the Round 8 master addendum including seed 5; the master report; and this lane's four fresh public web searches, logged at evidence file 12.

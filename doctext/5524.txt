@@ -1,0 +1,47 @@
+# Lane AW: Round 7 Seeds
+
+Round 6, the tipster / Henton / Lipskis investigation, Atlas Gate Publishing. Every lead Round 6 surfaced and did not run. Each seed: what it is, what it would take, what it could prove. Compiled December 9, 2026 from the blocked captures lists and unrun routes in Lanes AR, AS, AT, AU, AX, AY, and AZ. Nothing here was sent, and no person was contacted. Browser items are grouped first because they all need the same thing: a live browser session run by the parent agent. Generic subagents cannot operate the live browser, and no seed below was forced by another route.
+
+## Browser seeds (live browser session, parent agent)
+
+**S1. Facebook nested reply layers, three threads.** Springfield Leaks (February 6, 2025, platform count 46 comments against 16 top level captured), Midwest Crime Ledger (21 against 11), American Dread (42 against 20 top level read). What it takes: a live session opening each thread and expanding every reply. What it could prove: whether any reply carries a fact, a name, or a firsthand claim the top level lacks; it is the single largest unread body of public talk in the case. Blocked lists: Lane AZ B1 to B3, Lane AT item 5, Lane AX B1 to B3.
+
+**S2. Commenter identities as posted.** The connector returned no author names for any comment. What it takes: the same live session as S1, recording each commenter's name exactly as the page displays it, nothing more. What it could prove: whether the firsthand claimants in Triage Section 2, Group 2, are identifiable as posted, which is the precondition for any decision Terry might later make about sources. No contact is authorized by this seed.
+
+**S3. The Casey Rae group post comments.** The February 3, 2025 Podcasters on Facebook announcement shows 2 comments; the connector returned none twice. URL in Lane AT evidence E10. What it could prove: whether the comments carry anything beyond the praise and growth offer the search summary describes. Blocked lists: Lane AZ B4, Lane AT item 6.
+
+**S4. The "only podcaster" reply.** The Midwest thread comment quoted in search summaries ("yes more coverage! It's a shame I'm the only podcaster to cover this case") does not appear in the 11 captured top level comments and likely sits in the reply layer. What it takes: S1's session on that thread. What it could prove: the comment's existence, author, and exact wording, lifting Triage item AT-28 off NOTE BASED status.
+
+**S5. The Notorious Escapades show Page timeline sweep.** The connector timeline fetch returned HTTP 403. Page ID 61561256707836. What it takes: a live scroll search of the Page, January 2025 to December 2026, for Norma, Lipskis, episode 55, Rochester, cold case, and any post announcing episode 102's updates or sharing the Midwest post. What it could prove: whether the show ever addressed its own audience about the case on its own page. Blocked list: Lane AT item 4.
+
+**S6. SJ-R through the paywall.** Four capture attempts returned HTTP 402 only: the August 4, 2014 people of interest article and the three October 2026 SJ-R Henton articles. What it takes: a live browser session on the paper's site, or the Lincoln Library archive pull at S12. What it could prove: the 2014 article is the investigation's longest standing unobtained source; its full text tests Triage T7 and either names the people of interest posture of 2014 or confirms they were never named. Blocked lists: Lane AZ B8, Lane AY B6, Lane AX B5.
+
+**S7. County portal captures.** The Sangamon County Recorder record for [street address withheld] (tests T8, the $145,000 against $150,000 sale conflict), the Assessor and GIS pages, the Circuit Clerk portal items, and a fresh ILETSB lookup capture for Kaleb Johnson by name (no verbatim URL exists in held sources; the lookup must be run by name). Blocked lists: Lane AY B1, B11, B13, B14; Lane AX B9.
+
+**S8. Podcast platform comment surfaces.** Spotify episode 55 comments (https://open.spotify.com/episode/43W7DDSi29Se8EDlgLbpTc, in app or logged in web player), the full Apple Podcasts review list for the show sorted newest first, and Castbox episode 55 comments (https://castbox.fm/channel/id5712429). What it could prove: whether any listener used the platforms' own comment surfaces to leave a tip, a claim, or a name. Blocked list: Lane AT items 1 to 3.
+
+**S9. The Springfield Unsolved full video.** The two reels are trailers; the substantive narration sits in a full YouTube video neither AR nor AT could read. What it takes: a live session playing or transcribing the full video. What it could prove: whether the narration asserts anything beyond the captions, and the source of the AS-10 conflicts (9:30 p.m., pronounced dead at the scene). Also the American Dread comment naming the case, its author as posted, at Lane AT item 7.
+
+**S10. The Illinois Times Facebook thread.** The social posts behind Triage T11 (AS-13) were quoted by the paper without platform or handles. What it takes: starting at facebook.com/illinoistimes in a live session and finding the paper's own crash post and thread. No post URL exists in any lane file. Blocked list: Lane AZ B5.
+
+**S11. Agency and Crime Stoppers page searches.** In page searches on the Rochester PD and Sheriff's Office Facebook pages (confirming or breaking the no Lipskis post negative directly on the pages), and a scroll of the Crime Stoppers page (handle crime.stoppers.12) through its 2016 posts, Lane AU pull P3. What it could prove: whether a 2016 Crime Stoppers post about this case exists with a comment thread no search route has surfaced. Blocked lists: Lane AZ B6, B10; Lane AU P3.
+
+## Archive and in person seeds
+
+**S12. Lincoln Library pulls.** NewsBank and NewsDex archive searches for letters to the editor and any SJ-R Lipskis item 2013 to present (Lane AU pulls P1 and P2), plus the print run check. What it could prove: the letters negative is currently an open web negative only; the library route closes it to archive standard, and may produce the August 4, 2014 article at S6 by another door.
+
+**S13. Topix through the Wayback Machine.** Topix shut down December 20, 2018 and no surviving thread was found; Lane AS's negative is limited for that reason. What it takes: a Wayback pull on the Topix Rochester and Springfield forum archives for 2013 to 2018. What it could prove: whether a 2013 era thread existed and what it said, the only talk layer from the year of the murder not yet examined in any form.
+
+## Calendar seed
+
+**S14. The Part 2 episode recheck, February and March 2027.** Episode 102 announced a Part 2 built on the host's FOIA documents for February or March 2027 (Triage T2). What it takes: a feed recheck then, the audio saved as itself, and a transcript and claims extraction on the Lane A model. What it could prove: her on air readings will be the first public account of the production's contents, checkable against any production this investigation holds by then.
+
+## Records seeds generated by the talk (drafts and roadmap terms only, nothing sent)
+
+**S15. Tip intake records.** Triage T1 is testable only against Rochester PD and Sheriff's Office tip logs and acknowledgment practice for 2025. This belongs to the existing records roadmap; Round 6 generated the question, it did not draft or send anything.
+
+**S16. The move to Rochester.** Triage T4 exposed a gap no round has closed: when the Lipskis moved from Springfield to Rochester. Directory, property, and church paper routes sit in the victim's paper lane (Round 3 Lane R terms) and were not run by this round.
+
+## Named as unreachable, not seeded, because no lawful route exists under the round's rules
+
+The three closed Rochester groups (Rochester Illinois News and Information, Who's Your Teacher in Rochester IL, Rochester Elementary PTO) and the private Sangamon County Scanner 2.0 group: contents cannot be captured without joining, which was prohibited; Lane AZ captured about page level information only (B7). Nextdoor: no lane found a public route to any Rochester discussion there, no account was created, and the platform is named here so the gap is on the record rather than silent. Deleted threads on any platform: by definition uncapturable; where a lane knew of one only through a summary, the item is flagged NOTE BASED in the triage.

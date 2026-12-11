@@ -1,0 +1,13 @@
+Capture date: 2026-12-09
+Source: Illinois Secretary of State, Department of Business Services, Business Entity Search portal
+URL: https://apps.ilsos.gov/businessentitysearch/
+Method: browser.open text fetch in this lane, 2026-12-10 03:06 UTC crawl
+Text as returned:
+Overview
+The Department of Business Services database includes information on the following types of business entities: Corporations, Not-for-Profit Corporations, Limited Partnerships, Limited Liability Companies, and Limited Liability Partnerships.
+The database is available to the public for individual searches only. This database may not be used to copy or download bulk information searches.
+Search for a Business Entity
+Choose a Search Method
+Business Name, Registered Agent, President, Secretary, Manager, File Number, Keyword, Partial Word
+Start a New Search
+NOTE: The portal form is interactive. The text fetch returns the landing overview only, not a submitted search result. No search for Petticoat Junction, Lipskis, Norma Lipskis, or Eugene Lipskis was submitted or returned by this text route. Results are NOT guessed in Lane BN. Exact live browser steps are in lane-bn-restaurants-end.md Section 1.

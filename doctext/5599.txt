@@ -1,0 +1,17 @@
+TEXT CAPTURE (not a screenshot). Flag: note based item under the Screenshot Proof Rule.
+Source: Sangamon Sun (BlockShopper), 6 [street address withheld] Road, Rochester purchased by Amanda Broyles
+URL: https://sangamonsun.com/6-willimantic-road-rochester-purchased-by-amanda-broyles
+Capture date: December 9, 2026 (CST), Lane BG. Method: browser.open full text fetch, page crawled 2026-12-10 02:57 UTC per the fetch tool. This re fetch confirms the copy already saved in Round 4 Lane Z evidence file 10.
+
+Full text as fetched:
+"The home at 6 [street address withheld] Road, Rochester was sold on June 25, 2021 by Ashley R. Flemming and Richard A. Baker for $150,000. The buyer was Amanda Broyles."
+"8:03 a.m. Friday, June 25 By Sangamon Sun"
+"The property tax paid for this property in 2019 was $3,570.18. This is 2.38% of the sale price of the home."
+"This home last sold for $140,000 on May 20, 2016."
+"This property is one of six sales in Rochester in June 2021."
+"According to the Illinois State Board of Elections, Ashley R. Flemming has been registered to vote since 2010. Richard A. Baker has been registered to vote since 2010."
+"The Illinois State Board of Elections data shows that there were two registered voters residing at 6 [street address withheld] Road, Rochester as of Oct. 10, 2020: Ashley R. Flemming, 32, and Richard A. Baker, 31."
+"This story was found on BlockShopper.com."
+Additional details: Updated 2024-05-24T22:51:53-05:00
+
+Note by Lane BG: this item names no seller and no buyer for the May 20, 2016 sale. It states only the date and the price. The companion October 2021 item (Round 4 Lane Z evidence file 11, re read for this lane) states the same house sold on Oct. 12 (2021) by the same two sellers to the same buyer for $145,000, and states "This home last sold for $150,000 on June 25, 2021," treating the June version as the prior sale. The two items therefore cannot both be a simple single sale history; see Section 3 of the lane report.

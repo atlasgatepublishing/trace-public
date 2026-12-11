@@ -1,0 +1,9 @@
+TEXT CAPTURE (not a screenshot). Flag: note based item under the Screenshot Proof Rule.
+Sources: browser searches, December 9, 2026 (CST), Lane BG online pass
+1. Joint tenancy: https://www.nolo.com/legal-encyclopedia/illinois-avoiding-probate-31807.html and https://www.greenwood.law/blog/2026/december/surviving-joint-owner-clearing-title-after-a-dea/
+2. Intestacy: Illinois General Assembly, 755 ILCS 5/2-1, https://www.ilga.gov/legislation/ILCS/details?ActID=2104&ChapterID=60&SeqStart=3900000&SeqEnd=5200000
+
+Key text returned:
+Joint tenancy (765 ILCS 1005/1, 1005/1b, 1005/2): property owned in joint tenancy with right of survivorship automatically passes to the surviving owners when one owner dies; no probate is necessary; each joint tenant must own an equal share; the deed must expressly declare joint tenancy, otherwise the default is tenancy in common, and a deceased tenant in common's share passes through that owner's estate. Tenancy by the entirety (765 ILCS 1005/1c) is the spousal form, real estate only, homestead only: on the death of either tenant the survivor retains the entire estate. To clear the record after a joint tenant's death, the survivor typically records an affidavit of survivorship or surviving joint tenant affidavit with a certified death certificate, with the county recorder or through the title company at closing (Greenwood).
+Living trust (Nolo summary): a living trust avoids probate for virtually any asset; the owner creates a trust document naming a successor trustee; real estate must be deeded into the trust during life for the trust to control it.
+Intestacy, 755 ILCS 5/2-1(b), verbatim from the General Assembly text returned: "If there is no surviving spouse but a descendant of the decedent: the entire estate to the decedent's descendants per stirpes."

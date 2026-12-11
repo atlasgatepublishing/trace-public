@@ -1,0 +1,28 @@
+LANE BM EVIDENCE NOTES AND SEARCH LOG
+Prepared December 9, 2026, America Chicago.
+Method: web search and text fetch only. No live browser was used. No person was contacted. Nothing was sent.
+
+SOURCES ALREADY CAPTURED IN THIS INVESTIGATION, RELIED ON BY CITATION, NOT RECAPTURED
+1. Full guest book text, all 11 entries: round-3-back-roads/lane-r-victims-paper/evidence/06-norma-lipskis-obituary-and-guest-book-legacy.txt (Legacy.com, State Journal Register obituary, July 30, 2013, full page text fetch, December 9, 2026). Entry 5 is the Creviston entry quoted in the lane file.
+2. Lane AX capture of the same page: round-6-public-voice/lane-ax-named-persons/evidence/capture-06-legacy-obituary-guestbook.txt
+3. Lane AU fetch note for the same page: round-6-public-voice/lane-au-news-comments/evidence/legacy-lipskis-obituary-guestbook.FETCH.txt (curl copy returned HTTP 403; the text fetch is the usable capture, per that note).
+4. Crime Stoppers notice, page saved as itself: round-8-detectives-board/lane-bd-last-48-hours/evidence/01-crimestoppers-lipskis-notice.html
+5. WCIA cold case article, page saved as itself: round-8-detectives-board/lane-bd-last-48-hours/evidence/03-wcia-cold-case-reopened.html
+6. Episode 55 transcript and claims extraction: lane-a-lipskis-case/podcast-episode-55-transcript.md and lane-a-lipskis-case/podcast-episode-55-claims-extraction.md
+7. Episode 102 transcript: round-6-public-voice/lane-at-podcast-trail/work/transcript-ep102/transcript.txt (searched in full in this lane for July, last, contact, saw, talked, visit, church, Sunday, and week terms; no dated contact with Norma Lipskis appears).
+8. Springfield Unsolved reel captures: round-6-public-voice/lane-ar-facebook/evidence/facebook-springfield-unsolved-reel-1336252984850942.CAPTURE.txt and facebook-springfield-unsolved-reel-896027063557264.CAPTURE.txt (connector metadata captures; zero comments on both reels).
+
+FRESH WEB SEARCHES RUN IN THIS LANE, DECEMBER 9, 2026
+S1. Norma Lipskis Rochester Illinois last seen July 2013. Results: the Crime Stoppers notice only, plus unrelated material. No last seen statement.
+S2. Norma Lipskis with talked, saw her, or visited terms and 2013. Results: no relevant result.
+S3. Lipskis Rochester murder July 25 2013 neighbor saw. Results: the Crime Stoppers notice only, plus unrelated same name material from other states, not used.
+S4. Mel Pat Creviston Norma Lipskis guest book. Results: no independent copy of the guest book entry; the Crime Stoppers notice only on the case.
+S5. 6 [street address withheld] Lipskis July 2013. Results: the Crime Stoppers notice only, plus unrelated material.
+S6. Norma Lipskis Rochester Priority Care or St Luke or church July 2013. Results: no relevant result.
+S7. Norma J. Lipskis obituary guest book 2 weeks ago. Results: no relevant result.
+Conclusion of the fresh sweep: no new dated contact, sighting, call, visit, delivery, church attendance, or transaction for July 11 to July 25, 2013 was found on the open web. Label for each category searched: not found.
+
+BLOCKED ROUTES, WITH EXACT STEPS FOR A LIVE BROWSER AGENT
+B1. Legacy.com guest book full page capture. Step 1: open https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824 in a live browser. Step 2: scroll to Memories and Condolences, confirm 11 entries and the Creviston entry date of July 30, 2013. Step 3: save a full page screenshot or PDF print. Why blocked here: direct download in earlier lanes returned a bot check or HTTP 403 page; the investigation already holds full text fetch captures listed above, so no finding in Lane BM rests on an uncaptured page.
+B2. State Journal Register archive for July and August 2013. Step 1: open the SJ-R article route for the August 4, 2014 people of interest article in a live browser, or run the NewsBank search at Lincoln Library for July 25 to August 31, 2013. Step 2: read any contemporaneous report in full for a last seen or last contact line. Why blocked here: the SJ-R site is paywalled (HTTP 402 in earlier lanes) and NewsBank is a library session. This is the one public source class that could still carry a later dated contact.
+B3. Springfield Unsolved full YouTube video. Step 1: open the video linked from the July 21, 2026 Facebook promo reels (captures listed above). Step 2: transcribe the narration in full and check for any dated sighting or contact claim. Why blocked here: no transcript exists in the investigation and the video itself was not obtained by any lane; the reel captions and zero comment threads are captured and carry no dated contact.

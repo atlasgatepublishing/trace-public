@@ -1,0 +1,61 @@
+# Lane CC, Round 11 Seeds and the Exhaustion Statement
+
+Round 10, coordinator compiled, December 9, 2026. Sources: the Round 10 lane files BR through CD and the Round 9 Lane BQ seeds they carried forward. Labels: documented, reported, alleged in a source, not found, analysis, inference.
+
+## Part 1, Round 11 seeds
+
+Every lead surfaced in Round 10 and not run, grouped by the class of work it needs. Browser items are requirements for a live browser agent; the generic lanes could not run them and did not claim them.
+
+### A. Live browser session items (one session can run most of these)
+1. Sangamon County Recorder session, the single highest value remaining online act: grantor search on Lipskis, parcel search on 23-20.0-129-004, document searches on 2021R28023 and on the newly found second 2021 warranty deed 2021R17410, deed images via Tapestry including any source deed recital, and the instrument sweep (TODI, affidavit of heirship, survivorship). This one session addresses the 2016 acquisition of 6 [street address withheld] by Ashley R. Flemming and Richard A. Baker, the exempt transfer question, and Lane BG's whole mechanism table. (Lanes BG, BP, BY, CD.)
+2. Clericus Magnus probate pull, widened: case type P, Norma Lipskis 2013 to 2016, Eugene Lipskis 2008 to 2010, will deposit search, Lawrence petitioner variant. No round has ever tested the no probate negative at the clerk. (Lanes BG, BW.)
+3. CourtListener in interface session: convert Lane BW's mirror based negatives into in interface negatives for Henton, Lipskis, Sommer, and Marass in opinions and RECAP. CourtListener returned HTTP 403 to text fetches. (Lane BW.)
+4. NamUs public database search with the results screens captured, closing the negative to screenshot standard. (Lane CB item k rests on earlier passes.)
+5. ILETSB officer lookup for Detective Justin Harris, and a by name lookup set for the full 2013 Rochester roster in one session. (Lanes P, BO.)
+6. Sangamon County tax portal session: Treasurer and Assessor owner names for parcel 23-20.0-129-004, tax years 2012 to 2016; a tax bill name change between 2013 and 2017 would independently date the exempt transfer Lane BY could not see in PTAX data. Also the portal sales detail rows beyond the 2021 entry, if any exist. (Lanes BY, CD.)
+7. Secretary of State entity and trademark searches submitted at portal.ilsos.gov: Petticoat Junction, Lipskis, and Spearpoint fuzzy variants. Text fetches cannot submit the forms. (Lanes BN, BX.)
+8. FamilySearch free searches (no account needed for search itself): the SSDI and tree search steps Lane BZ specified step by step for the family names, and the browsable Illinois Probate Records collection 1834344 for the family's earlier paper. (Lane BZ.)
+9. Facebook surfaces: the Springfield Unsolved reel played in full with its caption toggle checked, the Springfield Unsolved YouTube channel video list (whether the full Lipskis video the reel promotes exists under another title), the show Page timeline for Notorious Escapades (which might name the host's producing agency or a date), and in page searches on the Rochester PD, Sheriff's Office, and Crime Stoppers pages. (Lanes AR, AT, BT.)
+10. WCIA media check: the June 29, 2016 article's media and the WordPress JSON figure of 1:44 that Lane BT could not verify after a rate limit, which may indicate a broadcast package exists. Also internal site searches on wcia.com, newschannel20.com, and wandtv.com. (Lane BT.)
+11. True screenshot pass: the Crime Stoppers notice, its Cold Cases archive page, and the WCIA report captured as live screenshots, closing the note based flags carried since Round 8. (Lanes BC, BH, BI.)
+12. Funeral home renderings: the Wilson Park and Boardman Smith pages for the Faloon and family obituaries as the funeral homes themselves render them, and the Park Funeral Homes rendering Lane BZ flagged. (Lanes L, BZ.)
+
+### B. Subscription decision (Terry's alone)
+13. GenealogyBank session: its published title list carries the State Journal Register, July 1, 1974 to December 31, 2018, which covers the full August 4, 2014 people of interest article and all July and August 2013 SJ-R coverage. This is the investigation's longest standing blocked item and the only known online door to it. It requires a paid individual subscription. No lane purchased anything. (Lanes AD, BP, BR.)
+
+### C. In person and library routes (documented, not taken, per the online only instruction)
+14. Lincoln Library: Sangamon Valley Collection obituary card file and NewsDex, the 2013 Rochester city directory pull for [street address withheld], SJ-R microfilm for July and August 2013, and the Rochester Times 2013 run (held at Rochester Public Library District per the Illinois Newspaper Project, per Lane BV). One trip covers most of this class.
+15. IRAD at UIS, Brookens Library: Rochester's three series end by 1962, so IRAD is a family history route only; the modern probate route is the Circuit Clerk, Room 405, 200 South Ninth Street, Springfield, 217-753-6674. (Lane BV.)
+16. County Clerk Room 101: assumed name (DBA) certificate pull for the Petticoat Junction. (Lane BN.)
+
+### D. Drafting items (paper only, nothing sends without Terry's word; FOIA remains the last resort)
+17. The FOIA log request draft for Rochester PD and the Sheriff's Office, testing the podcast host's claimed 200 plus page production administratively: if a production happened, a log or response paper exists. (Round 9 Lane BJ seed, carried.)
+18. The evidence and property log drafts (Round 9 Lane BK) and the whole Lane E and Lane M acquisition stack, regraded against Lane BJ's 16 item target profile of the host's claimed production. Parked, untouched this round, per the exhaustion protocol.
+19. Coroner draft corrections flagged by Lane BP and not made: the inquest record book under 55 ILCS 5/3-3032 replaces the inquest docket wording; the verdict's home is the coroner's file under 3-3025; creation is by summons, not written order. (Lane BP.)
+20. A local agency FBI transmittal draft (the transmittal paper for the evidence Sommer says went to the FBI), identified in Round 4 as uncovered by any existing draft. (Lane Y, Round 4.)
+
+### E. Open web follow ups runnable by generic lanes in Round 11
+21. The Legacy obituary URL re-verification Lane BU left open (its one unclosed item; Lane H's work stands meanwhile).
+22. The Hovey family paper (Lane CD lead): the 2010 Robbin Hovey obituary documents Chip Baker, Kimberly Baker, and granddaughter Ryleigh Baker of Springfield; working that paper may explain on paper why a tipster would list a Kim Baker as a source about Chip Baker. Analysis only, no contact.
+23. The Tracy A. Flemming aggregator lines placing a Flemming relative at 6 [street address withheld] in a 2014 to 2018 window: logged for the Recorder session to test; aggregator data alone proves nothing. (Lane CD.)
+24. The Part 2 capture protocol (Lane BS, Section 5) goes live February 1, 2027: daily feed polling, day of drop capture, hash, transcription, and the three table comparison against episodes 55 and 102. The protocol is written and ready; the February to March 2027 window is a calendar item, not a lane.
+25. SCSO annual reports 2019 to 2022, never obtained in any round, for the reopening corroboration hunt. (Lane BO.)
+26. Travel money records for the Harris out of state trip, 2019 to 2022, as a public records research item. (Round 9 seeds, carried.)
+
+### F. Items that belong to the tipster, not to any lane
+27. Her email to Sheriff Crouch, asked for on December 9, 2026, not yet received as of this writing. When it arrives it is evidence and goes into the file as received.
+28. Her answers to the five written questions sent December 9, 2026, including what first connected Henton for her (her detective material does not explain it at all) and any basis for the Baker names beyond what she sent the detective. Her reasoning is answerable only by her. No lane substitutes for it.
+
+## Part 2, The exhaustion statement
+
+After Round 10, the coordinator's honest statement of what remains unexhausted anywhere online, by class:
+
+1. **Exhausted to scoped negatives (documented, with routes recorded):** the podcast universe (one show, two episodes, full catalog and five directories swept); the video universe (one reel, station channels negative); the public voice and social harvest (Rounds 6 and 10); the Wayback holdings for the 2013 era village, police, sheriff, and Crime Stoppers domains (swept at CDX level; the archive holds the July 2013 Police Beat and the 2013 minutes index, and certified negatives are saved for the items it does not hold); the PTAX 203 state dataset (queried exhaustively for the parcel; the 2016 transfer is absent because exempt transfers generate no row); the federal and Illinois appellate court layer (mirrors and indexes, with the CourtListener in interface conversion still owed, item A3); the state licensing and inspection seams (worked to their era walls); the weather record (closed at hourly resolution); the family paper at the published layer (obituaries, guest books, death index; the genealogy layer is empty for this family on every free route); and the novelty corpus (110 items indexed, every candidate tested).
+2. **Blocked behind a live browser session (online, but not reachable by text lanes):** the Recorder chain and deed images, the Clericus Magnus probate pull, the tax portal's year by year owner names and full sales rows, the SOS form searches, the ILETSB lookup for Harris, the NamUs results screens, the Facebook surfaces, and the funeral home renderings. Twelve items, listed in Part 1A. This is the largest remaining online class, and every item in it is specified step by step in the lane files.
+3. **Blocked behind a subscription (Terry's spending decision):** GenealogyBank for the SJ-R run 1974 to 2018 (item B13), and Tapestry per search pricing for deed images inside item A1.
+4. **In person only:** the Lincoln Library complex, the Rochester Times 2013 run, Room 405 and Room 101 at the courthouse, and IRAD for pre 1962 family paper. Documented with addresses and holdings in Lanes BV and BR; not taken under the online only instruction.
+5. **FOIA, the last resort, parked:** the acquisition stack (Lane E, Lane M, Lane BK drafts and the items in Part 1D) exists, is regraded in part, and has not been sent. Nothing in Round 10 drafted anything new.
+6. **The family and the tipster:** the estate route through Norma's family remains documented and not pursued; the tipster's outstanding material (Part 1F) arrives on her schedule or not at all. No lane can close these.
+7. **What no route online can produce:** the July 2013 duty roster and the ILETSB training history printout (both sit inside agency records; the roster is a FOIA item and the printout likewise), the incident report and CAD printout, the evidence log itself, and any 911 audio (gone on retention paper unless a copy entered a case file in 2013). These are the spine items. They were never online. The exhaustion of the online record does not touch them, and this statement does not pretend otherwise.
+
+Bottom line: the online public record on this case has now been worked to the bottom in every class the lanes could reach, and the remainders are itemized above with their walls named. What is left is a browser session, a subscription decision, a library trip, the tipster's own pending answers, and, last, the FOIA stack.

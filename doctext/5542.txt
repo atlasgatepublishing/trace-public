@@ -1,0 +1,10 @@
+SOURCE SAVED AS FETCHED, Sublane B, Round 7
+URL: https://blockshopper.com/sales/il/sangamon-county/cities/mechanicsburg
+Fetched: December 9, 2026 (CST), page crawl shown as December 5, 2026 20:24 UTC
+Publisher: BlockShopper, Mechanicsburg, IL Real Estate Sales list (Sangamon County)
+
+Relevant entry, complete as printed on the list page:
+401 South 04th Street, Mechanicsburg, IL 62545
+Date, Nov. 17, 2022, Price, $324,000, Seller, Andrew Henton, Buyer, JR Juan Huerta
+
+The same list page was read in full for any 2545 River Bluff entry and any other Henton entry. No entry for 2545 River Bluff Rd, no entry for Lot 13 or Buckhart Lake Estates, and no other Henton sale appears on the fetched list, which runs from April 12, 2022 sales through October 21, 2026 sales. The November 7, 2022 lot purchase therefore is not in this BlockShopper city list as fetched. Label: a scoped negative for this page only.

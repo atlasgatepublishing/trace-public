@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: Crime Stoppers cashfortips.us
+URL: https://www.cashfortips.us/Archives/Cold-Cases/category/cold-cases
+HTTP status (curl): 200
+Saved file: cashfortips-cold-cases-archive.html (45868 bytes)
+Method: curl saved page copy (HTML source as returned)

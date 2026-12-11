@@ -1,0 +1,6 @@
+URL: https://sangamonsun.com/weekly-recap-of-sangamon-county-home-sales-during-week-ending-feb-11
+Fetched: 2026-12-09 (browser.open, page crawled 2026-12-10 02:32 UTC in tool output)
+Source: Sangamon Sun, Weekly recap of Sangamon County home sales during week ending Feb. 11, published Feb 12, 2023, citing BlockShopper.com
+Extract:
+420 Parkview Drive, Rochester, $272,000, Property Tax (2020): $6,292.74, Buyer: Matthew W. and Tiffani L. Marass, Seller: Michael D. Reardon
+Label in Lane BA: Reported (BlockShopper republication, deed not read)

@@ -1,0 +1,151 @@
+# Master Timeline, Lane AY Records Forensics
+
+## the tipster, Henton, Lipskis Investigation, Atlas Gate Publishing
+
+Round 6, Lane AY. Prepared December 9, 2026 (CST). Internal research document. Not for publication in this form.
+
+### How this timeline was built
+
+Every dated assertion found in the sources the investigation holds was plotted in date order: Round 1 Lanes A through G, Round 2 Lanes H through N, Round 3 Lanes O through W, Round 4 Lanes Y through AI, Round 5 Lanes AJ through AQ, the Episode 55 transcript and claims extraction in Lane A, and the Round 6 harvest available when this lane ran (Lane AT work files only; Lanes AS and AU held no files yet, labeled Not found for Round 6 harvest content beyond Lane AT).
+
+Labels: Documented means taken from an official record, an agency or quasi official public notice, a primary document, or the named source itself. Reported means stated by a named news outlet or named secondary source. Alleged in a source means claimed by a tipster, a private aggregator, a social post, or a speaker whose claim no record obtained confirms. Not found means searched for and not located in the sources named.
+
+No entry in this timeline states or implies that any named person committed or was involved in the murder of Norma J. Lipskis. No source held names any person as a suspect in that death.
+
+## The plot
+
+| Date asserted | Assertion | Source | Label |
+|---|---|---|---|
+| April 9, 1935 | Norma J. Fisher born in Athens, Illinois | Obituary, via Lane A | Documented |
+| August 29, 2008 | Eugene J. Lipskis, her husband, dies | His obituary, via Lane A | Documented |
+| October 2008 | Tim Sommers states he started in law enforcement as a full time Rochester officer | Episode 55 transcript at 01:14, via Lane A claims extraction | Alleged in a source (speaker's own account, no record obtained confirms it) |
+| 2013, no month | Andrew Henton's law enforcement career began in 2013, no month and no first agency named | Spearpoint Tactics biography, via Lane B | Documented (that the site states it) |
+| October 3, 2013 | Date Lane J works from as the certification recording date in its academy window analysis; the lookup itself does not print course dates | Lane J academy analysis | Reported (lane analysis of ILETSB lookup fields) |
+| July 25, 2013, about 9:38 p.m. | Rochester Police respond to [street address withheld], Rochester; Norma Lipskis found unconscious on her bathroom floor; death determined after medical personnel arrive | Crime Stoppers notice, via Lane A | Documented |
+| July 25, 2013, about 9:40 p.m. | Same response, time given as about 9:40 p.m. | WCIA, June 29, 2016, via Lane A | Reported |
+| July 25, 2013, about 9:30 p.m. | Same response, time given as about 9:30 p.m. | Springfield Unsolved summary, via Lane A | Alleged in a source |
+| July 25, 2013 | Victim age given as 78 | Obituary and birth date arithmetic, via Lane A | Documented |
+| July 25, 2013 | Victim age given as 70 | Crime Stoppers notice; WCIA; Midwest Crime Ledger, via Lanes A and K | Documented (notice) and Reported (WCIA) |
+| July 25, 2013 | Sommers states he and trainee Officer Caleb Johnson, two to three weeks out of the academy, took the 9:38 p.m. call | Episode 55 transcript at 04:21, via Lane A claims extraction | Alleged in a source (speaker's own account) |
+| July 29, 2013, morning | Rochester Police and the Sangamon County Coroner's Office ask the Sangamon County Sheriff's Office to assist; after review of the evidence the death is determined to be a homicide | Crime Stoppers notice, via Lane A | Documented |
+| July 29, 2013 | Restatement that Rochester contacted the Sheriff's Office and the Coroner's Office for assistance | Midwest Crime Ledger post, October 2026, via Lane K | Reported (social post) |
+| July 29, 2013 | Short death notice published | The State Journal Register, via Legacy.com, Lane A | Documented |
+| July 30, 2013 | Full obituary published | The State Journal Register, via Legacy.com, Lane A | Documented |
+| August 10, 2013 | Visitation and memorial service, Wilson Park Funeral Home, Rochester | Obituary, via Lane A | Documented |
+| August 4, 2014 | Sheriff's Office reports it has developed people of interest; no person named | The State Journal Register, headline and opening lines only, via Lane A | Reported |
+| 2015 through 2016 | Andrew Henton listed as a Village of Rochester employee, reported pay $42,728 in 2015, job title listed as N/A | GovSalaries republication, via Lane B | Documented (as republished payroll) |
+| 2016 | Andrew Henton listed as a new Sangamon County Sheriff's Office employee, Patrol | Sheriff's Office 2017 Annual Report, via Lane B | Documented |
+| July 6, 2016 | Date line carried on the Crime Stoppers Lipskis notice itself | Crime Stoppers notice, via Lane H archive comparison | Documented |
+| June 29, 2016, updated June 30, 2016 | Cold case report gives cause as head injuries from blunt force trauma, weapon never determined | WCIA, via Lane A | Reported |
+| 2016 program window | Crime Stoppers Cold Case Homicide Enhanced Reward Program: $5,000 enhanced reward, Lipskis tip deadline September 30, 2016, program later extended to October 31, 2016, reward then reverting to the standard $1,000 maximum per the case notices | Crime Stoppers program notices, via Lane A | Documented |
+| 2017 | Crime Stoppers board policy sets a standing homicide reward maximum of up to $5,000 | Crime Stoppers policy, via Lanes AC and AQ | Documented (as reported by those lanes from the policy) |
+| 2017 | Detective Harris returned to Rochester Police Department; about 2020 he reopened the investigation with more interviews and follow up, per Sommers | Episode 55 transcript at 19:21, via Lane A claims extraction | Alleged in a source (speaker's account) |
+| 2017 | Deputy Andrew Henton testifies as a Tactical Response Unit member in Illinois Labor Relations Board case S CA 16 133 | ILRB Recommended Decision and Order, via Lanes B and C | Documented |
+| June 25, 2021 | House at 6 [street address withheld] Road last sold for $150,000, per one passage of a Sangamon Sun item | Sangamon Sun (BlockShopper), via Lane K | Reported |
+| October 12, 2021 | Same item's headline and lead state the same sellers sold the same home to the same buyer for $145,000, dated October 12, 2021 | Sangamon Sun (BlockShopper), via Lane K | Reported |
+| February 2, 2025 | Notorious Escapades Episode 55, Norma Lipskis, published; run time listed as 58 minutes, 9 seconds; guest described as Chief Tim Sommers, first on scene | Podcast directories and RSS feed, via Lanes A and H | Documented |
+| February 6, 2025 | Springfield Leaks shares the episode, describing the case as a cold case | Facebook post, via Lane A | Reported |
+| July 21, 2026 | Springfield Unsolved promotes its video treatment, captioned in part Initially Called a Fall | Facebook promotion, via Lane A | Alleged in a source (the fall characterization) |
+| September 24, 2026, about 8:45 a.m. | Off duty, in an office issued truck, Henton strikes a man in a marked crosswalk at South Ninth and East Monroe, Springfield; one citation, failure to yield to a pedestrian | News coverage citing Springfield Police report and county release, via Lanes B and G | Documented and Reported |
+| September to October 2026 | Sheriff's Office characterizes the pedestrian's injuries as non life threatening; WCIA renders the office's position as expected to be ok | Sheriff's Office statements, via Round 5 lanes | Reported |
+| September to October 2026 | Springfield Police crash report, obtained by The State Journal Register under FOIA, records 14 broken ribs and a lacerated kidney and notes the pedestrian had the right of way | Crash report, via Round 5 lanes | Documented |
+| October 2, 2026 | Sheriff's Office releases two dashcam videos and calls the crash an unfortunate accident, no phone or computer distraction found | Sheriff's Office release, via Lane G | Documented |
+| October 15, 2026 | Not guilty plea entered on Henton's behalf in the failure to yield case; he does not appear | Court coverage, via Lanes B and G | Reported |
+| October 24 and 25, 2026 | Midwest Crime Ledger posts about the Lipskis case soliciting information, describing an unsolved homicide | Facebook post, via Lanes A and K | Reported |
+| October 3, 2024 | Giglio aggregator profile page for Andrew James Henton first published, per the page's own Open Graph stamps | Saved MHT head metadata, via Lane H | Documented (site's own stamps, private aggregator) |
+| October 30, 2024 | Same profile page last modified, per the same stamps | Saved MHT head metadata, via Lane H | Documented (site's own stamps, private aggregator) |
+| November 24, 2026 | Henton's age reported as 36 | Illinois Times, via Lane B | Reported |
+| December 1, 2025 | Sangamon County compensation report lists Henton, Andrew, employee number given in Lane G, total compensation $123,015.97 | County Auditor report, via Lane G | Documented |
+| December 6, 2026, 23:00:26 GMT | Notorious Escapades Episode 102 published, per the show RSS feed held by Lane AT | Lane AT work feed.xml | Documented (feed stamp) |
+| December 9, 2026 | Investigation opened on the the tipster tip; artifacts hashed by this lane December 9, 2026 CST | Tip intake and this lane | Documented |
+| January 11, 2027 | Pretrial set in the 2026 failure to yield case, a future date on this record | Via Lanes B and G | Reported |
+| February 24, 2027 | Spearpoint Tactics lists a class in Rochester, Illinois, a future date on this record | Spearpoint Tactics, via Lane B | Documented |
+
+### Assertions searched for and not found on any date
+
+1. Any record placing Andrew Henton at [street address withheld], on the July 25, 2013 call, with Rochester Police in 2013, or in any role in the Lipskis investigation at any date. Not found, all lanes.
+2. Any named suspect, person of interest by name, arrest, or charge in the Lipskis case. Not found, all lanes.
+3. Any autopsy report, coroner's inquest record, or police report narrative for the Lipskis case in public sources. Not found, Lane A.
+4. Any screenshot image files (PNG or JPG) anywhere in the investigation folders, and therefore any screenshot capture dates. Not found, this lane, December 9, 2026.
+5. Round 6 harvest files in Lanes AS and AU at the time this lane ran. Not found; only Lane AT work files (ep102.m4a and feed.xml) existed.
+
+## Contradictions the plot actually produces
+
+Each item below is stated neutrally as two sources disagreeing, nothing more. Inclusion here does not resolve either side.
+
+C1. Victim age. The obituary and the April 9, 1935 birth date give 78. The Crime Stoppers notice, WCIA, and Midwest Crime Ledger give 70. Two sources disagree with the primary document and with each other's groupings across retellings.
+
+C2. Street suffix. The Crime Stoppers notice gives 6 [street address withheld] Dr. in its location line and 6 [street address withheld] Road in its body text. The later property record uses Road. WCIA uses Drive. One official notice disagrees with itself; later sources split both ways. The Episode 55 transcript, as transcribed, renders the name as Willamantic, a third spelling, in a transcript, not in a record.
+
+C3. Response time. Crime Stoppers gives about 9:38 p.m. WCIA gives about 9:40 p.m. Springfield Unsolved gives about 9:30 p.m. Three sources give three times for the same response.
+
+C4. Who asked whom on July 29, 2013. The Crime Stoppers notice states Rochester Police and the Coroner's Office asked the Sheriff's Office to assist. The Midwest Crime Ledger post of October 2026 states Rochester contacted the Sheriff's Office and the Coroner's Office for assistance. The two sources place the Coroner's Office on opposite sides of the request.
+
+C5. Restaurant name. The obituary gives Petticoat Junction Restaurant. Springfield Unsolved summaries give Petty Coat Junction. Two sources disagree on the name.
+
+C6. The 2021 house sale. One Sangamon Sun item states in its headline and lead a sale for $145,000 dated October 12, 2021, and in its body a last sale for $150,000 on June 25, 2021, with the same sellers and the same buyer. The single source disagrees with itself on price and date.
+
+C7. Reward after the 2016 program. The 2016 case notices state the reward reverted to the $1,000 maximum after the deadline, and Lanes AC and H note those notices still carried that wording years later. The Crime Stoppers board policy of 2017, as reported by Lanes AC and AQ, sets a standing homicide maximum of up to $5,000. The case notices and the board policy disagree on the figure a reader would rely on.
+
+C8. Injury findings as stated. WCIA in 2016 reports head injuries from blunt force trauma and no weapon determined. In Episode 55, as extracted, Sommers states the coroner's finding as bludgeon and puncture wounds and the weapon only as a blunt object. The two sources describe the findings in different terms. Neither description comes from an autopsy document held by the investigation.
+
+C9. The Brady premise. The tip's reading, as recorded in the intake and Lane C, is that Henton was added to the Brady List. The linked aggregator page itself, read in full from Terry's saved copy, states that no records of previously disclosed Brady material are available for him and that a profile is not an allegation, finding, or adverse determination. The tip's reading and the linked page disagree.
+
+C10. The 2026 crosswalk injuries. The Sheriff's Office characterized the pedestrian's injuries as non life threatening, rendered by WCIA as expected to be ok. The Springfield Police crash report, obtained by The State Journal Register under FOIA, recorded 14 broken ribs and a lacerated kidney. The office's characterization and the crash report's recorded injuries disagree in severity as stated.
+
+C11. State's Attorney FOIA officer identity. The county FOIA list names Joel Benoit. A Public Access Counselor determination dated September 30, 2025 names Jason P. Young. Two official listings disagree; the Lane E draft flags the conflict and resolves nothing.
+
+### Pairs checked that do not contradict
+
+1. Episode run time: directories list 58 minutes, 9 seconds. The held audio measures 3488.792 seconds, which rounds to 58 minutes, 9 seconds. No disagreement.
+2. Henton employment sequence: Spearpoint states a career beginning in 2013 with no agency; GovSalaries opens Village of Rochester coverage in 2015; the Sheriff's 2017 Annual Report lists him as a new employee of 2016. These sources do not state the same fact, so they do not contradict each other. The 2013 month and first agency remain Not found, which is a gap, not a contradiction.
+3. First response names: the podcast description calls Sommers first on scene; his transcript account says he and trainee Caleb Johnson took the call. The second statement adds a name; it does not contradict the first.
+
+## Evidence basis: capture backed against note based (added under the December 9, 2026 screenshot proof rule)
+
+Rule applied: a written transcription or a lane's notes do not count as proof. An entry is CAPTURE BACKED only when the investigation holds the artifact itself (the file, a page save, a browser print PDF, a downloaded original, or a screenshot image). Every other entry is NOTE BASED, with the reason stated. Note based does not mean false; it means the proof standard for publication is not yet met for that entry.
+
+### Capture backed entries in the plot above
+
+1. February 2, 2025 episode publication and its content: the audio file itself is held (Lane A, podcast-episode-55-norma-lipskis.m4a), and the RSS feed is held (Lane H and Lane AT copies). Every Episode 55 transcript assertion in the plot is therefore capture backed through the held audio, as transcribed by Lane A.
+2. October 3, 2024 and October 30, 2024 Giglio profile stamps: the MHT page save is held (Lane C).
+3. December 6, 2026 Episode 102 publication stamp: the feed document and the audio file are held (Lane AT).
+4. The tip itself: the screenshot the tipster sent is held as a JPEG image at ~/workspace/user/files/10712_50_o2yh.jpg, outside the investigation tree, EXIF DateTimeOriginal December 9, 2026, 7:28:03 p.m. device clock, 945 by 2048 pixels. Capture backed.
+5. The ILETSB lookup and Circuit Clerk case assertions that rest on the Lane G browser pass PDFs (cases 2024TR011648 and 2026TR012793, the name search, the ILETSB detail) are capture backed by those print PDFs, which are page captures in PDF form, not screenshots in image form.
+6. County Board packet assertions that rest on Lane AJ downloads are capture backed by the downloaded PDFs themselves.
+
+### Note based entries, with the reason for each group
+
+1. NOTE BASED: every 2013 case fact taken from the Crime Stoppers notice (response time, the July 29 request, the homicide determination, the notice date line of July 6, 2016). Reason: the investigation holds Lane A and Lane K notes and Lane H's Wayback CDX index files and text comparison, but no screenshot, page save, or downloaded copy of the notice itself. The notice page is on the Blocked Captures list below.
+2. NOTE BASED: every obituary fact (birth date, age 78, funeral dates, the husband's 2008 death). Reason: read by Lane A on Legacy.com; no capture of the obituary page is held.
+3. NOTE BASED: every WCIA fact (the 9:40 p.m. time, blunt force trauma, weapon not determined). Reason: read by Lane A as page text; no capture of the WCIA page is held.
+4. NOTE BASED: the August 4, 2014 people of interest report. Reason: only the headline and opening lines were ever obtained, through search text; no capture and no full text is held.
+5. NOTE BASED: GovSalaries employment windows and the Spearpoint career start line, as plotted. Reason: read and summarized by Lane B; the one capture held, the Secretary of State Spearpoint detail PDF, covers the entity record, not the biography page or the payroll pages.
+6. NOTE BASED: the Sheriff's 2017 Annual Report new employee line, the ILRB testimony line, and the December 1, 2025 compensation line, as plotted. Reason: Lane B and Lane G notes and one evidence text line; the underlying report PDFs are not held as captures, except where the Lane G ILETSB detail PDF happens to overlap.
+7. NOTE BASED: the 2021 house sale figures. Reason: Lane K read the Sangamon Sun item; no capture of that page is held.
+8. NOTE BASED: all Facebook material (Springfield Leaks, Springfield Unsolved, Midwest Crime Ledger posts and reels). Reason: read through search summaries or the Facebook connector by earlier lanes; no screenshot or page save of any of those posts is held in the investigation folders. The October 1, 2026 aggregator screenshot described by Lane B is a description of a screenshot, not the screenshot itself, and is NOTE BASED for the same reason.
+9. NOTE BASED: the September and October 2026 crash coverage, the injury characterizations, and the court plea entries, as plotted. Reason: news and agency statements summarized by Lanes B, G, and the Round 5 lanes; the crash report itself is not held. The two clerk case PDFs capture the docket and overview only, not the crash report or the news pages.
+10. NOTE BASED: the Crime Stoppers 2017 reward policy line. Reason: reported by Lanes AC and AQ from the policy; no capture of the policy document is held.
+
+### Effect on the contradictions list
+
+Contradictions C1 through C7 and C9 through C11 each rest on at least one NOTE BASED side, as grouped above, except as follows: C9's aggregator page side is capture backed (the held MHT), while the tip's reading is capture backed only as the held tip screenshot and intake note. C8's Episode 55 side is capture backed through the held audio; its WCIA side is NOTE BASED. No contradiction in the list is capture backed on both sides yet. That is the honest state of the file, and it is why the captures below matter.
+
+## BLOCKED CAPTURES list
+
+Captures that require the live browser, which this lane cannot operate. Each entry gives the exact URL where a held source supplies one, and what must be captured. Where no exact URL is held, that is stated instead of a URL being invented.
+
+B1. ILETSB Officer Lookup. URL: https://beta.ptb.illinois.gov/ptbid-lookup/home/publicportal (entry point also at https://ptb.illinois.gov/resources/officer-lookup). Capture: full page screenshots of the search result row for Last Name Henton, First Name Andrew, and of the officer detail view, showing PTB ID, employing agency, initial certification date, current certification status, and any decertification entry, including a no results screen if that is the result.
+B2. Crime Stoppers Lipskis notice. URLs: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis and the Archives form https://www.cashfortips.us/Archives/Cold-Cases for the index entry. Capture: full page screenshot of the whole notice, top to bottom, showing its date line, the 9:38 p.m. time, both street suffix forms, and the reward text.
+B3. WCIA cold case report. URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/ . Capture: full page screenshot showing the publication and update dates, the 9:40 p.m. time, the age figure, and the blunt force trauma passage.
+B4. Obituary. URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824 . Capture: full page screenshot of the obituary text, including birth and death dates and the funeral arrangements.
+B5. The State Journal Register, August 4, 2014. URL: https://www.sj-r.com/story/news/crime/2014/08/04/police-pursuing-leads-in-rochester/36740671007/ . Capture: full page screenshots of the complete article, not only the headline and opening lines.
+B6. Giglio profile page, image form. URL: https://giglio-bradylist.com/individual/andrew-james-%20henton . Capture: full page PNG screenshots, top to bottom. Note: the MHT page save is already held and is capture backed; this item is only for image form proof under the screenshot rule.
+B7. Spotify episode page, image form. URL: https://open.spotify.com/episode/43W7DDSi29Se8EDlgLbpTc . Capture: full page PNG screenshot of the episode page. Note: the MHT save is already held; this item is only for image form proof.
+B8. Sangamon County Circuit Clerk case search (Clericus Magnus). Exact session URL: Not found in the held sources; Lane G and Lane L identify it only as the Clerk's official Records Lookup page. Capture: screenshots of a name search for Lipskis, Norma, all years, and again with case type P for 2013 and 2014, including any no results screen, plus a re pull of case 2026TR012793's docket sheet showing every entry.
+B9. Secretary of State Business Entity Search. URL: https://apps.ilsos.gov/businessentitysearch . Capture: screenshots of a search by manager name for Henton, to sit beside the held entity detail PDF for Spearpoint Tactics.
+B10. National Police Index. URL: https://national.cpdp.co . Capture: screenshots of the Illinois search result for Henton, Andrew, including any employment stints shown and any no results screen.
+B11. Facebook material. Exact URLs: Not found in the held sources; the sources identify the items by platform and identifier only. Capture, through the Facebook connector or a live session: the Springfield Unsolved reels 896027063557264 and 1336252984850942 (July 21, 2026), the Springfield Leaks post of February 6, 2025, the Midwest Crime Ledger post of October 24 and 25, 2026, and the October 1, 2026 post carrying the aggregator page screenshot described by Lane B. Screenshots of each post and its caption, in full.
+B12. Sangamon County Assessor and GIS parcel page for 6 [street address withheld], Rochester. Portal named in the held sources: tax.sangamonil.gov and the Parcel Viewer GIS; no exact page URL is held. Capture: screenshots of the parcel page showing parcel number, property class, year built, living area, assessed values by year, and the sales history table.
+B13. Illinois State Board of Elections Campaign Disclosure. Portal: elections.il.gov, Campaign Disclosure, Searches. Capture: screenshots of the Contributions Search, Officer Search, and Candidate Search results for Henton, Andrew, 2013 to the present, including any no results screens, per Lane L.
+B14. Crime Stoppers reward policy and program pages. URLs held: https://www.cashfortips.us/Newsroom/program-initiated-to-help-resolve-unsolved-homicide-cases and https://www.cashfortips.us/Archives/News/cold-case-reward-program-extended . Capture: full page screenshots of both program notices and of the 2017 board policy document if the site carries it, to settle contradiction C7 on captures rather than notes.

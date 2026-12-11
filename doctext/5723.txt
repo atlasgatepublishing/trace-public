@@ -1,0 +1,45 @@
+Lane BW evidence log, December 9, 2026 (Central). Text routes only. No accounts, no purchases, nothing sent.
+
+ITEM BW-E1. Carlock sanctions opinion, full text read.
+Document: Estate of Amon Paul Carlock, Jr. v. Neil Williamson, as Sheriff of Sangamon County, et al., No. 08-3075 (C.D. Ill.), Opinion, Filing 478, entered September 6, 2012, Judge Sue E. Myerscough.
+Source URL (verbatim from search results): https://docs.justia.com/cases/federal/district-courts/illinois/ilcdce/3:2008cv03075/43631/478
+Key passages read in full text on December 9, 2026:
+1. "the County's 180-day deletion policy applied only to the County e-mail server. The documents on the jail server were not deleted."
+2. Wayne Rovey, Information Systems Director for Sangamon County, testimony as summarized by the court: he first learned of the litigation hold May 23, 2008, more than 180 days after Carlock's death, and knew the e-mails would be deleted.
+3. "Defendants submitted an e-mail transaction log showing the date, sender/receiver, and subject line for e-mails sent by those individuals who could send or receive e-mail in the jail, including Strayer, Guy, Cain, Brauer, Powell, West, and Beckner. See E-Mail Transaction Log for September 28, 2007 through January 28, 2008 (d/e 346, 364-1). The only e-mail subject lines that refer to Carlock were e-mails sent to or received from Defendants' attorneys."
+4. Holding: "the failure to suspend the 180-day deletion policy and the resultant deletion of any e-mails from the relevant time period was mere negligence and not bad faith"; Renewed Motion for Sanctions and Motion for Appointment of a Special Master (d/e 401) DENIED.
+
+ITEM BW-E2. Carlock summary judgment opinion.
+Document: Carlock v. Sangamon County IL et al, 3:2008cv03075, Document 527 (C.D. Ill. 2013), opinion entered October 3, 2013, Judge Myerscough.
+Source URL: https://law.justia.com/cases/federal/district-courts/illinois/ilcdce/3:2008cv03075/43631/527/
+Effect per the opinion header: summary judgment denied in full to Dr. Maurer, Dr. Maher, and Sgt. Guy; granted in part and denied in part to the remaining county defendants; case set for a settlement conference October 11, 2013 before Judge Harold A. Baker.
+
+ITEM BW-E3. Carlock docket, early paper.
+Document: Opinion at docket entry 71, November 21, 2008, Judge Jeanne E. Scott, denying the Estate's motion compelling disclosure, for a protective order, and for sanctions (d/e 54).
+Source URL: https://dn710607.ca.archive.org/0/items/gov.uscourts.ilcd.43631/gov.uscourts.ilcd.43631.71.0.pdf
+Note: the archive.org host is the RECAP archive copy of the same filing.
+
+ITEM BW-E4. Bruce v. Guernsey, Seventh Circuit.
+Citation: Bruce v. Guernsey, 777 F.3d 872 (7th Cir. 2015), Wood, Chief Judge.
+Source read: case law summary and opinion text excerpts at https://case-law.vlex.com/vid/bruce-v-guernsey-no-889231338 and the Federal Reporter volume PDF at https://static.case.law/f3d/777/case-pdfs/0872-01.pdf
+District court case: Bruce v. Guernsey et al, No. 3:2012cv03197 (C.D. Ill.), filed July 30, 2012, defendants include Justin Harris and the Rochester Police Department. Source: https://dockets.justia.com/docket/illinois/ilcdce/3:2012cv03197/55722
+District court opinion (2013), Judge Myerscough, CaseMine summary at https://www.casemine.com/judgement/us/5914f94dadd7b049349a1745 : motions to dismiss granted, counts dismissed without prejudice with leave to replead.
+Seventh Circuit disposition: judgment for Harris AFFIRMED; reversed and remanded as to Guernsey.
+
+ITEM BW-E5. Blankenship federal dockets (Justia Dockets and Filings, public index).
+Source page read in full: https://dockets.justia.com/search?parties=Jacob%20Blankenship
+Entries on that page:
+1. Blankenship v. Johnson et al, filed March 7, 2024, as 3:2024cv00683, Plaintiff Jacob Blankenship, Defendants Kaleb Johnson and Brian Jaeger, Cause of Action 28 U.S.C. 1346 Tort Claim.
+2. Blankenship v. Dudley et al, filed March 7, 2024, as 3:2024cv00682, Defendants Joshua David Dudley and Brain Jaeger (spelling as shown), same cause.
+3. Blankenship v. McKillop et al, filed March 7, 2024, as 3:2024cv00684, Defendants Christophor McKillop and Brain Jaeger, same cause.
+4. Blankenship v. City of Marshall, Illinois et al, filed August 24, 2023, as 3:2023cv02918, 42 U.S.C. 1983 Prisoner Civil Rights.
+5. Blankenship v. City of Marshall, Illinois et al, filed August 21, 2023, as 2:2023cv02180, 42 U.S.C. 1983 Prisoner Civil Rights.
+Companion opinion: Blankenship v. City of Marshall, Illinois, No. 3:23-cv-02918-SPM (S.D. Ill.), Memorandum and Order, Judge McGlynn, merit review February 28, 2024 and dismissal with prejudice April 10, 2024. Sources: https://hallapproved.com/il/cases/federal/district/2024/9691000/ and https://dockets.justia.com/docket/illinois/ilsdce/3:2023cv02918/97907 (transfer from C.D. Ill. No. 2:23-cv-02180 on August 24, 2023).
+
+ITEM BW-E6. CourtListener direct fetch wall, this session.
+On December 9, 2026, direct text fetches of CourtListener search pages (opinions and RECAP types) returned HTTP 403, access denied. Not retried. Prior captures in this investigation, saved December 9, 2026 in round-5-public-exhaustion/lane-ak-appellate-federal/evidence/, record: CourtListener opinions search for the quoted query "Andrew Henton", 0 Results; CourtListener RECAP search for the quoted query "Andrew Henton", 0 Results; CourtListener opinions search for the quoted query "Norma Lipskis", 0 Results. A site limited web search, site:courtlistener.com Lipskis, returned no results in this lane.
+
+ITEM BW-E7. Carlock settlement paper.
+1. Sangamon County Board, Special Session agenda, August 20, 2014, Resolution item 2: "Resolution approving a settlement agreement with the estate of Amon Paul Carlock, Jr." Source: https://sangamondepartments.blob.core.windows.net/dnnfiles/Clerk/County-Board/documents/AgendaAugust202014.pdf
+2. Illinois Times, October 16, 2014, "The most expensive lawsuit": settlement made final in September 2014, $2.6 million to the widow per that report (the August 21, 2014 Illinois Times report gives $2.575 million to the plaintiffs), no admission of liability, total taxpayer cost nearly $5.3 million including defense. Sources: https://npaper-wehaa.com/illinoistimes/2014/10/16/?article=2357227 and https://npaper-wehaa.com/illinoistimes/2014/08/21/?page=1&article=2311321
+3. Prison Legal News, February 1, 2022, case table: Estate of Carlock v. Williamson, USDC (C.D. Ill.), Case No. 08-3075 (2008), Conclusion: Settlement, Damages 2600000, Attorney Fees 2700000. Source: https://www.prisonlegalnews.org/news/2022/feb/1/another-death-taser-sangamon-county-illinois-jail/
