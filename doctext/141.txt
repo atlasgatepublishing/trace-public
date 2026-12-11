@@ -1,0 +1,45 @@
+Capture date: December 9, 2026
+Source: Legacy.com, Norma J. Lipskis short death notice, published by the State Journal
+Register, July 29, 2013
+Source URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-
+obituary?id=32233755
+Method: full page text fetch of the page above on December 9, 2026. A direct HTML download
+the same day returned only a 403 bot check page, saved separately as file 04b in this folder
+as the record of that attempt. The text below is the complete substantive page text returned
+by the fetch.
+Finding supported: Sections 1 and 4 of the lane file (the July 29, 2013 death notice, final
+arrangements to be published later, Wilson Park Funeral Home serving the family, no cause or
+manner of death stated).
+
+PAGE TEXT AS FETCHED:
+
+Norma J. LIPSKIS
+
+FUNERAL HOME
+Wilson Park Funeral Home - Rochester
+200 East Main Street
+Rochester, Illinois
+
+Norma LIPSKIS Obituary
+
+Norma J. Lipskis
+
+ROCHESTER, IL - Norma J. Lipskis, 78, passed away Thursday, July 25, 2013, at her home.
+Final arrangements will be published later in the SJ-R. Wilson Park Funeral Home in
+Rochester is serving the Lipskis Family.
+
+To plant trees in memory, please visit the Sympathy Store.
+
+Memories and Condolences for Norma LIPSKIS: 0 Entries
+
+Memorial Events for Norma LIPSKIS
+Funeral services provided by: Wilson Park Funeral Home - Rochester, 200 East Main Street,
+Rochester, IL 62563, Call: (217) 498-7161
+
+Additional Details
+Name: Norma LIPSKIS Obituary (2013) - Rochester, IL - The State Journal-Register
+Description: Norma J. Lipskis ROCHESTER, IL - Norma J. Lipskis, 78, passed away Thursday,
+July 25, 2013, at her home. Final arrangements will be published later in the SJ-R. Wilson
+Park Funeral Home in Rochester i
+Published: 2013-07-29T00:00:00.000Z
+

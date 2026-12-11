@@ -1,0 +1,18 @@
+# FOIA ANSWER LOG, Sangamon County Sheriff's Office
+
+The seven items Atlas Gate Publishing sent the Sangamon County Sheriff's Office on December 9 to 10, 2026 (send log: Q1 and packet drafts F1, F8, F14, F15, F16, F20), which the office logged as R008355 through R008361. State after the office's production of December 10, 2026, filed in this folder. Updated December 10, 2026.
+
+| Send | Item | Office reference | State after December 10, 2026 production | Clock |
+|---|---|---|---|---|
+| F16 (packet draft 16) | FOIA request log, January 1, 2013 to present | R008356-121026 | Answered three ways at once: partial release (three name filtered portal search captures with the requester name column redacted), a Section 3(e) extension to January 8, 2027, and a recurrent requester designation promising an initial response within 21 business days | Initial response due January 8, 2027 on the office's own weekday count, or January 12, 2027 excluding the December 25 and January 1 holidays; PAC review of the redaction denial on or before February 8, 2027 |
+| F8 (packet draft 8) | Detective assignment records, case file index, status and disposition records, property log pages, retention and disposal records | R008359-121026 | Denied in full under 5 ILCS 140/7(1)(d)(i) and (vii), ongoing investigation ground stated for the whole request | PAC Request for Review on or before February 8, 2027 (60 calendar days from the December 10, 2026 denial) |
+| Q1 | Question email to the Sheriff, six questions on the Lipskis investigation | R008361-121026 | Answered by template letter stating the Sheriff will respond to the email directly; no question answered, no date given | None set by the letter |
+| F1 (packet draft 1) | Henton personnel core and IA index; Lipskis case status and assignment | One of R008355, R008357, R008358, R008360; the number is not stated in any file in this set | No answer in this production | Response was due December 17, 2026 under Section 3(d) as an ordinary request; the recurrent requester designation, if the office applies it to every pending request, would move the initial response to the 21 business day clock |
+| F14 (packet draft 14) | Evidence and property log, chain of custody, FBI transmittal paper | One of R008355, R008357, R008358, R008360; not stated in this set | No answer in this production | Same as F1 |
+| F15 (packet draft 15) | Tip paper trail, processing paper only | One of R008355, R008357, R008358, R008360; not stated in this set | No answer in this production | Same as F1 |
+| F20 (packet draft 20) | County email transaction logs | One of R008355, R008357, R008358, R008360; not stated in this set | No answer in this production | Same as F1 |
+
+Notes:
+- The office's production of December 10, 2026 contains answers to three of the seven requests. Answers to the other four are not in the uploaded set.
+- The reference numbers for F1, F14, F15, and F20 cannot be matched one to one from the files in this set, because no letter in the set names them. The four unassigned numbers are R008355, R008357, R008358, and R008360.
+- The produced portal captures for R008356 show the office's own system carrying more requests matching the three search names than this December batch: 9 requests match "norma lipskis" (statuses: 1 No Records Exist, 2 Assigned, 4 Exemption Denial, 2 Release with Redactions, one of the releases dated 9/30/2024), 11 match "henton," and 6 match "sunley." Those tables include requests from other requesters and earlier years; the requester name column is redacted in each.

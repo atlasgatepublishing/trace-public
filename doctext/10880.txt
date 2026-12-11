@@ -1,0 +1,54 @@
+                                                    Redaction Date: 12/10/2026 12:25:12 PM
+Redaction Log
+
+Total Number of Redactions in Document: 1
+
+
+Redaction Reasons by Page
+ Page    Reason                Description                                     Occurrences
+
+                               Pursuant to Section 7(1) of the Illinois
+                               Freedom of Information Act, 5 ILCS
+                               140/7(1). Specifically, “private
+                               information” has been redacted pursuant
+                               to Section 7(1)(b) of the Illinois Freedom of
+                               Information Act, 5 ILCS 140/7(1)(b).
+                               “Private information” is defined in Section
+                               2(c-5) of the Illinois Freedom of
+                               Information Act, 5 ILCS 2(c-5), as unique
+ 1       Private Information                                                   1
+                               identifiers, including a person’s social
+                               security number, driver’s license number,
+                               employee identification number, biometric
+                               identifiers, personal financial information,
+                               passwords or other access codes, medical
+                               records, home or personal telephone
+                               numbers, and personal email addresses.
+                               Private information also includes home
+                               address and personal license plates.
+                                              Redaction Date: 12/10/2026 12:25:12 PM
+Redaction Log
+
+Redaction Reasons by Exemption
+                                                                      Pages
+Reason                Description                                     (Count)
+
+                      Pursuant to Section 7(1) of the Illinois
+                      Freedom of Information Act, 5 ILCS
+                      140/7(1). Specifically, “private information”
+                      has been redacted pursuant to Section
+                      7(1)(b) of the Illinois Freedom of
+                      Information Act, 5 ILCS 140/7(1)(b).
+                      “Private information” is defined in Section
+                      2(c-5) of the Illinois Freedom of Information
+                      Act, 5 ILCS 2(c-5), as unique identifiers,      1(1)
+Private Information   including a person’s social security number,
+                      driver’s license number, employee
+                      identification number, biometric identifiers,
+                      personal financial information, passwords
+                      or other access codes, medical records,
+                      home or personal telephone numbers, and
+                      personal email addresses. Private
+                      information also includes home address and
+                      personal license plates.
+

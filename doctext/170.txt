@@ -1,0 +1,38 @@
+GovSalaries, Police Department of Chatham salaries
+Source URL: https://govsalaries.com/salaries/IL/police-department-of-chatham
+Capture date: December 9, 2026
+Capture method: PDF print of the page text as returned by the browser page fetch on the capture
+date, used because the site blocks direct file download from this environment (403 or rate
+limit responses). This is a PDF print of the returned page content, not a visual screenshot.
+
+
+Police Department Of Chatham Salaries
+Highest salary at Police Department Of Chatham in year 2018 was $100,253. Number of employees
+at Police Department Of Chatham in year 2018 was 15. Average annual salary was $77,163 and
+median salary was $75,837.
+Employee rows returned on the page, in the order returned (Name, Year, Job Title, Employer
+Police Department Of Chatham):
+Vernon Foli, 2018, N/A. Vernon Foli M, 2016, Police Chief. Vernon Foli, 2017, N/A. Scott
+Tarter, 2018, N/A. David Drabing, 2018, N/A. Scott Tarter A, 2016, Deputy Chief. Scott Tarter,
+2017, N/A. David Drabing, 2017, N/A. David Drabing S, 2016, Police Sergeant. Dennis German,
+2018, N/A. Vernon Foli M, 2015, Deputy Police Chief/interim Chief. Dennis German, 2017, N/A.
+Dennis German J, 2016, Police Officer. Mark Poani D, 2018, N/A. Ryan Pearce, 2018, N/A. Mark
+Poani D, 2017, N/A. Scott Williams D, 2018, N/A. David Drabing S, 2015, Police Sergeant. James
+Richards, 2018, N/A. James Richards, 2017, N/A. James Richards J, 2016, Police Officer. David
+Leach, 2018, N/A. Mark Commean, 2018, N/A. Andrew Thompson, 2018, N/A. Jacob Bouldin, 2018,
+N/A. Darrek Galloway A, 2018, N/A. Scott Williams D, 2016, Police Officer. Scott Williams D,
+2017, N/A. Dennis German J, 2015, Police Officer. Ryan Pearce W, 2016, Police Officer. David
+Leach F, 2016, Police Officer. Ryan Pearce, 2017, N/A. Mark Commean A, 2016, Police Officer.
+Erin Bramley C, 2016, Police Officer. Erin Bramley, 2017, N/A. Mark Commean, 2017, N/A. David
+Leach, 2017, N/A. Darrek Galloway A, 2017, N/A. Darrek Galloway A, 2016, Police Officer. Scott
+Tarter A, 2015, Police Sergeant. David Leach F, 2015, Police Officer. Jacob Bouldin, 2017, N/A.
+Jacob Bouldin P, 2016, Police Officer. Andrew Thompson W, 2016, Police Officer. Andrew
+Thompson, 2017, N/A. Scott Williams D, 2015, Police Officer. James Richards J, 2015, Police
+Officer. Mark Poani D, 2015, Police Officer. Erin Bramley C, 2015, Police Officer. Mark Commean
+A, 2015, Police Officer. Ryan Pearce W, 2015, Police Officer. Travis Schaal S, 2018, N/A. Roger
+Smith T, 2018, N/A. Darrek Galloway A, 2015, Police Officer. Timothy Sommer M, 2015, Police
+Officer. Travis Schaal S, 2017, N/A. Roger Smith T, 2017, N/A. Roger Smith T, 2016, Police
+Officer. Jacob Bouldin P, 2015, Police Officer.
+The load bearing row for Lane O: Timothy Sommer M, 2015, Police Officer, Police Department Of
+Chatham.
+
