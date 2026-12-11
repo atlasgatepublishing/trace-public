@@ -1,0 +1,107 @@
+# Email Deep Dive, Part 2: FBI Springfield Public Affairs
+
+Investigation: Henton Lipskis, ~/workspace/withheld-henton-lipskis-investigation-2026-12-09/
+Run: December 9, 2026, evening, America/Chicago. Public sources only. Nothing was sent, no contact was made, no account was created, nothing was purchased.
+Captures: capture-pass-2026-12-09/email-deep-dive/ (file inventory with hashes at the end of this report).
+
+## Bottom line
+
+The deeper pass changes the picture in three ways, and leaves the central fact standing.
+
+1. **The current Public Affairs Specialist is named in current reporting, and it is not Brad Ware.** Special Agent Jake Griffin was identified as FBI Springfield's Public Affairs Specialist (Illinois Public Media called him Acting Public Affairs Specialist) in April 2026 coverage of the Danville operation and the Champaign ICE rumor story. No email address for Griffin is published in any source found, on the Bureau's paper or anyone else's.
+2. **The Bureau does currently publish one email address for the Springfield Division, but it is the Community Outreach mailbox, not public affairs:** Springfield-Outreach@fbi.gov (also printed in the same documents as SpringfieldOutreach@fbi.gov). It appears in the Bureau's own FBI Springfield Teen Academy applications on fbi.gov, the 2025 edition captured as the document itself, the 2026 edition documented by two independent search index crawls. The named outreach contacts are Katie Maurer (2025) and Christina Buhlig (2026).
+3. **Every public affairs email the Bureau ever published for Springfield is stale.** The Bureau's own releases and division homepage printed two addresses in the ic.fbi.gov era, Bradley.Ware@ic.fbi.gov (2010) and springfield@ic.fbi.gov (2011), and Ware's later address wbware@fbi.gov was still being printed in 2018 and 2020 paper. Ware left the media seat years ago; by 2021 he was signing as Community Outreach Specialist, and the outreach seat itself has since passed to Maurer and then Buhlig.
+
+So the honest end state for the packet: there is still **no published, current public affairs email** for FBI Springfield. What the deep dive adds is the name of the man who holds the job now (Jake Griffin), the one current division email the Bureau does publish (the outreach mailbox), and a fully documented stale trail. The phone route, (217) 522-9675, remains the Bureau's own published route to its Springfield press office.
+
+## Findings, address by address
+
+### 1. Springfield-Outreach@fbi.gov and SpringfieldOutreach@fbi.gov
+- Status: CURRENT, Bureau published, but Community Outreach, not Public Affairs.
+- Source: FBI Springfield Teen Academy Application, 2025 edition, hosted on fbi.gov (file-repository/outreach-applications/2025-fbi-springfield-teen-academy.pdf), captured as the document itself: fbi-springfield-teen-academy-application-2025.pdf, 459,214 bytes, sha256 3ea41b34c34a52d5b52aa7926ec23b4971a4ee5932702be8afc185b0fbdc3a1c. The document names "FBI Community Outreach Specialist Katie Maurer," directs questions to Springfield-Outreach@fbi.gov (printed twice), and prints SpringfieldOutreach@fbi.gov once for student information requests.
+- The 2026 edition (same fbi.gov file repository path, updated January 2025 per its own stamp) names Community Outreach Specialist Christina Buhlig and the same Springfield-Outreach@fbi.gov address, per two independent search index crawls of the Bureau's own PDF. The 2026 PDF itself could not be captured from this network: fbi.gov answered the direct download with a Cloudflare challenge page (kept in the capture folder, labeled NOT THE DOCUMENT) and the text fetcher was redirected to the FBI homepage. The 2025 edition is the captured document of record and carries the identical mailbox.
+- Note the pattern the Bureau itself documents here: a division functional mailbox on the current fbi.gov domain, in the form <Division>-Outreach@fbi.gov.
+
+### 2. Jake Griffin, Public Affairs Specialist (named, no email published)
+- Status: CURRENT named contact, April 2026. No email found anywhere.
+- WCIA, "UPDATE: FBI makes multiple drug arrests in Danville area" (operation of April 29, 2026): "Special Agent Jake Griffin, the Public Affairs Specialist for FBI Springfield Field Office, told WCIA..." Captured as the page itself: wcia-danville-jake-griffin-public-affairs.html, 1,173,528 bytes, sha256 49235fe8c3fd3fadc096aa41f3d65def1e98b520e32fb4e728528747d0779586.
+- Illinois Public Media, "Springfield FBI starts sweep in Danville, says it is not immigration related": "Springfield FBI Acting Public Affairs Specialist Jake Griffin." Read in the search index; the WCIA capture is the held document.
+- WCIA's Champaign County story on the ICE rumors quotes "public affairs special agent Jake Griffin" at length, again with no email.
+- Searches run specifically for an address ("Jake Griffin" with @fbi.gov; "Griffin@fbi.gov"; "jacob.griffin"; "jake.griffin") returned no published address for him in any source.
+
+### 3. Bradley.Ware@ic.fbi.gov
+- Status: STALE, 2010. Bureau published, on the retired ic.fbi.gov domain.
+- Source: the Bureau's own Springfield release of June 9, 2010, "Springfield FBI Investigation Results in Forfeiture Awarded to Douglas County Sheriff's Office," whose footer reads, in full: "Brad Ware, Media Representative, (217) 757-3542 Office, (217) 306-1401 Mobile, Bradley.Ware@ic.fbi.gov."
+- Captured as the document itself from the Wayback Machine's copy of the original springfield.fbi.gov page (capture timestamp August 23, 2010): wayback-springfield-fbi-gov-release-2010-06-09-si060910.html, 7,094 bytes, sha256 e443dbf1ef0c6f04353fc8b4b26e1be4ea870ec4ab4e12ccc6486317dfbcb646. The same release is live today on archives.fbi.gov (archives/springfield/press-releases/2010/si060910.htm) and was read in full through the fetcher on December 9, 2026; the footer text is identical. Direct download of archives.fbi.gov from this network failed repeatedly (connection resets, curl errors 18 and 52), which is why the Wayback copy of the Bureau's own page is the held capture.
+- A second Bureau release of the same era, September 7, 2010 ("Debit Card Phone Scam"), names "Contact: Media Representative Brad Ware (217) 757-3542" with no email. Captured: wayback-springfield-fbi-gov-release-2010-09-07-si090710.html (Wayback capture of September 15, 2010), 6,981 bytes, sha256 752153af09fcfef399eef22850057bb7ea8ec7febc3354446a4fe261a8852d44.
+
+### 4. springfield@ic.fbi.gov
+- Status: STALE, 2011. Bureau published division general email, on the retired ic.fbi.gov domain.
+- Source: the Bureau's own Springfield Division homepage, springfield.fbi.gov, Wayback capture of May 15, 2011: the division block prints the Linton Avenue address, "Phone: (217) 522-9675, Fax: (217) 757-3558, E-mail: springfield@ic.fbi.gov." Captured: wayback-springfield-fbi-gov-homepage-2011-05-15.html, 16,708 bytes, sha256 d34d01eb335f1dcabf3ba65bb659dea061cf9df2891d4307370faab7d3c5c18f. It is the only email address on that page.
+- Secondary repetition: Mapcarta's listing for the Springfield Field Office still prints "Email: springfield@ic.fbi.gov" (read in the search index; it repeats the Bureau's old published address and adds nothing current).
+
+### 5. wbware@fbi.gov
+- Status: STALE. Last documented in print in April 2021; the seat it belonged to has changed hands twice since.
+- Brad Ware's address after the Bureau moved to the fbi.gov domain, printed while he served as FBI Springfield Public Affairs Officer and then Community Outreach Specialist.
+- Illinois Business Journal, May 4, 2018, "Wanted by the Springfield FBI: future agents in training": "Anyone with questions can contact FBI Springfield Public Affairs Officer Brad Ware at (217) 757-3542 or [email protected]." Captured as the page itself: ibjonline-2018-05-04-fait-ware-public-affairs.html, 94,310 bytes, sha256 cde48172548130350b3e84a240b0ee9b71a98a2f1ca0e3aa4a22b8d672ace555. On the captured page the address is held in Cloudflare's standard email obfuscation field, which decodes deterministically to wbware@fbi.gov; the two other obfuscated addresses on the same page decode to an lc.edu address, exactly where the visible text puts them, which confirms the decode.
+- U.S. Attorney's Office, Central District of Illinois, joint statement with FBI SAC Sean M. Cox, March 20, 2020: the release PDF's contact block lists "Bradley Ware, wbware@fbi.gov" beside the USAO's own contact. The PDF's full text is in the search index; the PDF itself could not be captured (its Revize host returned a Cloudflare error page on every attempt, and the justice.gov web version of the same statement does not carry the contact block). Named wall, recorded here rather than papered over.
+- Daily Herald, April 13, 2021, via the Free Library: "For questions, contact Community Outreach Specialist Brad Ware at wbware@fbi.gov or (217) 757-3542." Read in full in the search index; the Free Library page resisted direct download (truncated transfers), so no raw capture is held for this one.
+- Ware was still signing Springfield Division outreach letters as Community Outreach Specialist in January 2021 (a division letter republished by the Central Illinois Mosque and Islamic Center, read in the search index). By the 2025 Teen Academy application the outreach seat is Katie Maurer's, and by 2026 it is Christina Buhlig's.
+
+### 6. The pattern, labeled INFERENCE
+- The Bureau's documented address conventions across these finds: legacy personal addresses in the form firstname.lastname@ic.fbi.gov (Bradley.Ware@ic.fbi.gov, 2010) and initials-plus-surname on the same domain; current personal addresses on @fbi.gov (wbware@fbi.gov is initials-plus-surname carried onto the new domain); and current division functional mailboxes in the form <Division>-Outreach@fbi.gov, published for Springfield today.
+- INFERENCE, not a find: a personal address for Jake Griffin, or a Springfield public affairs functional mailbox, built on those patterns would be a guess. No such address is published in any source this pass found, and no guessed address should be used or stated as the Bureau's. The Bureau's own published routes to Springfield public affairs remain the division phone and, for mail, the Linton Avenue address.
+
+## Route by route
+
+### Route 1, the Bureau's own releases
+- 2010 (springfield.fbi.gov, via Wayback): contact blocks name Brad Ware, Media Representative; one release prints Bradley.Ware@ic.fbi.gov (captured), one prints phone only (captured).
+- 2013 (archives.fbi.gov): the December 2013 Director's Community Leadership Award release for Carl Cannon was read in full; it carries no contact block, no name, and no email. By 2013 the Bureau's Springfield releases had stopped printing the media contact line.
+- 2016 (fbi.gov): the February 23, 2016 Springfield release was read in full; no contact block, no email.
+- 2026 (fbi.gov): the November 16, 2026 "FBI Springfield Field Office Statement on Law Enforcement Activity in Peoria County, Illinois," read in full from the division's own news listing (1,123 items), carries no contact block, no email, and no named spokesperson. Current Bureau practice is to print nothing.
+- The 2018 and 2020 Ware addresses above come from republications and a joint DOJ release, not from the Bureau's own release pages, which by then printed no contact block. They are labeled with their sources accordingly.
+
+### Route 2, Wayback captures of the division's contact and press pages
+- springfield.fbi.gov homepage, capture of May 15, 2011: prints springfield@ic.fbi.gov (captured, Finding 4). No public affairs name or address on the page.
+- fbi.gov Springfield division page, capture of June 14, 2020: no email address anywhere on the page, no public affairs mention (captured: wayback-fbi-gov-springfield-page-2020-06-14.html, 52,086 bytes, sha256 26469c18d3c86bbf20c9625f3f7781a287c92903d5e3b7705dd89f14df804e06).
+- fbi.gov Springfield division page, capture of May 31, 2022: same, no email, no public affairs mention (captured: wayback-fbi-gov-springfield-page-2022-05-31.html, 20,332 bytes, sha256 e4c982d7a5d4d1fe1f7c05a3e87ebcbdffc0581a5e6ff3f86ce331da2ccd5cc5).
+- The Wayback CDX index was intermittently offline during this pass (it returned the Internet Archive's Temporarily Offline page on several queries); the availability API was used to locate captures instead, and every capture relied on is downloaded and hashed in the capture folder. CDX listings that did return confirmed the shape of the archive: springfield.fbi.gov captured from 2001 onward, and the archives.fbi.gov Springfield release run captured from 2009 onward.
+
+### Route 3, the Bureau's own directories and documents
+- The Bureau's old field offices directory page (www.fbi.gov/contact/fo/fo.htm), as mirrored at einet.net and captured as itself (einet-mirror-old-fbi-field-offices-directory.html, 34,848 bytes, sha256 cbb1445141d481843723754a1e9c6837308d09839fd0252d41187e9ed47045ab): the directory names a Public Affairs Coordinator for some divisions (Boston's, for example), but the Springfield entry, from the 400 West Monroe era, names only the Special Agent in Charge and an Assistant Special Agent in Charge. No public affairs name, no email. A directory negative from the Bureau's own listing, labeled secondary because the held copy is a mirror.
+- The Bureau's current Contact Us structure and the Springfield division and Press Office pages were captured earlier tonight (capture-pass-2026-12-09/fbi-springfield-contact.pdf): phone only, no email, no named specialist. This pass adds the 2020 and 2022 Wayback captures showing the same was true in those years.
+- The Bureau's own current Springfield documents that do print an email print the outreach mailbox (Finding 1). No FBI or DOJ directory, media guide, or public affairs listing found in this pass assigns Springfield public affairs an email address.
+- Ancillary pattern evidence, secondary: a January 2017 Illinois Law Enforcement Administrative Professionals notice for an FBI Springfield symposium prints a Springfield division employee at mark.whitlock@ic.fbi.gov, further documenting the retired domain's firstname.lastname pattern. Not a public affairs contact; recorded only as pattern evidence, read in the search index.
+
+### Route 4, secondary official paper
+- USAO Central District of Illinois joint statement PDF, March 20, 2020: prints wbware@fbi.gov (Finding 5; capture failed, wall named).
+- A Bureau record released under FOIA and hosted by the ACLU (electronic communication of March 11, 2010, Springfield Citizens' Academy) names "W. Bradley Ware" as the Springfield contact, phone only, no email. Read in the search index.
+- News reporting, 2012: the River Cities' Reader's republication of the Illinois National Guard's Camp Lincoln release directs all questions to "Brad Ware, the media representative with the FBI office in Springfield at 217-522-9675," no email; the Daily Egyptian's December 4, 2012 account names Ware as the division's Media Representative, no email. Both read in the search index.
+- News reporting, April 2026: WCIA (captured) and Illinois Public Media name Jake Griffin as the current Public Affairs Specialist; neither prints an email.
+- Congressional and historical directory listings surfaced by search (a 1960s to 1970s era FBI fact sheet in the JFK Library's Hood collection) list Springfield with a phone number only. No congressional directory or federal register style listing found in this pass prints a Springfield public affairs contact or email.
+
+## What this means for the packet
+
+- Draft 05 (FBI Springfield questions) still has no verified current email route. That is now a documented negative across the Bureau's releases, its archived pages, its directories, and secondary official paper, not a gap in the hunting.
+- The packet can now name the officeholder: Special Agent Jake Griffin, Public Affairs Specialist, FBI Springfield, as of April 2026 reporting. The Bureau's published route to him is the division phone, (217) 522-9675, and mail to 900 East Linton Avenue, Springfield, IL 62703.
+- Springfield-Outreach@fbi.gov is a real, current, Bureau published Springfield Division mailbox, but it belongs to Community Outreach (Christina Buhlig, 2026). Sending press questions there would be sending them to the wrong desk on the record in hand; whether Terry wants to use it as a courtesy route anyway is his call, and this report takes no position.
+- Bradley.Ware@ic.fbi.gov (2010), springfield@ic.fbi.gov (2011), and wbware@fbi.gov (2018 to 2021) are all stale and should not be used or described as current.
+
+## Capture inventory, capture-pass-2026-12-09/email-deep-dive/
+
+| File | What it is | Bytes | sha256 (first 16) |
+| --- | --- | --- | --- |
+| fbi-springfield-teen-academy-application-2025.pdf | Bureau document, fbi.gov, names COS Katie Maurer, prints Springfield-Outreach@fbi.gov | 459,214 | 3ea41b34c34a52d5 |
+| fbi-springfield-teen-academy-application-2026-CLOUDFLARE-CHALLENGE-NOT-THE-DOCUMENT.html | The challenge page fbi.gov returned for the 2026 edition; kept and labeled as NOT the document | 4,546 | 06d1d788c33a85dd |
+| wayback-springfield-fbi-gov-release-2010-06-09-si060910.html | Bureau release, June 9, 2010, footer prints Bradley.Ware@ic.fbi.gov | 7,094 | e443dbf1ef0c6f04 |
+| wayback-springfield-fbi-gov-release-2010-09-07-si090710.html | Bureau release, September 7, 2010, Ware contact, phone only | 6,981 | 752153af09fcfef3 |
+| wayback-springfield-fbi-gov-homepage-2011-05-15.html | Bureau division homepage, May 15, 2011, prints springfield@ic.fbi.gov | 16,708 | d34d01eb335f1dca |
+| wayback-fbi-gov-springfield-page-2020-06-14.html | Division page, June 14, 2020, no email | 52,086 | 26469c18d3c86bbf |
+| wayback-fbi-gov-springfield-page-2022-05-31.html | Division page, May 31, 2022, no email | 20,332 | e4c982d7a5d4d1fe |
+| wcia-danville-jake-griffin-public-affairs.html | WCIA, April 2026, names Jake Griffin, Public Affairs Specialist | 1,173,528 | 49235fe8c3fd3f65 |
+| ibjonline-2018-05-04-fait-ware-public-affairs.html | Illinois Business Journal, May 4, 2018, Ware as Public Affairs Officer, wbware@fbi.gov in the page's obfuscated email field | 94,310 | cde4817254813035 |
+| einet-mirror-old-fbi-field-offices-directory.html | Mirror of the Bureau's old field offices directory; Springfield entry names no public affairs contact and no email | 34,848 | cbb1445141d481843 |
+
+Items read in full through the fetcher or the search index but not held as raw captures, each named where relied on above: the live archives.fbi.gov June 9, 2010 release (identical to the Wayback capture held); the 2013 and 2016 Springfield releases (no contact block); the November 16, 2026 Springfield statement (no contact block); the USAO CDIL March 20, 2020 joint statement PDF (wbware@fbi.gov; host error on every capture attempt); the Daily Herald April 13, 2021 item via the Free Library (wbware@fbi.gov; truncated downloads); the Illinois Public Media Danville story (Griffin as Acting Public Affairs Specialist); the January 2021 Springfield Division outreach letter (Ware signing as Community Outreach Specialist); the ACLU hosted Bureau communication of March 11, 2010 (Ware, phone only); the January 2017 ILEAS notice (mark.whitlock@ic.fbi.gov, pattern evidence only).
+
+No contact was made with any address in this report. Nothing was sent.

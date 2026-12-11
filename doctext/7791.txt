@@ -1,0 +1,360 @@
+                                      Logan County ETSB Minutes
+                                          October 21, 2020
+
+
+The Logan County ETSB convened in a regular board meeting on October 21, 2020 on the 2 nd floor of the
+Orr Building, 628 Broadway Street, Lincoln, IL 62656. Chairman Bob Sanders called the meeting to order
+at 5:00 p.m.
+
+Chairman Bob Sanders called roll. Members present were Paul Adams, Bob Dunovsky, Chris Buse, Mark
+Landers, Becky Langley and Bob Sanders. Hillary Cherry was absent. 911 Coordinator, Cheryl Hedrick,
+was also present.
+
+There were no guests present for the meeting.
+
+A motion was made by Ms. Langley, seconded by Mr. Landers, to approve the Regular Board Minutes of
+the August 19, 2020 meeting. The motion passed on a voice vote with all ayes.
+
+A motion was made by Mr. Landers, seconded by Mr. Dunovsky, to approve the Executive Session Minutes
+from April 17, 2019 to be opened. The motion passed on a voice vote with all ayes.
+
+911 Coordinator Report:
+   • Mr. Landers discussed the Portable Console, the cost constraints and the use of it only during a
+       disaster or emergency situation that would affect the whole county if dispatch would not be
+       operable. He also stated that dispatch does not have the capability to go to the Interoperable
+       channel when on scene and is requesting that 9-1-1 pay for this to be installed.
+   • Work is still being completed on VoIP as a secondary backup.
+   • Additional software for the Logger/Recorder has been installed.
+   • The budget is looking good. A new printer was ordered for Dispatch.
+
+Old Business:
+    • The backup agreement with DeWitt County has been signed. Paperwork has been filed with the
+        state and approved. An additional $3500 is still owed to Starcom for installation and the invoice
+        should be received before the end of this Fiscal Year. GTSI has removed the backup voter at Rural.
+        State’s Attorney, Brad Hauge, sent a letter to Rural regarding the remaining equipment. The final
+        bill for Comcast has been paid. Starcom still needs to be tested.
+    • The expected cost of $80.00 per month for Frontier is approximately going to be $1600.00 per
+        month. Frontier was not upfront with this cost. Frontier has reviewed the account and additional
+        storage for records. Ms. Hedrick will follow up with Frontier to check into other options.
+    • The Fire Patch is working and being used.
+    • Penny Thomas, Logan County Treasurer, will be contacting State Bank regarding a credit card to
+        be used specifically by ETSB.
+    • The Dispatch Radio upgrade to Windows 10 has been installed.
+    • The County/ETSB Agreement will be added to the agenda of the next County Board Meeting.
+    • Simulcast has been installed in New Holland and Mt. Pulaski. ETSB should be getting an invoice
+        to pay this from this year’s budget.
+    • Ms. Hedrick has contacted Theresa Moore, Logan County Clerk, regarding the LEADS/Frontier bill.
+        She will send the bill to the Clerk’s Office in the future. The Clerk will pay the bill, with
+        reimbursement coming back to her. This will cut down on the amount of paperwork involved.
+    • A copy of the FY 2021 Budget, with salary increase adjustment made, is included in each board
+        member’s packet.
+   •   A discussion regarding a portable console radio/CAD will be continued at the next meeting.
+
+New Business:
+   • A motion was made by Mr. Adams, seconded by Mr. Landers, to approve $7995.00 to pay for
+      Interoperability for Dispatch. The motion passed on a roll call vote with all ayes.
+   • A motion was made by Ms. Langley, seconded by Mr. Adams, to approve the Intergovernmental
+      Agreement between Logan and Sangamon County. The motion passed on a roll call vote with all
+      ayes.
+   • A motion was made by Mr. Landers, seconded by Ms. Langley, to approve the next Simulcast to
+      be installed in Emden in the amount of $37,296.75. The motion passed on a roll call vote with all
+      ayes.
+   • By statute, a COOP – Continuity of Operations is needed for ETSB and Dispatch. Ms. Hedrick and
+      Ms. Langley are working together on this project.
+
+Approval of Bills:
+   • A motion was made by Mr. Buse, seconded by Mr. Adams, for the approval of bills. The motion
+       passed on a voice vote with all ayes.
+
+There were no public comments.
+
+The next ETSB Meeting is scheduled for January 20, 2021.
+
+A motion was made by Ms. Langley, seconded by Mr. Adams, to adjourn the Logan County ETSB Regular
+Board Meeting at 5:34 p.m. The motion passed on a voice vote with all ayes.
+
+Respectfully submitted,
+
+Tanya Reichle
+Deputy Clerk for Theresa Moore, Logan County Clerk
+                                      Logan County ETSB Minutes
+                                           August 19, 2020
+
+
+The Logan County ETSB convened in a regular board meeting on August 19, 2020 on the 2nd floor of the
+Orr Building, 628 Broadway Street, Lincoln, IL 62656. Chairman Bob Sanders called the meeting to order
+at 5:00 p.m.
+
+Chairman Bob Sanders called roll. Members present were Paul Adams, Chris Buse, Becky Langley and Bob
+Sanders. Bob Dunovsky arrived at 5:02 p.m. Hillary Cherry and Mark Landers were absent. 911
+Coordinator, Cheryl Hedrick, was also present.
+
+There were no guests present for the meeting.
+
+A motion was made by Mr. Adams, seconded by Mr. Buse, to approve the Regular Board Minutes of the
+June 17, 2020 meeting. The motion passed on a voice vote with all ayes.
+
+911 Coordinator Report:
+   • Work is still being completed on VoIP as a secondary backup.
+   • Additional software for the Logger/Recorder has still not been installed, but is scheduled to be
+       completed during the Simulcast installation.
+   • Lincoln Land Communications has completed the maintenance check on the towers. All
+       equipment is fine, but batteries needed to be replaced. Batteries have been replaced in all radio
+       buildings, but not at individual sites. The cost is about $1500.00.
+   • There was an equipment issue, switches with bad ports, on August 10th. Ms. Hedrick authorized
+       Curt to order new ones in the amount of about $2000.00.
+   • Ms. Hedrick stated a roll call vote is needed for any motion regarding money issues.
+   • Ms. Hedrick reviewed the expenses that still need to be paid out of this year’s budget.
+   • Copies were included in packets regarding the use of “988” as a new hotline number for suicide.
+       All telephone companies have to implement this by July 16, 2022.
+
+Old Business:
+    • The backup agreement with DeWitt County has been received. Paperwork can now be filed with
+        the state. GTSI is installing our equipment in DeWitt County and should be completed by August
+        24th. The only piece of equipment at Rural that would be of use and needs to be removed is the
+        Sheriff’s repeater to be used as a backup. State’s Attorney, Brad Hauge, has been contacted about
+        a letter for Rural.
+    • Options were discussed regarding New World/Tyler/Spillman.
+             o A motion was made by Mr. Adams, seconded by Ms. Langley, to approve merging with
+                 Sangamon County for the New World/Tyler software, to include CAD conversion, in an
+                 amount up to $73,557.00. Mr. Sanders stated that the county had approved the Sheriff’s
+                 portion. Mr. Adams stated that his agency still needs to be approved. The motion passed
+                 on a roll call vote with all ayes.
+    • Database is now fully functional with Frontier’s database as of July 28th.
+    • Once Windows 10 Radio install is complete, GTSI will be able to have Zetron repair for Fire Patch.
+    • ETSB is using the Sheriff’s credit card. Mr. Sanders will contact Penny Thomas, Logan County
+        Treasurer, about getting a credit card for ETSB.
+    • A Memorandum of Understanding has been prepared by Brad Hauge, Logan County State’s
+        Attorney, to identify the responsibilities of the County and the ETSB in supporting the operations
+        of dispatch services.
+           o   A motion was made by Mr. Dunovsky, seconded by Mr. Buse, to enter into an agreement
+               with the County for ETSB to reimburse the County for a percentage of the dispatch
+               salaries, usually based on the percentage of 9-1-1 calls, which is 30% this year. The motion
+               passed on a roll call vote with all ayes.
+   •   Simulcast will install towers in New Holland and Mt. Pulaski beginning August 31st and should be
+       finished by September 3rd.
+   •   A discussion regarding a portable console radio/CAD will be continued at the next meeting.
+
+New Business:
+   • A discussion was held regarding the Frontier bill and LEADS. Ms. Hedrick will contact Theresa
+      Moore, Logan County Clerk, about this.
+   • Ms. Hedrick was contacted by Will D’Andrea, Logan County Regional Planning Commission,
+      regarding a payment for addressing in the county and rural communities, per a contract with a
+      previous board.
+          o A motion was made by Mr. Adams, seconded by Ms. Langley, to move forward with
+              payment to the Logan County Regional Planning Commission in the amount of $1000.00
+              for mapping addresses. The motion passed on a voice vote with all ayes.
+   • A discussion regarding an all-in-one portable workstation for dispatch was postponed until the
+      next meeting.
+   • The FY 2021 Budget was reviewed.
+          o A motion was made by Mr. Dunovsky, seconded by Mr. Adams, to increase the 9-1-1
+              Coordinator’s salary by 3%. The motion passed on a roll call vote with all ayes.
+          o A motion was made by Mr. Buse, seconded by Mr. Adams, to approve the FY 2021 Budget,
+              as printed, with a 3% increase in the 9-1-1 Coordinator’s salary. The motion passed on a
+              roll call vote with all ayes. Ms. Hedrick will provide a new copy of the budget, with that
+              amount reflected, to the board at the next meeting.
+
+Approval of Bills:
+   • A motion was made by Ms. Langley, seconded by Mr. Dunovsky, for the approval of bills. The
+       motion passed on a voice vote with all ayes.
+
+There were no public comments.
+
+The next ETSB Meeting is scheduled for October 21, 2020.
+
+A motion was made by Mr. Adams, seconded by Mr. Dunovsky, to adjourn the Logan County ETSB Regular
+Board Meeting at 5:48 p.m. The motion passed on a voice vote with all ayes.
+
+Respectfully submitted,
+
+Tanya Reichle
+Deputy Clerk for Theresa Moore, Logan County Clerk
+                                      Logan County ETSB Minutes
+                                            June 17, 2020
+
+
+The Logan County ETSB convened in a regular board meeting on June 17, 2020 in the Blue Room at the
+Logan County Safety Complex. Chairman Bob Sanders called the meeting to order at 5:00 p.m.
+
+Chairman Bob Sanders called roll. Members present were Chris Buse, Hillary Cherry, Bob Dunovsky, Mark
+Landers, Becky Langley and Bob Sanders. Paul Adams was absent. 911 Coordinator, Cheryl Hedrick, was
+also present.
+
+There were no guests present for the meeting.
+
+A motion was made by Mr. Landers, seconded by Ms. Cherry, to approve the Regular Board Minutes of
+the February 19, 2020 meeting. The motion passed on a voice vote with all ayes.
+
+911 Coordinator Report:
+   • Ms. Hedrick worked in the EOC from March 18-June 12. Two weeks were spent at LCDPH and the
+       rest of the time in the Blue Room. She is still doing daily sitreps to the state and updating the
+       Time Line. Grants were extended and quarterly reports have been completed.
+   • Copies of February Survey Results/Charges for Dispatch were included in member packets.
+   • The Activity Report from CAD from February-May were included in member packets.
+   • Position 5 in the Communications Room is operational.
+   • Position 4 is completed and set up in Dispatch.
+   • An additional $24,000.00 in grant money was received for Will D’Andrea/NG Mapping starting
+       July 1st. Ms. Hedrick has been working with Will and the Assessor’s Office on some problem
+       addresses. All reimbursements from the two previous NG Grants have been received.
+   • Per Legislation, we have until December 31, 2021 to be NG compliant. We have until June 31,
+       2021, to receive money for being a small county ($1500-$2100 per month).
+   • Office 365/Teams through Viscon (County’s Outlook) is $15.00 per month.
+   • Curt Schleich and GTSI are working on VoIP as a secondary backup.
+   • The additional software for the Logger/Recorder has still not been installed due to medical leave
+       of the GTSI Tech.
+   • There was a hard drive failure in a Zetron server in May. There is redundancy between the other
+       servers, but not in each server. GTSI is working with Zetron to remedy the issue.
+
+Old Business:
+    • The Backup Agreement with DeWitt County has not been received. Papers have not been filed
+        with the state at this time. Frontier is now allowing a second backup/roll-over. Dewitt and Piatt
+        counties would like Logan County to be their secondary. An agreement will be needed for this.
+        We will be using DeWitt County as our backup with VoIP being our secondary. GTSI has started
+        installing our equipment at DeWitt. Once the database is completed we will look at the
+        equipment at Rural to determine what needs to be removed and a letter will be sent to them.
+    • New World has set up a conference call to provide an update on a proposal to go with Sangamon
+        County as the host for our CAD System.
+    • Frontier and Curt Schleich are testing the database. All looks good with Frontier. Curt will meet
+        with GTSI to finalize everything on our end. Once completed, we will not have the $80.00 Comcast
+        bill for Rural.
+    •   Work on the Fire Patch is continuing. Sheriff Landers and Becky Langley met with Bob Dunovsky
+        and Chris Buse to set up policy. Becky has done some testing and is now working with GTSI to get
+        it working.
+    •   Windows 10 Upgrade-The five dispatch computers for the radios need to be upgraded from i3 to
+        i5’s. Quotes were received from GTSI and Dell. Copies were included in each member’s packet.
+             o A motion was made by Ms. Langley, seconded by Mr. Buse, to purchase Dell computers,
+                directly from Dell (Quote #4), in the amount of $5,149.95 and Quote #2 from GTSI in the
+                amount $2400.00 for labor to install the computers. The motion passed on a voice vote
+                with all ayes.
+    •   A discussion was held regarding a credit card solely for use by ETSB. Mr. Sanders will contact
+        Penny Thomas, Logan County Treasurer, for options.
+    •   A Memorandum of Understanding between the County and ETSB was prepared by Brad Hauge,
+        Logan County State’s Attorney, and included in each member’s packet. Members will look it over
+        and schedule a vote on it next month.
+    •   Simulcast is anticipated to begin this month in New Holland and Mt. Pulaski. A discussion was
+        held regarding a tower placement in Mt. Pulaski. A decision was made to leave the placement
+        where it currently is.
+
+New Business:
+   • A quote was received from GTSI for a Portable Radio Console for Logan County. It would be placed
+      in the EOC at the weather station for paging/radio talk, but could be used as a 6 th radio position.
+      A CAD system with a laptop is also an option and would be a complete 6th position. Mr. Landers
+      asked that members of the board look it over and will look into any grants that could be available
+      to help with the cost.
+   • The board discussed allowing Ms. Hedrick the authority to approve an equipment purchase if the
+      Sheriff or Chairman of the Board could not be reached.
+           o A motion was made by Ms. Cherry, seconded by, Mr. Dunovsky, to authorize Ms. Hedrick,
+               as 911 Coordinator, to make purchases up to the amount of $2500.00. The motion passed
+               on a voice vote with all ayes.
+
+Approval of Bills:
+   • A motion was made by Ms. Cherry, seconded by Ms. Langley, for the approval of bills. The motion
+       passed on a voice vote with all ayes.
+
+There were no public comments.
+
+An ETSB Meeting is scheduled for July 15, 2020 at 5:15 p.m. in the Blue Room at the Logan County Safety
+Complex.
+
+A motion was made by Mr. Landers, seconded by Mr. Buse, to adjourn the Logan County ETSB Regular
+Board Meeting at 5:34 p.m. The motion passed on a voice vote with all ayes.
+
+Respectfully submitted,
+
+Tanya Reichle
+Deputy Clerk for Theresa Moore, Logan County Clerk
+                                     Logan County ETSB Minutes
+                                         February 19, 2020
+
+
+The Logan County ETSB convened in a regular board meeting on February 19, 2020 in the Blue Room at
+the Logan County Safety Complex. Chairman Bob Sanders called the meeting to order at 5:04 p.m.
+
+Chairman Bob Sanders called roll. Members present were Chris Buse, Hillary Cherry, Mark Landers, Becky
+Langley and Bob Sanders. Bob Dunovsky arrived at 5:05 p.m. Paul Adams arrived at 5:08 p.m. 911
+Coordinator, Cheryl Hedrick, was also present.
+
+Guests present at the meeting Chris Ginder and Chris Cody from GTSI.
+
+A motion was made by Mr. Landers, seconded by Mr. Buse, to approve the Regular Board Minutes of the
+November 20, 2019 meeting. The motion passed on a voice vote with all ayes.
+
+911 Coordinator Report:
+   • Members Adams, Dunovsky and Sanders were re-appointed to ETSB for three (3) years terms at
+       the January Meeting of the Logan County Board.
+   • $50,019.50 has been received for the NG Grant for the logger and Will D’Andrea’s work to date.
+       Another request for $30,644.50 was submitted in January 2020. The remainder of $2,675.00 will
+       be requested in April. Ms. Hedrick has applied for another $24,000.00 grant for Mr. D’Andrea to
+       complete his work.
+   • Ms. Hedrick has completed the AFR (Annual Financial Report). There will be some money
+       reimbursed this year from money paid by ETSB in November.
+   • A CFS Incident Report was given to each member for review.
+   • Dennis, LLC, has not started maintenance on the towers in the county due to a health issue, but
+       maintenance will take about three days once he is able to start.
+   • A letter needs to be sent to Lincoln Rural from the Logan County State’s Attorney stating the
+       equipment in the building is their property. A Sheriff’s repeater in the radio building at Lincoln
+       Rural will be removed from the building and placed on a shelf for a backup.
+   • Ms. Hedrick has been in contact with GTSI to schedule a time for them to get the rest of the
+       equipment from the complex and Lincoln Rural.
+   • Contact with Penny Thomas, Logan County Treasurer, and IMRF regarding paid overtime for Mark
+       Mann resulted in IMRF waiving billing the county for $19,003.23. ETSB would have been
+       responsible for paying this amount.
+   • GTSI has additional software that was not installed originally on the recorder. Ms. Hedrick has
+       been in contact with them, but nothing is definite to get it installed. This software will allow the
+       Operations Manager the ability to do QA/QI from the recorder and to access additional reports.
+   • Curt has been working with Twilio, a VoIP company, to get one of the phone numbers changed to
+       be used as a secondary backup. The charge will be around $1.00 per month, but does not include
+       the price of the equipment needed.
+   • Two portables have arrived and are in dispatch for backup. The monthly invoice will be under the
+       Logan County Sheriff. ETSB will reimburse the Sheriff annually.
+   • Ms. Hedrick has received information on House Bill 5157 regarding the Emergency Telephone Act,
+       but has not had time to review it yet.
+Old Business:
+    • DeWitt County has orally approved the agreement to be the backup for Logan County. They want
+        to have their State’s Attorney review the agreement again before signing it.
+    • SIMULCAST: Ms. Hedrick has contacted GTSI for an install date and completion date, but has not
+        heard back from them. 50% was paid at the end of FY 19 with around $50,000.00 to be paid when
+        the work is completed.
+    • NEW WORLD/SPILLMAN: There have been site visits and discussions regarding staying with New
+        World or switching to Spillman. Spillman’s offer has positives and negatives to consider. After
+        talking with New World, they suggested connecting with the Sangamon County base in order to
+        lower the cost for Logan County. Discussions will be continued with both companies.
+
+New Business:
+   • Ms. Hedrick is still working with Frontier to get the database converted and is waiting to hear back
+      from them. An invoice was received from Frontier for work that has not been completed and will
+      not be paid until the database is installed and working.
+   • Dispatch has capability for a fire patch, but protocol needs to be set up and put into writing.
+   • Dispatch still has some computers running on Windows 7 that need to be upgraded. Curt is in the
+      process of updating at this time.
+   • The County has had a Maintenance Agreement with Cummins Crosspoint for the generator at the
+      complex and Lincoln Rural for many years. Ms. Hedrick had them re-write the agreement for the
+      complex only, with the amount being $1320.31.
+           o A motion was made by Mr. Landers, seconded by, Mr. Adams, to approve the Cummins-
+                Crosspoint Generator Contract. The motion passed on a voice vote with all ayes.
+   • Ms. Hedrick asked about the possibility of obtaining a credit card for ETSB. She has been
+      separating expenses for each agency from the use of one credit card for some time. Mr. Sanders
+      will talk with the County Board Chair regarding the process of obtaining a separate card for ETSB.
+   • Logan County dispatches for all of Armington Fire with no compensation. A discussion was held
+      with regards to other PSAP’s charging for this service. The agreement between ETSB and
+      Armington Fire needs to be re-visited as this issue does not fall under this board.
+   • The State’s Attorney will need to create an agreement between the county and ETSB to pay
+      towards the TC salaries. ETSB would like to continue with their current agreement at this time.
+
+Approval of Bills:
+   • A motion was made by Mr. Landers, seconded by Ms. Cherry, for the approval of bills. The motion
+       passed on a voice vote with all ayes.
+
+A discussion was held regarding schools and businesses that may need radio enhancements inside their
+buildings.
+
+There were no public comments.
+
+A motion was made by Ms. Langley, seconded by Mr. Adams, to adjourn the Logan County ETSB Regular
+Board Meeting at 5:49 p.m. The motion passed on a voice vote with all ayes.
+
+Respectfully submitted,
+
+Tanya Reichle
+Deputy Clerk for Theresa Moore, Logan County Clerk
+

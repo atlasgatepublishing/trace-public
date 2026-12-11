@@ -1,0 +1,805 @@
+                                   STATE OF ILLINOIS
+                           ILLINOIS LABOR RELATIONS BOARD
+                                     STATE PANEL
+
+
+Travis Koester,                                          )
+                                                         )
+                  Charging Party,                        )
+                                                         )
+                                                         )         Case No.       S-CA-16-133
+           and
+                                                         )
+County of Sangamon and Sheriff of Sangamon               )
+County,                                                  )
+                                                         )
+                  Respondents.                           )
+
+
+
+ ADMINISTRATIVE LAW JUDGE’S RECOMMENDED DECISION AND ORDER
+         On May 25, 2016, Charging Party Travis Koester (Koester) filed an unfair labor
+ practice charge with the Illinois Labor Relations Board (Board), alleging that the
+ Respondent, County of Sangamon and Sheriff of Sangamon County violated Section 10(a)
+ of the Illinois Public Labor Relations Act (Act), 5 ILCS 315 (2014), as amended. The
+ charges were investigated in accordance with Section 11 of the Act, and on October 21,
+ 2016, the Board’s Executive Director issued a Complaint for Hearing on the charge,
+ alleging that the Respondent violated Section 10(a)(1) of the Act.
+          A hearing was held on May 22, September 13, and October 2, 2017 in Springfield,
+ Illinois, before the undersigned Administrative Law Judge, at which time all parties were
+ given an opportunity to call, examine, and cross-examine witnesses; introduce
+ documentary evidence; and present arguments. Both parties filed post-hearing briefs in
+ lieu of closing arguments.
+          After full consideration of the parties’ stipulations, evidence, arguments, and briefs,
+ and upon the entire record of this case, I recommend the following:
+
+
+      I.    PRELIMINARY FINDINGS
+            The parties stipulate, and I find, that:
+
+
+ 1.         At all times material, Respondent has been a public employer within the meaning
+            of Section 3(o) of the Act.
+ 2.         The Respondent has been subject to the jurisdiction of the State Panel of the Board
+            pursuant to Section 5(a-5) of the Act.
+3.    At all times material, Koester has been a public employee within the meaning of
+      Section 3(n) of the Act.
+4.    The Tactical Response Unit (TRU) is a unit of deputies from the Sangamon County
+      Sheriff’s Office (Sheriff) and officers from other law enforcement agencies within
+      the County of Sangamon (County).
+5.    The TRU is a support resource within the Sheriff’s office that is responsive to the
+      needs of the entire Sheriff’s office and is available to any local, state, or federal law
+      enforcement agency.
+6.    The services of the TRU are specifically directed towards situations or
+      demonstrated or potential violence in force recognized as necessitating a
+      disciplined team effort utilizing specialized training, tactics and equipment.
+7.    Koester has been employed by the Respondent as a full-time deputy in a bargaining
+      unit represented by the Illinois Fraternal Order of Police (FOP) since 2005.
+8.    The relationship between Koester and Respondent is governed by the terms of a
+      collective bargaining agreement (CBA) between the FOP and the Respondent, the
+      effective dates of which were December 1, 2012 through November 30, 2015. A
+      successor contract is still under negotiation.
+9.    In November of 2009, Koester was appointed to the TRU.
+10.   On November 25, 2009, Koester signed a verification clause acknowledging that
+      he understood he could be removed from the TRU at any time “under management
+      rights without explanation.”
+11.   Under Article 5 of the CBA, entitled Management Rights (Article 5), Respondent
+      reserves the right to operate and manage its affairs in each and every aspect. Certain
+      rights are reserved to the sole discretion of Respondent, including, but not limited
+      to:
+          a. Determining the organization and operation of the Sheriff’s department;
+          b. Determining and changing the purpose, composition, and function of each
+              of its constituent departments and subdivisions;
+          c. Setting standards for the services to be offered to the public; right to assign
+             work and overtime;
+          d. Directing the officers of the Sheriff’s department, including the right to
+             assign work and overtime;
+          e. Hiring, examining, classifying, selecting, promoting, restoring to career
+             service positions, training, transferring, assigning, and scheduling officers;
+          f. Increasing, reducing, changing, modifying, or altering the composition and
+             size of the work force, including the right to relieve employees from duties
+             because of lack of work or funds or other proper reasons; and
+                                             2
+             g. Establishing, modifying, combining, or abolishing job positions and
+                  classifications.
+12.       In addition, Article 5 provides that “inherent managerial functions, prerogatives and
+          policy-making rights, whether listed above or not, which the Employer has not
+          expressly restricted by a specific provision of this Agreement shall remain vested
+          exclusively with the Employer,” and, further, that “[t]he Employer’s right of
+          management shall not be amended or limited by any claimed or unwritten custome
+          [sic], past practice or informal agreement, nor by any claim the Employer has
+          claimed or condoned or tolerated and practiced or any act or acts of any
+          employees.”
+13.       On June 2, 2014, Koester submitted a grievance.
+14.       On February 17, 2016, Koester submitted a grievance.
+15.       On February 23, 2016, a TRU team meeting was held. A memo regarding that
+          meeting was sent by then-Deputy Darric Miller (Miller) to Lieutenant John Hayes
+          (Hayes) on March 10, 2016.
+16.       On March 18, 2016, Hayes forwarded a memo to Captain Cheryllynn Williams
+          (Williams). This memo included a copy of the memo referenced in paragraph 15.
+17.       On March 22, 2016, Koester was removed from the TRU.
+
+
+    II.   FINDINGS OF FACT
+            a. The TRU
+        Several members of the TRU testified at hearing in addition to Koester, Miller1,
+and Hayes: Deputy Travis Dalby (Dalby), Deputy Mike Powell (Powell), Nick Shirley
+(Shirley)2, Sergeant Dave Drabing (Drabing), Deputy Chief Scott Tarter (Tarter), Deputy
+Tim Sommer (Sommer), Lieutenant Audie Prange (Prange), Sergeant James Tapscott
+(Tapscott), Detective Ben Helton (Helton), Deputy James Hayes (Deputy Hayes), Deputy
+Garrett Harney (Harney), Deputy Andrew Henton (Henton), Sergeant Phillip Andrew
+Danes (Danes), and Deputy Andrew Brashear (Brashear).
+        The TRU is mobilized to perform various functions, including serving or executing
+high-risk search warrants and addressing situations involving hostages, riots, snipers,
+terrorist events, or manmade or natural disasters. In addition, they may provide security
+for visiting dignitaries or celebrities. The motto of the TRU is “Often Tested, Brothers
+
+
+
+1
+  At all times material to the allegations in the instant unfair labor practice charge, Miller held the rank of
+Deputy. At some point, and by the date of hearing, he assumed the rank of Sergeant.
+2
+  At all times material to the allegations in the instant unfair labor practice charge, Shirley was a member of
+the TRU. At some point, and by the date of hearing, he resigned his position with the Respondent.
+                                                      3
+Forever;” certain TRU members, including Koester, have this motto tattooed on their
+bodies.
+        Hayes has been the commander of the TRU at all times relevant. In that capacity,
+Hayes is the leader of the team, and is responsible for, among other things, putting together
+the training schedule and itinerary for the TRU’s monthly trainings and monitoring the
+weapons proficiency of TRU members. Further, when the TRU provides protection and
+security for VIPs, Hayes is responsible for making those plans in advance. He testified
+that he delegates TRU-related tasks as much as he can. The number of times the TRU is
+summoned to an emergency situation—termed a “call out”—varies by year; some years,
+there may be multiple call-outs, and some years, there may be only one call-out.
+       Koester became a member of the TRU in November of 2009. As part of that
+process, Koester signed a document in which he acknowledged that he could be removed
+from the TRU at any time under management rights without explanation. Koester testified
+that while he believed this document permitted the Respondent to remove him from the
+TRU for lawful reasons, he did not believe it permitted his removal for unlawful reasons.
+Koester testified that he received specialized training as a TRU member that he would not
+have otherwise received, including shooting, use of force, hazardous materials, chemical
+weapons, responding to terrorist incidents, and SCUBA training. The TRU typically has
+one training day per month. If that training day falls on a team member’s day off, then the
+team member would receive overtime pay to attend training. In addition, if the TRU was
+called to respond to a situation, TRU members who were not scheduled to work that day
+would receive overtime pay.3
+         Being a TRU member also permitted Koester to be on other high-risk teams,
+including the City of Springfield Police Department’s weapons of mass destruction special
+response team (WMD team). TRU membership is a prerequisite for membership on the
+WMD team, and if an individual leaves the TRU, he or she must leave the WMD team.
+         Tapscott, who is the Assistant Commander of the TRU, testified that Koester’s
+technical skills are very sound, including his proficiency with weapons. Hayes also
+testified that Koester’s skill set—his ability to shoot, his ability to communicate, and other
+tactical matters—was very good.
+            b. Koester’s Grievances
+        The parties’ CBA permits bargaining unit employees to file grievances. A
+“grievance” is contractually defined as “any dispute or difference of opinion raised by an
+employee or the [union] against the Employer involving the meaning, interpretation or
+
+3
+ The parties’ Joint Exhibit 12 provides that Koester would have been compensated at a rate of $46.49 per
+hour of overtime from the date of his removal from the TRU to July 25, 2016. From July 2016 to present,
+Koester would have earned $50.00 per hour of overtime.
+                                                   4
+application of the provisions of” the CBA. The CBA includes a provision which adopts
+by reference the Sangamon County Merit Rules and Regulations (Merit Rules).
+        In June of 2014, Koester filed a grievance with the Sheriff’s Office (2014
+Grievance). Therein, Koester alleged that the Sheriff’s Office failed to adhere to the Merit
+Rules with respect to promotion when it promoted two individuals. Koester believed that
+he was entitled to be considered for a promotion per the Merit Rules and that he was
+improperly skipped over. Koester testified he believed being skipped over meant that he
+lost opportunities for career advancement as well as an opportunity to increase his pay.
+One of the individuals that was promoted over Koester was Prange, a fellow TRU member.
+Koester acknowledged that, had his grievance been successful, it could have resulted in
+Prange’s promotion being undone. The FOP did not advance the grievance on Koester’s
+behalf. At some point, Koester filed a request for information under the Freedom of
+Information Act (FOIA), requesting the internal affairs files of several officers, some of
+whom were candidates for promotion. In addition, Koester’s then-girlfriend made a FOIA
+request for the internal affairs file for another officer. Koester testified that he sought this
+information in conjunction with the 2014 Grievance. Prange testified that the grievance
+bothered him and implicated his ability to trust Koester.4
+       On February 17, 2016, Koester filed another grievance (2016 Grievance). Therein,
+Koester again alleged that the Sheriff’s Office improperly promoted a fellow TRU member,
+Danes to Sergeant in violation of the Merit Rules. Specifically, Koester asserted that the
+Merit Rules obligated the Sheriff’s Office to only consider the top five names on the
+promotional list for promotion, and that Danes, who was selected for promotion, occupied
+the sixth position on that list. Koester acknowledged that, had his grievance been
+successful, it could have resulted Danes’s promotion being undone. The FOP likewise did
+not advance this grievance on Koester’s behalf.
+            c. Gun-In-The-Oven Incident
+        At some point in or around 2014, the TRU was called to a residence. Prior to the
+call-out, a confidential informant (CI) went into the residence and made a narcotics
+purchase. When the CI left, he informed that there was a gun stored in the oven of the
+residence. Hayes relayed this fact to the TRU during a pre-raid briefing, and specifically
+instructed the team to not touch the weapon for risk of revealing the identity of the CI to
+the inhabitants of the house.
+        The TRU subsequently performed a raid on the residence, and the one occupant in
+the residence was secured in the kitchen. At this point, and in front of the occupant, Koester
+directed another TRU member, Drabing, to check the oven for a gun. Drabing complied
+
+4
+ He also testified that the grievance was a motivating factor in his signing the Hayes Memo, discussed in
+more detail infra.
+                                                     5
+and checked the oven in front of the occupant of the house. Drabing testified that there
+was no gun, and he shut the oven door.
+        After the raid, Hayes learned of the fact that Drabing had checked the oven in front
+of the occupant. Hayes expressed his displeasure to the group, and explained that doing so
+may have compromised the identity of the CI, putting that person at risk of retaliation from
+the occupant of the house. Drabing admitted that he checked the oven, but did not mention
+that Koester had directed him to do so. Several TRU members provided unrebutted
+testimony that Koester did not admit that he directed Drabing to check the oven.
+        Hayes later learned that Koester had, in fact, directed Drabing to check the oven.
+Hayes did not reprimand, counsel, or otherwise talk to Koester about the incident, and there
+was no memo or report written by Hayes or any TRU member which expressed concerns
+over Koester’s role in the Gun-In-The-Oven-Incident. Further, Hayes testified that
+Koester’s subsequent evaluation did not mention that he handled the situation improperly.
+            d. The February 23 Meeting
+         The day after Koester filed the 2016 Grievance, TRU members Miller and Dalby
+approached Hayes to voice concerns they had concerning Koester, concerns which Miller
+testified were also held by other members of the TRU.5 Hayes informed the TRU that they
+would be permitted to hold a meeting on February 23, their scheduled training date.6 On
+request from Dalby, Miller, and another TRU member, Brashear, Hayes directed that the
+meeting would be comprised of peers of equal rank only. Hayes further instructed Miller
+and Dalby to ensure the meeting was professional, and informed them that the meeting
+would be short, as the team had training to attend to. Hayes testified that he told Miller
+and Dalby that if it appeared that anything but a professional conversation took place at the
+meeting, that “we’re going to have a problem.”
+       The TRU met for monthly training on February 23, 2016. At approximately 8 or
+8:30 a.m., before the day’s training began, the TRU members gathered for a meeting. As
+this was a meeting of equals, Hayes, the TRU’s Commander, did not stay for the meeting,
+nor did Prange or Danes. Approximately 12 TRU team members were present at the
+meeting.
+        The meeting began with Miller informing the group that the purpose of the meeting
+was to allow members of the TRU to bring to light any concerns they had with Koester.
+Miller spoke first, and stated that he was upset that Koester had filed grievances, especially
+the 2016 Grievance, which would affect Danes. Koester testified that Miller stated that
+
+5
+ It is unclear exactly how many other members of the TRU held these concerns at this point in time.
+6
+ Hayes testified that he relayed to Williams that the TRU was having issues with Koester, and although he
+could not recall when this conversation occurred, it was after he had decided to allow the TRU to hold a
+meeting, telling Williams that he “carved out some time for” the TRU to meet. Williams did not oppose this
+plan.
+                                                    6
+Koester should not take action against another team member that could hurt that member,
+and that Koester was just looking out for himself. Koester also stated that Miller made
+clear that he was not attacking Koester personally, and that Miller went on to say that he
+did not distrust his ability as an operator.
+        Koester testified that Dalby spoke after Miller. According to Koester, Dalby was
+also upset about the 2016 Grievance because he felt it could potentially have an adverse
+effect on Danes. Further, Dalby expressed displeasure that Koester filed grievances
+because it was selfish, and also made reference to certain FOIA requests that Koester filed
+or caused to be filed.
+        Koester responded to Miller and Dalby, clarifying that he did not file a grievance
+to harm Danes, but rather, he did so because he believed the CBA had been violated and
+the implications of that violation could be harmful to his future. He continued that, if he
+received a promotion, it would positively impact his family, his home life, his ability to
+advance professionally, and his income.
+       Koester testified that Brashear spoke next. Brashear explained that he may lose his
+spot on the day shift if Koester’s 2016 Grievance was successful because Danes may
+potentially take his place on the day shift. This would have a significant cost to him in
+terms of child care expenses. Brashear clarified during testimony that he was speaking in
+hypothetical terms when he mentioned this, and did not know this to be a certainty if
+Koester’s grievance was successful.
+         Several other TRU members spoke after Brashear, and although Koester could not
+recall specifically who said what, the gist of the comments was the same: they were upset
+that he filed grievances, and did not know if they could trust him because of that. The
+discussion lasted approximately 30 minutes to an hour.
+         At some point, Koester was asked whether he still would have filed his grievance,
+knowing what he knows now about how the team felt. He responded that he still would
+have because it would benefit his family. After the meeting, the TRU members continued
+with their scheduled training for the day. Koester participated in the training, and Hayes
+testified that the training went off without incident.
+            e. Miller Memo
+        At some point no later than March 10, 2016, Miller met with Hayes to discuss the
+meeting. Hayes directed Miller to draft a memo memorializing what transpired at the
+meeting, and list the concerns that the TRU had with Koester. On or about March 10, 2016,
+Miller submitted a memo to Hayes, which was signed by Dalby7 (Miller Memo). Therein,
+Miller noted in no uncertain terms that the goal of the meeting “was to let [Koester] know
+
+
+7
+    Dalby testified that he read the memo before he signed it.
+                                                        7
+how each and every one of us feel in regards to his consistency in filing grievances against
+fellow deputies and his consistency in utilizing FOIA to benefit his cause, whatever that
+may be.” Miller went on to assert that he and Dalby were contacted shortly after Koester
+filed the 2016 Grievance by “numerous teammates that had expressed huge concern over
+a recent grievance Travis filed against a fellow teammate and an assistant team leader,” but
+did not identify who these team members were. Miller also noted that he made clear to the
+TRU members at the meeting that “this was not a personal attack on Travis’s operational
+abilities . . .” and testified that he made this point at the outset of the meeting, referring to
+Koester’s operational abilities as “phenomenal.”
+         The Miller Memo went on to provide that “[d]uring the discussion amongst team
+members including Travis, there were several reasons identified on why the team has no
+trust in Travis. Much of this stems from the multiple grievances filed by Travis and how
+they are merely for his own personal benefit no matter who else it affects.” The memo
+concluded, in pertinent part [sic’d]:
+
+
+            At the conclusion of the meeting, Travis was asked: If you knew
+            then (prior to filing any grievance or submit any FOIA request) what
+            you know now on how the entire team feels reference your actions,
+            would you still do it again? Travis, without hesitation, replied that
+            yes he would because he has to look out for himself no matter what.
+            The things Travis is doing on a continuous basis, he is doing solely
+            for his benefit and this type of selfishness leaves a large amount of
+            doubt on why he cannot be trusted to be on the team any longer.”
+
+
+       Miller testified that the contents of the memo explained why he no longer trusts
+Koester, referring to Koester’s grievance filing as “a mechanism for self-benefit.”
+           f. Hayes Memo/Removal from the TRU
+       At some point, Hayes approached Williams and informed her of the issues between
+the TRU and Koester. Williams’s day-to-day job duties as Captain revolve around
+operations, including overseeing the TRU. Hayes reports to Williams regarding operations
+of the TRU.
+        Williams directed Hayes to draft a memo reducing the February 23 Meeting to
+writing. Hayes did so, and in that document (the Hayes Memo), he noted that, while he
+did not attend the February 23 meeting, he subsequently “met and spoke with every
+member of the [TRU]” and that each deputy he spoke to felt that Koester should be
+
+
+
+                                               8
+removed from the team because they could no longer trust him as a teammate.8 The Hayes
+Memo did not explain what specific events led the team to lose trust in Koester, but it did
+note that the perception of the Koester amongst the TRU was that Koester “will manipulate
+situations for his own personal gain or agenda regardless of the consequences.” Hayes
+likewise did not provide an example of such a situation.
+        Hayes testified that he believed the TRU’s trust issues stemmed not from Koester’s
+grievances, but from Koester’s behavior, generally, and the accumulation of that behavior
+over the years. However, Hayes also testified that he believed that Koester’s grievances
+were a “symptom” of this behavior. Hayes further testified that he believed the Gun-In-
+The-Oven Incident was a reason that caused the TRU to distrust Koester.
+     Elsewhere in the Hayes Memo, Hayes noted that he had a duty, as TRU
+Commander, to “maintain the effectiveness and efficiency” of the TRU, as well as “a duty
+to the members of this team, to maintain a work environment conducive to achieving
+success in any mission we are tasked with.” Hayes wrote that his recommendation was
+that Koester be removed from the TRU.
+        Hayes clarified at hearing that the conversations he had with the TRU members
+referenced in his memo occurred after he had drafted the memo, and that he approached
+each TRU member with a copy of his memo, had them read it, and sign it if they agreed
+with it.9 Hayes did not speak with Koester before sending his memo on to Williams.
+Sixteen members of the TRU, in addition to Hayes, signed the Hayes Memo supporting
+Koester’s removal from the team.
+         Hayes testified that, before he made his recommendation, he was aware that some
+of Koester’s colleagues believed Koester “was not doing enough, or doing just enough, on
+calls”, and that Koester may have been recording briefings and taking notes on things they
+did or did not do. Hayes could not provide a timeframe as to when these incidents occurred,
+and these incidents were not reflected in his memo. Hayes did not have these individuals
+document these concerns when they happened, and there is no evidence they were ever
+documented.
+
+
+
+8
+  However, Hayes testified that one member of the TRU he spoke to, Aaron Entringer, declined to sign the
+memo. In addition, Hayes did not show his memo to two other TRU members from other agencies, who
+served as paramedics.
+9
+  Because of its significance, Hayes’s testimony in this regard was, in full, as follows: “Actually, I had written
+my memo to Captain Williams. What I had done, when I went and I met with each team member, I had them
+read what I wrote, and then I told them that whenever I turn this in that I'm going to add this top paragraph
+back here. Okay? So, basically, I asked them, ‘I want you to read this, tell me if you agree with this, and if -
+- you know, if you do agree with this, then I need you to sign it, put your name down.’” (Tr. 202.). In addition,
+when he approached the TRU members from outside agencies, he similarly testified that he instructed them
+to “read what I have” and “if you agree with this then—then sign it.” (Tr. 207).
+
+                                                        9
+           Hayes subsequently presented Williams with his memo, relayed that the members
+of the TRU continued to have trust issues with Koester, and recommended that Koester be
+removed from the team. Williams read the Hayes Memo, as well as the Miller Memo,10
+and agreed that Koester should be removed from the TRU, citing a lack of trust by the TRU
+members. In reaching this conclusion, Williams relied on the Hayes Memo and her
+conversation with Hayes; she did not speak to any TRU member, including Koester, about
+the issue. Williams testified that she would not have sought Koester’s removal from the
+TRU but for the Hayes Memo.
+        Chief Deputy Joe Roesch (Roesch) is the Chief Deputy of the Sangamon County
+Sheriff’s Office. Roesch serves under Sheriff Wes Barr (Barr), and is above Captain
+Williams. Roesch, himself a former TRU member, testified that his current role is largely
+administrative, and in that capacity, he typically deals with labor matters, including
+handling grievances filed by employees. Roesch was aware of Koester’s grievances, as he
+handled them. He testified that Koester was not the only TRU team member to file
+grievances, noting that other TRU members had filed grievances in the past. What is more,
+Tapscott, another TRU member, serves on the labor committee for the FOP unit, and
+Roesch and Tapscott sometimes deal with each other as adversaries in that respect.
+Furthermore, when Roesch was a deputy, he served as vice president of the union and was
+a member of the union’s labor committee.
+       Williams and Hayes met with Roesch in March of 2016 to discuss Koester and the
+TRU. Williams informed Roesch that she and Hayes recommended that Koester be
+removed from the TRU due to trust concerns. Roesch decided it was in the best interest of
+the team to remove Koester from the TRU. He discussed the matter with Barr, with
+Williams present, telling Barr that he felt Koester should be removed from the team. Barr
+agreed, and the decision was made to remove Koester from the TRU. Roesch testified that
+at no time during this conversation with Williams and Barr did the three discuss grievances.
+Roesch further testified that neither he nor Barr saw the Hayes Memo or the Miller Memo
+before making their decisions, nor did he or Barr discuss the matter with any specific team
+member, including Koester. Roesch testified that before Koester, at least two deputies had
+been removed from the TRU, with a third employee resigning before he could be removed.
+Roesch testified that he had never heard of anyone team member being voted off the TRU
+before.
+        On or about March 21, 2016, Koester was called into a meeting with Williams and
+Hayes, wherein Hayes informed Koester that he was being removed from the TRU.
+
+
+
+10
+     Williams testified that she first learned of Koester’s grievances through the Miller Memo.
+                                                       10
+Koester testified that Hayes told him that there were “lots of issues” but that “he wasn’t
+going to go into them.”
+        A few days later, on or about March 25, 2016, Koester wrote and submitted a memo
+to Williams which served as a response to his removal from the TRU. In that memo,
+Koester sought to give his perspective of the February 23 TRU meeting, which Williams
+was not present for. Williams did not respond to his memo, nor did anyone from come to
+him to discuss his version of events before or after the February 23 meeting. At some point
+after his removal from the TRU, Koester was removed from the WMD team.
+
+
+III.   ISSUE AND CONTENTIONS
+      The singular issue in this case is whether the Respondent removed Koester from
+the TRU because he engaged in protected activity under the Act.
+        Koester argues that he engaged in protected activity when he filed grievances; that
+the Respondent was aware of those grievances; and that the grievances were, at the very
+least, a substantial or motivating factor for his removal from the TRU. In addition, he
+argues that the Respondent has failed to establish that it would have removed him from the
+TRU even if he had not filed grievances. Finally, he argues that the Respondent’s
+management rights defense must fail because management rights do not allow an employer
+to take adverse employment action against an employee for engaging in protected activity.
+        The Respondent does not dispute that Koester filed grievances, nor does it dispute
+that certain individuals within the Sheriff’s office had knowledge of those grievances.
+However, it contends that Barr, who made the ultimate decision to remove Koester from
+the TRU, did not have knowledge of Koester’s grievances, and thus, his decision to remove
+Koester from the TRU could not have been motivated by those grievances. Further, it
+argues that Koester’s removal from the TRU was due to an accumulation of Koester’s
+conduct over the years that caused the TRU to request Koester be removed. Finally, it
+asserts that it would have taken the same action notwithstanding Koester’s grievance filings
+because the TRU no longer trusted him, and his continued presence on the team put the
+operation and safety of the team in jeopardy.
+
+
+IV.     DISCUSSION AND ANALYSIS
+            a. Prima Facie Case
+        Koester has established, by a preponderance of the evidence, a prima facie case of
+a violation of Section 10(a)(1) of the Act.
+        In order to establish a prima facie case of retaliation under Section 10(a)(1) of the
+Act, Koester bears the burden of demonstrating, by a preponderance of the evidence, that
+(1) he engaged in protected concerted activity; (2) the Respondent was aware of that
+                                             11
+activity; and (3) the Respondent took adverse action against him for engaging in that
+activity, i.e., that his “protected conduct was a substantial or motivating factor in the
+adverse action.” City of Burbank v. ISLRB, 128 Ill. 2d 335, 345 (1989); PACE Suburban
+Bus Div. of Reg’l Transp. Auth. v. ILRB, 406 Ill. App. 3d 484, 495 (1st Dist. 2010).
+                     i. Protected Activity
+        The parties stipulate that Koester filed two grievances, the 2014 Grievance and the
+2016 Grievance. The Board has found that the right of an individual employee to file a
+grievance is protected under the Act. See PACE Suburban, 406 Ill. App. 3d at 496.
+Moreover, when an employee invokes a right grounded in a collective bargaining
+agreement, he or she engages in protected concerted activity. City of Chicago (Police
+Department), 3 PERI 3028 (IL LLRB 1987); State of Illinois (Central Management
+Services and Conservation), 2 PERI 2032 (ISLRB 1986); see also NLRB v. City Disposal
+System, Inc., 456 U.S. 822 (1984). Here, the CBA which covers Koester contains a section
+on grievances which provides individual employees the contractual right to file a grievance.
+Accordingly, I find that Koester engaged in protected concerted activity under the Act
+when he filed the 2014 Grievance and the 2016 Grievance.
+                   ii. Employer Knowledge
+        Hayes, Williams, and Roesch had knowledge of Koester’s protected concerted
+activity as they knew of his grievance filings, but Barr did not.
+        Typically, knowledge of an employee’s protected activity must be specifically
+imputed to an appropriate agent of the employer who is in some manner responsible for
+the adverse action. County of Cook and Sheriff of Cook County, 31 PERI 171 (ILRB-LP
+2015); Macon County Bd. and Macon County Highway Dep’t, 4 PERI 2018 (IL SLRB
+1988). An employee is an agent of the employer when under all of the circumstances,
+employees would reasonably believe that the employee in question was reflecting company
+policy and speaking and acting for management. Secretary of State, 31 PERI 7 (IL LRB-
+SP 2014); Cook County Clerk, 10 PERI 3013 (IL LRB 1994).
+        Here, it is clear that Williams, Roesch, and Barr—Respondent’s Captain, Chief
+Deputy, and Sheriff, respectively—were speaking and acting for management with respect
+to their roles in Koester’s removal from the TRU. In addition, Hayes also acted as an agent
+of the Respondent in recommending Koester’s removal from the team by virtue of his title
+and authority. Hayes holds the title of TRU Commander, the leader of the team. As TRU
+Commander, he is responsible for reporting to Williams with respect to the operation of
+the TRU. He delegates work to other TRU members, he schedules trainings, and he
+monitors the weapons proficiency of TRU members. Most notably, he instructs the
+members of the TRU: he provided instruction to the team during a briefing before the Gun-
+In-The-Oven Incident, and, further, he instructed Miller regarding expectations for the
+                                            12
+February 23 meeting and again in directing him to write a memo memorializing the
+meeting. In addition, Hayes made the initial recommendation to remove Koester. See
+Secretary of State, 31 PERI 7 (finding an employee to be an agent when she was
+empowered to instruct her subordinates to perform certain tasks and to report their
+perceived misconduct to her superiors). Moreover, Hayes’s memo makes clear that he
+believed that his recommendation to remove Koester was an extension of his duty as TRU
+Commander to maintain the effectiveness and efficacy of the TRU. Based on the totality
+of these facts, I conclude that Hayes was acting as an agent for the Respondent when he
+recommended Koester’s removal from the TRU.11
+        Although there is no evidence that Barr knew of Koester’s grievances, it is clear
+that his decision was based solely upon Roesch’s recommendation, which was based solely
+on Williams’s recommendations, which was based entirely upon the Hayes Memo, i.e.,
+Hayes’s recommendation. I conclude from the record evidence that Roesch, Williams, and
+Hayes were each, at the very least, in some manner responsible for Koester’s removal from
+the TRU, and each had knowledge of Koester’s grievances when they made their respective
+recommendations to remove him from the TRU. Hayes was put on notice of Koester’s
+grievances, at the absolute latest, when he read the Miller Memo, a point in time before he
+recommended Koester’s removal. With respect to Williams, she testified that she made
+the decision to remove Koester from the TRU after reading the Hayes Memo. Although
+that memo did not reference Koester’s grievances, the Miller Memo, which did reference
+Koester’s grievances, was attached. Williams testified that she did, at some point, read the
+Miller Memo, so it is most plausible this reading occurred nearly contemporaneously with
+her reading of the Hayes Memo, putting her on notice of Koester’s grievances at that point,
+before she made her recommendation to remove Koester. Finally, Roesch testified that he
+was aware of Koester’s grievances because, in his administrative position, he deals with
+labor-related issues for the Respondent. Thus, knowledge of Koester’s protected activity
+is properly attributable to Hayes, Williams, and Roesch.
+                   iii. Adverse Action/Causation
+                            A. Adverse Action
+       Koester’s removal from the TRU was an adverse action and was improperly
+motivated by his protected concerted activity.
+       While an action does not need to have an adverse tangible result or adverse financial
+consequence to constitute an adverse employment action under the Act, there must be some
+
+11
+  It is not entirely clear if Hayes is a member of the FOP bargaining unit, but even if he is, such does not
+preclude him from acting as an agent for the Respondent in this instance. See Secretary of State, 31 PERI 7
+(“[a]n employee’s bargaining unit status does not shield the employer from liability resulting from the
+employee’s union animus unless the alleged agent’s actions could not reasonably be viewed as having been
+taken on the employer’s behalf.”).
+                                                    13
+qualitative change in or actual harm to an employee's terms or conditions of employment.
+City of Chicago v. Ill. Local Labor Rel. Bd., 182 Ill. App. 3d 588, 594-95 (1st Dist. 1988).
+Examples of adverse employment action include, but are not limited to “discharge,
+discipline, assignment to more onerous duties or working conditions, layoff, reduction in
+pay, hours or benefits, imposition of new working conditions or denial of advancement.”
+Ill. Dep't of Cent Mgmt. Servs. (Dep't of Emp't Sec.), 11 PERI 2022 (IL SLRB 1995).
+        Here, Koester’s removal from the TRU has a quantifiable financial impact: he stood
+to earn overtime pay for days that the TRU had training or call-outs which fell on his
+regularly-scheduled work day. Being removed from the TRU will cost him the difference
+between overtime pay and straight-time pay for these events that have occurred and will
+continue to occur. In addition, TRU team members are part of an elite squad of highly-
+specialized officers, and are able to partake in training, education, and other opportunities
+that are unavailable to typical patrol-level deputies. Finally, his removal from the TRU has
+cost him his role on the WMD team, which requires continued TRU membership. For
+these reasons, I conclude that Koester’s removal from the TRU constitutes an adverse
+action.
+                            B. Causation
+        Koester must finally demonstrate that his grievances motivated his removal from
+the TRU. Motivation is a question of fact, and a fact finder may infer discriminatory motive
+via direct evidence such as statements or threats, or via circumstantial evidence. City of
+Burbank, 128 Ill. 2d at 345; PACE Suburban, 406 Ill. App. 3d at 496-497. To infer
+discriminatory motive based upon circumstantial evidence, the fact finder may consider
+evidence such as the timing of the adverse action in relation to the occurrence of the
+protected concerted activity, any pattern of the employer's conduct directed at those
+engaging in protected concerted activity, shifting explanations for employer's actions,
+inconsistency in the reasons given for its action against the employee as compared to other
+actions by the employer, and an employer's expressed hostility toward protected concerted
+activity in conjunction with knowledge of the employee's protected concerted activities.
+City of Burbank, 128 Ill. 2d at 346; PACE Suburban, 406 Ill. App. 3d at 496-497.
+         There are several factors to suggest Hayes was improperly motivated by Koester’s
+grievances in making his recommendation that Koester be removed from the TRU. The
+first of which is timing: even if I were to assume that Hayes became aware of Koester’s
+2016 Grievance on the earliest possible date, February 17, the date on which it was filed,12
+Hayes still made his removal recommendation several weeks—and less than a month—
+
+
+12
+  It is not clear at which point Hayes became aware of Koester’s grievances, but it is plain that he was put
+on notice of such, at the latest, when he received the Miller Memo, as it referenced the grievances.
+                                                    14
+later. See Village of Calumet, 23 PERI 108 (ILRB-SP 2007) (finding that adverse action
+taken within three weeks of grievance filing to support a finding of animus).13
+       In addition, there are several inconsistencies between the Hayes Memo and the
+record evidence. First, Hayes’s assertion in his memo that he met and spoke with every
+member of the TRU after the February 23 meeting, and that each member felt Koester
+should be removed from the team, is contradicted by the record; one TRU member that
+Hayes spoke to, Aaron Entringer, refused to sign the memo recommending Koester’s
+removal. In addition, Hayes testified that he did not show the memo to two paramedic
+members of the TRU.
+       Second, and perhaps more importantly, Hayes’s testimony makes clear that these
+conversations with TRU members occurred only after he drafted his memo recommending
+Koester’s removal; he testified that he approached each TRU member with a copy of his
+memo, asked them to read it, and sign it if they agreed. Therefore, those conversations
+could not have formed the basis for his recommendation to remove Koester, nor any of the
+conclusions contained in his memo, as those conversations occurred after the memo was
+already drafted. This raises the question of how Hayes could have concluded that the issues
+with Koester were so pervasive that the TRU, as a unit, did not want Koester on the team
+any further, if he did not first interview each team member prior to making that conclusion.
+        What is more, there is no evidence that Hayes had substantive conversations with
+any TRU member regarding the specific trust issues each had with Koester before he
+recommended Koester’s removal. Additionally, Hayes did not speak to Koester at any
+point during this process regarding these concerns. Both the Board and the NLRB have
+held that the failure to conduct a full and fair investigation is evidence of discriminatory
+intent. See Union County State’s Attorney, 25 PERI 1 (IL LRB-SP 2009); Hewlett Packard
+Co. & United Steel Workers of Am., AFL-CIO, CLC, 341 NLRB 492, 498 (2004).
+        Finally, Hayes was aware—via the Miller Memo, at the absolute latest—that
+Koester’s grievances were plainly a reason for the dissent between Koester and some
+members of the TRU, and the focal point of the February 23 meeting. Although Hayes did
+not mention the word “grievance” specifically in his memo, his reference to the perception
+of Koester amongst the TRU as someone who manipulates situations for his own personal
+gain or agenda is a veiled reference to Koester’s grievances, because those grievances
+sought to further his professional advancement to the possible detriment of other TRU
+members. Further, although Hayes testified that it was the accumulation of Koester’s
+behavior over the years led to the trust issues which caused him to recommend Koester’s
+
+
+13
+  If I were to conclude that Hayes became aware of the grievances for the first time through the Miller Memo,
+this timeframe is even shorter.
+                                                     15
+removal he acknowledged that the grievances were a “symptom” of that behavior,
+suggesting the grievances at least played a role in the decision.
+        To be clear, several members of the TRU themselves also harbored animus against
+Koester because he filed grievances: the Miller Memo lays out that Miller and Dalby did
+not like the fact that Koester had filed grievances, and some TRU members testified that
+the grievances implicated their ability to trust Koester. However, there is no record
+evidence that the TRU as a unit, or any individual TRU member, for that matter,
+approached Hayes before he wrote his memo to specifically request or even recommend
+that Koester be removed from the team.14 Rather, it was Hayes who took the concerns of
+certain TRU members and determined, himself, that those concerns warranted Koester’s
+removal from the team, before taking that recommendation to the team as a whole to see if
+they agreed. For the reasons foregoing, I conclude that Hayes’s recommendation was
+motivated by Koester’s grievance filings.
+                   iv. Imputing Hayes’s Improper Motivation to Roesch, Williams,
+                       and Barr
+       Hayes’s improper motivation may be appropriately imputed to Roesch, Williams,
+and Barr in this instance.
+       An employer can be found to have violated the Act even though the ultimate
+decisionmaker has not been shown to have had an improper motivation, where the
+employer’s action was based on the recommendation of an employer representative who
+has been shown to have an improper motivation. See Secretary of State, 31 PERI 7 (ILRB-
+SP 2014); City of Harvey, 18 PERI 2032 (IL LRB-SP 2002). This approach prohibits an
+employer from “launder[ing] the bad motives” of its agents by “forwarding a dispassionate
+report to a neutral superior.” Secretary of State, 31 PERI 7; Grand Rapids Die Casting
+Corp. v. NLRB, 831 F.2d 112, 118 (6th Cir. 1987).15
+        An employee is properly classified as an “employer representative” if he or she is
+an agent of the respondent. Secretary of State, 31 PERI 7; see also SKC Electric, Inc., 350
+NLRB No. 70 (2007) (conduct of employee is attributable to employer if employee acts as
+an agent). As explained, supra, Hayes was acting as an agent of the Respondent when he
+recommended Koester’s removal. Hayes took his recommendation to Williams, who relied
+on that document when recommending the same. In fact, Williams testified that she would
+not have sought Koester’s removal but for the Hayes Memo. Williams and Hayes then
+went to Roesch, who also concurred. Finally, Williams and Roesch went to Barr, who
+
+14
+   The Miller Memo, even if it purported to speak for the team as a whole, did not recommend Koester’s
+removal.
+15
+   This approach has also been adopted by our sister agency, the Illinois Educational Labor Relations Board.
+See Chicago Board of Education, 31 PERI 24, Case No. 2012-CA-0016-C (IELRB Opinion and Order, July
+17, 2014).
+                                                    16
+concurred as well, and Koester was removed from the team. Like Hayes, neither Williams,
+Roesch, or Barr undertook any independent investigation prior to making their decisions.
+See Chicago Board of Education, 31 PERI 24, Case No. 2012-CA-0016-C (IELRB Opinion
+and Order, July 17, 2014) (explaining that a neutral decisionmaker can avoid having
+improper motivation imputed upon them if they rely on their own independent
+investigation in making their decision); Stimpson v. City of Tuscaloosa, 186 F.3d 1328
+(11th Cir. 1999); see Staub v. Proctor Hospital, 562 U.S. 411 (2011). Therefore, Hayes’s
+improper motivation imputes up the chain to Williams, Roesch, and Barr.
+            b. Legitimate Business Reason/Dual Motive
+        The reason proffered by the Respondent for Koester’s removal from the TRU is
+pretextual, and, assuming it was bona fide, the Respondent has not demonstrated that it
+would have taken the action notwithstanding Koester’s protected activity.
+         Once a charging party establishes a prima facie case, the burden shifts to the
+employer to demonstrate that it would have taken the same action for legitimate business
+reasons even without the discriminatory motive. City of Burbank, 128 Ill. 2d at 346.
+However, simply proffering a legitimate business reason for the adverse action does not
+satisfy this burden. Id. The fact finder must determine whether the proffered reason is bona
+fide or pretextual. Id. If the employer did not actually rely on the proffered reason, then
+the reason is pretextual and the inquiry is complete. Id. However, if the employer advances
+a legitimate reason and the fact finder finds that the employer relied upon that reason, then
+the inquiry continues as a "dual motive" case. Id. The employer then must demonstrate by
+a preponderance of the evidence that it would have taken the same adverse action
+notwithstanding the protected activity. Id.
+        Here, Hayes’s reason for recommending Koester’s removal from the TRU was that
+the team had lost trust in him due to an accumulation of his behavior over the years, and
+that loss of trust implicated the ability of the TRU to operate safely. The ability of the TRU
+to operate safely, given the often high-risk nature of its work, is very much a legitimate
+business reason.
+        Hayes testified to several instances which he believed caused the TRU to distrust
+Koester, including the Gun-In-The-Oven Incident. As an initial matter, I note that the issue
+in the Gun-In-The-Oven Incident was Koester’s role in compromising the identity of a
+confidential informant. While this may implicate the safety of the CI, it is unclear how this
+implicates the ability of the TRU to operate safely. Further, Hayes did not reprimand,
+counsel, or even discuss the matter with Koester following the incident. What is more,
+Koester’s operational abilities as a TRU member were lauded by several witnesses
+throughout the hearing.
+
+
+                                             17
+       However, the larger point is this: each of the alleged incidents that bear on trust
+occurred at points in time well before the 2016 Grievance was filed. Despite this, there is
+no evidence that Hayes, or any member of the TRU for that matter, ever memorialized any
+of these trust issues before Koester filed the 2016 Grievance: no member filed a complaint,
+memo, or report, much less recommended that Koester be removed from the team.
+Moreover, there is no evidence that any of the “trust issue” incidents testified to by Hayes
+or other members of the TRU, including the Gun-In-The-Oven Incident, were reflected on
+Koester’s performance evaluations. It was only after Koester filed the 2016 Grievance that
+these sundry issues apparently became too much to bear. Stated differently, the fact that
+Koester’s grievance filing was the only intervening event between each of the “trust
+incidents” and Koester’s removal from the TRU must be afforded considerable weight.
+See County of DuPage and DuPage County Sheriff, 30 PERI 115 (ILRB-SP 2013) (finding
+that the Board must give considerable weight to the fact that the only intervening event an
+employee’s alleged lie and subsequent adverse action was his protected activity); see also
+Food Cart Market, 286 NLRB 1016 (1987). Each TRU member, including Hayes, had the
+opportunity to voice these trust concerns well in advance of February 18, 2016, the date on
+which Koester filed the 2016 Grievance. They did not. In addition, Miller and Hayes had
+the opportunity to itemize each, or any, of the trust concerns in their respective memos.
+They also did not. Had those concerns truly impacted ability of the team to operate safely,
+it is a fair inference that those concerns would have been voiced at some point by Hayes or
+rank and file members of the TRU, particularly considering the value each of the witnesses
+placed on the safety of TRU members. For these reasons, I conclude that the reason
+proffered by the Respondent for Koester’s removal was pretextual.
+        Even assuming, arguendo, that the Respondent’s proffered reason for Koester’s
+removal was bona fide, it has not demonstrated by a preponderance of the evidence that it
+would have taken the same action notwithstanding Koester’s protected activity. The only
+record evidence that exists on prior TRU members being removed from the team came
+from the testimony of Roesch, who briefly noted that two deputies had been removed from
+the TRU before Koester, and a third resigned before he could be removed. However, there
+was no evidence presented as to the circumstances that led to these individuals were
+removed, including whether a loss in trust among the TRU members, or TRU safety
+generally, played a role in those decisions.
+       In sum, the Respondent has failed to carry its burden of demonstrating a bona fide
+legitimate business reason for Koester’s removal from the TRU, nor has it shown by a
+preponderance of the evidence that it would have removed Koester from the team
+notwithstanding his protected activity.
+
+
+                                            18
+ V.    CONCLUSIONS OF LAW
+       1. The Respondent violated Section 10(a)(1) of the Act when it removed Koester
+          from the TRU in retaliation for Koester’s grievance filings.
+
+
+VI.    RECOMMENDED ORDER
+
+
+IT IS HEREBY ORDERED that the Respondent, County of Sangamon and Sheriff of
+Sangamon County, and its officers and agents, shall:
+                i. Cease and desist from:
+                        A. Retaliating against Charging Party for engaging in activity
+                             protected by the Act.
+                          B. Interfering with, restraining, or coercing Charging Party in
+                              the exercise of his rights under the Act.
+                          C. In any like or related manner, retaliating against Charging
+                              Party or interfering with, restraining, or coercing Charging
+                              Party in the exercise of his rights under the Act.
+                  ii. Take the following affirmative action designed to effectuate the
+                      policies of the Act:
+                          A. Reinstate Charging Party to the TRU.
+                          B. Rescind, from the Charging Party’s personnel file, any
+                              reference to his removal from the TRU, if any.
+                         C. Making Charging Party whole for any loss of pay or benefits
+                              resulting from Respondent’s unfair labor practice.
+                         D. Post, for 60 consecutive days, at all places where notices to
+                              employees are normally posted, signed copies of the
+                              attached notice. The Respondent shall take reasonable
+                              efforts to ensure that the notices are not altered, defaced or
+                              covered by any other material.
+                 iii. Notify the Board within 20 days from the date of this decision of the
+                      steps the Respondent has taken to comply herewith.
+
+
+VII.    EXCEPTIONS
+        Pursuant to Section 1200.135 of the Board’s Rules, parties may file exceptions to
+the Administrative Law Judge’s Recommended Decision and Order in briefs in support of
+those exceptions no later than 30 days after service of this Recommendation. Parties may
+file responses to exceptions and briefs in support of the responses no later than 15 days
+after service of the exceptions. In such responses, parties that have not previously filed
+                                           19
+exceptions may include cross-exceptions to any portion of this decision. Within seven days
+from the filing of cross-exceptions, parties may file cross-responses to the cross-
+exceptions. Exceptions, responses, cross-exceptions, and cross-responses must be filed
+with the General Counsel of the Illinois Labor Relations Board, Helen Kim, 160 North
+LaSalle Street, Suite S-400, Chicago, Illinois 60601-3103, or to the Board’s designated
+email address for electronic filings, at ILRB.Filing@Illinois.gov in accordance with
+Section 1200.5 of the Board’s Rules and Regulations, 80 Ill. Admin. Code §§1200-1300.
+All filing must be served on all other parties.
+         Exceptions, responses, cross-exceptions, and cross-responses will not be accepted
+at the Board’s Springfield office. The exceptions and/or cross-exceptions sent to the Board
+must contain a statement listing the other parties to the case and verifying that the
+exceptions and/or cross-exceptions have been provided to them. The exceptions and/or
+cross-exceptions will not be considered without this statement. If no exceptions have been
+filed within the 30-day period, the parties will be deemed to have waived their exceptions.
+
+ Dated: April 19, 2018
+ Issued: Springfield, Illinois
+                                                   /s/ Matthew S. Nagy
+                                                   Matthew S. Nagy
+                                                   Administrative Law Judge
+
+
+ Illinois Labor Relations Board
+ 801 S. 7th Street, Suite 1200A
+ Springfield, Illinois 62703
+ Tel. (217) 785-3155 / Facsimile (217) 785-4146
+
+
+
+
+                                            20
+
