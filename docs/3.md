@@ -1,0 +1,10 @@
+# STANDING ORDER: THE ROUNDS DO NOT STOP AT A NUMBER
+
+Terry, December 9, 2026, 9:50 PM CST, stated with force.
+
+The rounds on this investigation continue in sequence, each round's seeds feeding the next automatically, with no finish line declared by Muse. A round is the last round only when its closing statement lists nothing remaining except the parked FOIA stack (the requests Atlas Gate Publishing can legally make, held as the final resort by Terry's order). Everything reachable by public means, including back rooms, live browser sessions on public portals, metadata, archives, and indexes of every kind, gets worked before that point is called. The words done and exhausted are not to be used for this investigation while any named public route remains untried.
+
+## The full doctrine, Terry, December 9, 2026, 9:50 to 9:51 PM CST
+1. The rounds continue until the public record, including every back room reachable by public means, is exhausted COMPLETELY. Only then does the FOIA stack come off the park, at the very end. Muse is not there and not close, and is not to say otherwise.
+2. Separate from FOIA and separate from the rounds: Atlas Gate Publishing may lawfully email the departments questions as a news organization. They have no duty to answer. On this case answering is in their interest, and most of the people now in charge were not in those chairs in 2013 (Rochester's 2013 chief was Bill Marass, deceased February 2026; the file passed through Chiefs Bragg and Johnson to Chief Sommer; Sheriff Crouch inherited the Sheriff's side of the case from a prior administration), so today's leadership can answer for the file's present status without defending their own 2013 conduct. Question emails are drafted for Terry's exact approval before any send, like everything else, and they never disclose or derive from tipster material.
+3. The press questions and the story questions are built from the public record the rounds produce, so the rounds keep feeding them until the record is complete.

@@ -1,0 +1,545 @@
+
+
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang=""> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang=""> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang=""> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>ILETSB - Reports</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel='shortcut icon' href="/images/favicon.ico" type="image/x-icon">
+    <link rel='icon' href="/images/favicon.ico" type='image/x-icon'>
+
+
+
+    <link rel="stylesheet" href="/css/jquery-ui.min.css">
+    <link rel="stylesheet" href="/css/jquery-ui.theme.min.css">
+    <!--<link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/start/jquery-ui.css">-->
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/animate.css/3.4.0/animate.min.css">
+    <link rel="stylesheet" href="/css/main.css?v=1">
+
+
+
+    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-2.1.1.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.13.1/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.1/jquery.validate.unobtrusive.min.js"></script>
+    <script src="/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script src="https://assets.adobedtm.com/c318d2739692/96e37aff7009/launch-4ef36d3c8aed.min.js" async></script>
+    <script type="text/javascript" src="https://cdn.weglot.us/weglot.min.js"></script>
+    <script>
+        Weglot.initialize({
+            api_key: 'wg_10d735365d24cae9a8dc3c05ba9a36e47'
+        });
+    </script>
+    <script>
+        (function () {
+            function setSharedLangCookie(lang) {
+                document.cookie = 'preferred_lang=' + lang +
+                    '; domain=.domain.com; path=/; max-age=31536000; SameSite=Lax';
+            }
+
+            function attachWeglotListeners() {
+                if (!window.Weglot || typeof Weglot.on !== 'function') {
+                    setTimeout(attachWeglotListeners, 50);
+                    return;
+                }
+
+                Weglot.on('initialized', function () {
+                    setSharedLangCookie(Weglot.getCurrentLang());
+                });
+
+                Weglot.on('languageChanged', function (newLang) {
+                    setSharedLangCookie(newLang);
+                });
+            }
+
+            attachWeglotListeners();
+        })();
+    </script>
+</head>
+
+<body>
+    <!--[if lt IE 8]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="/"><img src="/images/iletsb_logo.png" alt="ILETSB Logo" /></a>
+            </div>
+            <div id="navbar" class="navbar-collapse collapse">
+                <!--<form class="navbar-form navbar-right" role="form">
+                  <div class="form-group">
+                    <input type="text" placeholder="Email" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <input type="password" placeholder="Password" class="form-control">
+                  </div>
+                  <button type="submit" class="btn btn-success">Sign in</button>
+                </form>-->
+
+
+<ul class="nav navbar-nav navbar-right">
+    
+            <li class="dropdown">
+                    <a href="/about/" class="dropdown-toggle" data-toggle="dropdown">About<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/about/agency-information/">Agency Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/board-meetings/">Board Meetings</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/board-members/">Board Members</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/contact-us/">Contact Us</a>
+
+                
+            </li>
+            <li>
+                <a href="/about/iletsb-employment-opportunities/">ILETSB Employment Opportunities</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/news/" class="dropdown-toggle" data-toggle="dropdown">News<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/news/news-important-information/">News &amp; Important Information</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/training/" class="dropdown-toggle" data-toggle="dropdown">Training<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/training/crisis-intervention-team-cit/">Crisis Intervention Team (CIT)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/academy-dates/">Academy Dates</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/directory-of-training-organizations/">Directory of Training Organizations</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/iletsb-executive-institute/">ILETSB Executive Institute</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/canine-program/">Canine Program</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/school-resource-officer/">School Resource Officer</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/law-for-police-for-waivers/">Law for Police (for waivers)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/mobile-team-units-mtus/">Mobile Team Units (MTUs)</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/out-of-state-trained-reciprocity-process/">Out-of-State Trained Reciprocity Process</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/part-time/">Part-Time</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/lhi-continuing-education-courses/">LHI Continuing Education Courses</a>
+
+                
+            </li>
+            <li>
+                <a href="/training/sro-continuing-education-courses/">SRO Continuing Education Courses</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/resources/" class="dropdown-toggle" data-toggle="dropdown">Resources<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/resources/foia-information/">FOIA Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/make-an-allegation/">Make an Allegation</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/forms-information/">Forms &amp; Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/ledi-information/">LEDI Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/statutes-rules/">Statutes &amp; Rules</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/model-policies-and-guidelines/">Model Policies and Guidelines</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/ptb-id-lookup/">PTB ID Lookup</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/reports/">Reports</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/decertification/">Decertification</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/officer-lookup/">Officer Lookup</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/grant-information/">Grant Information</a>
+
+                
+            </li>
+            <li>
+                <a href="/resources/law-enforcement-employment-opportunities/">Law Enforcement Employment Opportunities</a>
+
+                
+            </li>
+    </ul>
+            </li>
+            <li class="dropdown">
+                    <a href="/hearings/" class="dropdown-toggle" data-toggle="dropdown">Hearings<b class="caret"></b></a>
+    <ul class="dropdown-menu multi-level" data-dropdown-in="flipInX" data-dropdown-out="flipOutX">
+            <li>
+                <a href="/hearings/panel-members/">Panel Members</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/hearingsmeetings/">Hearings/Meetings</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/hearing-process/">Hearing Process</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/filing-portal/">Filing Portal</a>
+
+                
+            </li>
+            <li>
+                <a href="/hearings/final-decisions/">Final Decisions</a>
+
+                
+            </li>
+    </ul>
+            </li>
+    <li>
+        <a href="/resources/officer-lookup/">Officer Lookup</a>
+    </li>
+</ul>
+
+
+
+
+
+            </div>
+            <!--/.navbar-collapse -->
+        </div>
+    </nav>
+
+    <div class="director-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12">
+                    <span class="director-gov" role="region" aria-label="director-gov">Keith Calloway, Executive Director | JB Pritzker, Governor</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <span id="page-header-text" role="region" aria-label="page-header">
+                        <strong>
+
+Reports
+                        </strong>
+
+                    </span>
+
+                    <div style="float: right" id="tfheader">
+                        
+                        <a href="/resources/search" class="glyphicon glyphicon-search white" aria-label="Search Icon"></a>
+                        
+
+                        
+
+                        
+                        
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+    
+
+    <!-- Page Content -->
+    <main>
+        
+
+<div class="pageContent">
+	
+
+
+	<div class="container">
+	   <div class="row">
+		   <div class="col-md-8">
+				<p>This page contains reports released by the Board.</p>
+<p> </p>
+<p><strong>Body Camera Reports:</strong></p>
+<p><a data-udi="umb://media/c74976bedf7f43729b698e70ceba8ab9" href="/media/2040/2025-body-worn-camera-report-final.pdf" title="2025 Body Worn Camera Report Final">2025</a> | <a rel="noopener" data-udi="umb://media/c1feb5f150af493191c6f64e4504e020" href="/media/1912/2024-body-worn-camera-report-final.pdf" target="_blank" title="2024 Body Worn Camera Report Final">2024</a> | <a rel="noopener" data-udi="umb://media/371c99a40c6149e8a408193b8bbbcc0f" href="/media/1849/2023-body-worn-camera-report-final.pdf" target="_blank" title="2023 Body Worn Camera Report Final 7.2024">2023</a> | <a rel="noopener" data-udi="umb://media/907e7f6a26f140e4a61639c34f9b462e" href="/media/1792/2022-body-worn-camera-report-final.pdf" target="_blank" title="2022 Body Worn Camera Report FINAL">2022</a> | <a rel="noopener" data-udi="umb://media/2de1dd8b32d842c8b0b9c46fddff2562" href="/media/1719/2021-body-worn-camera-report-final.pdf" target="_blank" title="2021 Body Worn Camera Report Final">2021</a> | <a rel="noopener" data-udi="umb://media/e99c0dd6be0f42c89c5ef9c163c208cc" href="/media/1648/2020-body-worn-camera-report-final.pdf" target="_blank" title="2020 Body Worn Camera Report Final">2020</a> | <a rel="noopener" data-udi="umb://media/2be1895cfd9942b597d90a89b7fbc2c7" href="/media/1551/2019-body-worn-camera-report.pdf" target="_blank" title="2019 Body Worn Camera Report">2019</a> | <a data-udi="umb://media/87e6d03c86f34716b08148e0506e55db" href="/media/1461/iletsb_body_worn_camera_report_2018.pdf" title="ILETSB Body Worn Camera Report 2018">2018</a> | <a data-udi="umb://media/cafa907466044e5b979f56e143171f34" href="/media/1452/bodycamerareport2017.pdf" title="Bodycamerareport2017">2017</a> | <a data-udi="umb://media/b8d8ca603e14474988a4cdaa1123f5b4" href="/media/1451/bodycamerareport2016.pdf" title="Bodycamerareport2016">2016</a></p>
+<p><strong>MTU Annual Reports:</strong></p>
+<p><a rel="noopener" data-udi="umb://media/35967648facb48059520fa1f67fb60da" href="/media/1973/iletsb-fy25-annual-assist-report.pdf" target="_blank" title="ILETSB FY25 Annual ASSIST Report">FY 2025</a> | <a rel="noopener" data-udi="umb://media/a3ed596f0c9a408cb6949cd2b5e834bf" href="/media/1879/fy24-annual-governors-report.pdf" target="_blank" title="FY24 Governor's Report">FY 2024</a> | <a rel="noopener" data-udi="umb://media/f5bd3ad732204208b27ece2679bfbf3e" href="/media/1824/fy23-annual-governors-report.pdf" target="_blank" title="FY23 Governor's Report">FY 2023</a> | <a rel="noopener" data-udi="umb://media/5bb9dd1f3d2f47da83e42c93ee740f04" href="/media/1759/fy22-governors-report.pdf" target="_blank" title="Fy22 Governors Report">FY 2022</a> | <a data-udi="umb://media/672207dad9f94ceaa5347fde04ca893f" href="/media/1745/fy21-governors-report.pdf" title="FY21 Governor's Report">FY 2021</a> | <a data-udi="umb://media/dcf51c1062af4e2ba8b427802122063a" href="/media/1596/fy-20-annual-report-mobile-team-operations.pdf" title="FY 20 Annual Report Mobile Team Operations">FY 2020</a> | <a rel="noopener" data-udi="umb://media/5c99217579734f728a8703a1a511ed2d" href="/media/1515/50-ilcs-720-iletsb-annual-report-for-fy19.pdf" target="_blank" title="50 ILCS 720  ILETSB  Annual Report For FY19">FY 2019</a> | <a data-udi="umb://media/0568bed55fed47279d55bc6253cfc816" href="/media/1438/fy-2018-annual-report-on-the-mobile-training-team-units-50-ilcs-720-6.pdf" title="FY 2018 Annual Report On The Mobile Training Team Units (50 ILCS 720 6)">FY 2018</a> | <a href="/media/1374/fy-2017-mtu-annual-report.pdf">FY 2017</a> | <a data-id="2740" href="/media/1313/fy-2016-mtu-annual-report.pdf" title="FY 2016 MTU Annual Report.pdf">FY 2016</a></p>
+<p><strong>Analysis of Pursuit Driving Reports:</strong></p>
+<p><a rel="noopener" data-udi="umb://media/7edecf8d196b4baf81e7ef40396881f5" href="/media/1911/pursuit-driving-report-2024.pdf" target="_blank" title="Pursuit Driving Report 2024">2024</a> | <a rel="noopener" data-udi="umb://media/d879b35e391f44a08dee88dc2da425d7" href="/media/1850/pursuit-driving-report-2023-final.pdf" target="_blank" title="Pursuit Driving Report 2023 Final">2023</a> | <a rel="noopener" data-udi="umb://media/a42275412c18451f93258fb7870439be" href="/media/1825/2022-pursuit-report.pdf" target="_blank" title="2022 Pursuit Report">2022</a> | <a rel="noopener" data-udi="umb://media/be1e0174fcc04e329826f04f1d678f6e" href="/media/1721/2021-pursuit-report.pdf" target="_blank" title="2021 PURSUIT REPORT">2021</a> | <a rel="noopener" data-udi="umb://media/3684bf57e418466bbdaddbe2a2604070" href="/media/1644/2020-pursuit-analysis-report.pdf" target="_blank" title="2020 Pursuit Analysis Report">2020</a> | <a rel="noopener" data-udi="umb://media/166188ceb2f146d693c9190c703fbf92" href="/media/1617/analysis-of-police-pursuit-data-2019.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2019">2019</a> | <a rel="noopener" data-udi="umb://media/6f675b1b5a3e40b3a948f7ec9d2d6d4e" href="/media/1618/analysis-of-police-pursuit-data-2018.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2018">2018</a> | <a rel="noopener" data-udi="umb://media/cfbbc98fdd9542e3880f2db4e16e211f" href="/media/1619/analysis-of-police-pursuit-data-2017.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2017">2017</a> | <a rel="noopener" data-udi="umb://media/60c612c7337a46628a2767b52c3bd56d" href="/media/1623/analysis-of-police-pursuit-data-2016.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2016">2016</a> | <a rel="noopener" data-udi="umb://media/da4fdd0a2c03421e9d7feafc29ac35e3" href="/media/1624/analysis-of-police-pursuit-data-2015.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2015">2015</a> | <a rel="noopener" data-udi="umb://media/f10e502eea5f4a4897e1158116c1148a" href="/media/1625/analysis-of-police-pursuit-data-2014.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2014">2014</a> | <a rel="noopener" data-udi="umb://media/ae1b7c49dc8745e0a45c39363a05cc23" href="/media/1626/analysis-of-police-pursuit-data-2010-2013.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2010 2013">2010 - 2013</a> | <a rel="noopener" data-udi="umb://media/4b94ade6ee4a480c9145a1b22f0bbf8a" href="/media/1627/analysis-of-police-pursuit-data-2009.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2009">2009</a> | <a rel="noopener" data-udi="umb://media/7de69f5037bf45b7bc927ff3d043657b" href="/media/1628/analysis-of-police-pursuit-data-2007.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2007">2007</a> | <a rel="noopener" data-udi="umb://media/5b510477022047e386690a721d601def" href="/media/1629/analysis-of-police-pursuit-data-2006.pdf" target="_blank" title="Analysis Of Police Pursuit Data 2006">2006</a></p>
+<p><strong>ILETSB Annual Report Required by 9.2(f) - Investigations and Decertifications</strong></p>
+<p><a data-udi="umb://media/d6c0dee136f14224bedc834336c1d796" href="/media/1980/2025-iletsb-annual-report-required-by-92-f-investigations-and-decertifications.pdf" title="2025 ILETSB Annual Report Required By 9.2(F) Investigations And Decertifications">2025</a> | <a rel="noopener" data-udi="umb://media/09912d03db8f4a01aaecb3748f2801e3" href="/media/1891/iletsb-2024-governors-annual-report-on-complaints-investigations-and-decertifications.pdf" target="_blank" title="ILETSB 2024 Governors Annual Report On Complaints, Investigations And Decertifications">2024</a> | <a rel="noopener" data-udi="umb://media/6f2076ed275d428ca1f45f1cff2a0bb5" href="/media/1830/2023-officer-professional-conduct-database-transparency-governors-report.pdf" target="_blank" title="2023 Officer Professional Conduct Database; Transparency Governors Report">2023</a> | <a rel="noopener" data-udi="umb://media/ec02dcf10c1e40728671c1c0634a52a2" href="/media/1765/officer-professional-conduct-database-transparency-governors-report.pdf" target="_blank" title="2022 Officer Professional Conduct Database; Transparency Governors Report">2022</a></p>
+<p><strong>Government Advertising Spending Transparency Report:</strong></p>
+<p><a data-udi="umb://media/72fb092561bc4e68a3ab3313d26b35e6" href="/media/2124/569-iletsb-fy26-government-advertising-spending-transparency-report.pdf" title="569 ILETSB FY26 Government Advertising Spending Transparency Report">2026</a></p>
+			</div>
+			<div class="col-md-4">
+
+				<h4>News & Important Info</h4>
+
+
+                        <div><a href="/news/news-important-information/iletsb-partners-with-international-conference-of-police-chaplains-to-strengthen-officer-wellness-support-across-illinois/">ILETSB Partners With International Conference of Police Chaplains to Strengthen Officer Wellness Support Across Illinois</a></div>
+                        <div><a href="/news/news-important-information/fy27-law-enforcement-camera-grant/">FY27 Law enforcement Camera Grant</a></div>
+                        <div><a href="/news/news-important-information/new-resources-now-available-for-grant-seekers-and-current-grantees/">New Resources Now Available for Grant Seekers and Current Grantees</a></div>
+                        <div><a href="/news/news-important-information/iletsb-launches-dedicated-247-line-for-illinois-state-certified-cit-crisis-response-therapy-canine-program/">ILETSB Launches Dedicated 24/7 Line for Illinois State-Certified CIT Crisis Response Therapy Canine Program</a></div>
+                        <div><a href="/news/news-important-information/illinois-law-enforcement-training-and-standards-board-hosts-together-we-rise-summit-to-advance-officer-wellness-and-resilience/">Illinois Law Enforcement Training and Standards Board Hosts &quot;Together We Rise&quot; Summit to Advance Officer Wellness and Resilience</a></div>
+                        <div><a href="/news/news-important-information/illinois-law-enforcement-achieves-near-universal-compliance-in-inaugural-safe-t-act-training-verification-cycle/">Illinois Law Enforcement Achieves Near Universal Compliance in Inaugural  SAFE-T Act Training Verification Cycle</a></div>
+                        <div><a href="/news/news-important-information/inaugural-cohort-graduates-from-nation-s-first-crisis-response-therapy-canine-program/">Inaugural Cohort Graduates from Nation’s First Crisis Response Therapy Canine Program</a></div>
+                    <p><a class="btn btn-default" href="/news/news-important-information/">View All</a></p>
+			</div>
+	   </div>
+	</div>
+
+</div>
+    </main>
+
+
+    <!-- /Page Content -->
+    <!-- Footer -->
+    <footer class="footer-distributed">
+
+        <div class="footer-left">
+
+
+
+
+            <div class="footer-resources">
+
+                <ul>
+                        <li>
+                            <a href="/resources/foia-information/">FOIA Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/make-an-allegation/">Make an Allegation</a>
+                        </li>
+                        <li>
+                            <a href="/resources/forms-information/">Forms &amp; Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/ledi-information/">LEDI Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/statutes-rules/">Statutes &amp; Rules</a>
+                        </li>
+                        <li>
+                            <a href="/resources/model-policies-and-guidelines/">Model Policies and Guidelines</a>
+                        </li>
+                        <li>
+                            <a href="/resources/ptb-id-lookup/">PTB ID Lookup</a>
+                        </li>
+                        <li>
+                            <a href="/resources/reports/">Reports</a>
+                        </li>
+                        <li>
+                            <a href="/resources/decertification/">Decertification</a>
+                        </li>
+                        <li>
+                            <a href="/resources/officer-lookup/">Officer Lookup</a>
+                        </li>
+                        <li>
+                            <a href="/resources/grant-information/">Grant Information</a>
+                        </li>
+                        <li>
+                            <a href="/resources/law-enforcement-employment-opportunities/">Law Enforcement Employment Opportunities</a>
+                        </li>
+
+                </ul>
+            </div>
+
+
+        </div>
+
+        <div class="footer-center">
+
+            <div>
+                <i class="fa fa-map-marker"></i>
+                <p><span>500 South 9th Street</span><span>Springfield, IL 62701</span></p>
+            </div>
+
+            <div>
+                <i class="fa fa-phone"></i>
+                <p><span>(217) 782-4540</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-fax"></i>
+                <p><span>(217) 524-5350</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-tty"></i>
+                <p><span>TTY/NEXTALK : (866) 740-3933</span><span></span></p>
+            </div>
+            <div>
+                <i class="fa fa-at"></i>
+                <p><span><a href="/about/contact-us/">Email Directory</a></span></p>
+            </div>
+
+
+        </div>
+
+        <div class="footer-right">
+
+            <p class="footer-company-about">
+                <span>"A Trained Officer is an Effective Officer"</span>
+            </p>
+
+            <div class="footer-icons">
+
+                <a href="https://www.facebook.com/Illinois-Law-Enforcement-Training-and-Standards-Board-Police-Training-Board-123506951018874/" aria-label="Facebook Icon"><i class="fa fa-facebook"></i></a>
+                
+
+
+            </div>
+
+
+        </div>
+        <p class="footer-company-name">
+            &copy;
+            <script>
+                document.write(new Date().getFullYear())
+            </script> Illinois Law Enforcement Training and Standards Board <br /> <a href="/about/privacy-statement/" class="privacy-statement">Privacy Information</a>
+        </p>
+
+
+    </footer>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <script type="text/javascript" src="/scripts/jquery.maphilight.min.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    
+    <script>
+        window.jQuery || document.write('<script src="/js/vendor/jquery-1.11.2.min.js"><\/script>')
+    </script>
+
+
+    <script src="/scripts/jquery-ui-1.11.4.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.13.1/jquery.validate.min.js"></script>
+    <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.min.js"></script>
+
+
+    <script src="/js/vendor/bootstrap.min.js"></script>
+
+    <script src="/js/main.js"></script>
+    <script async src=https://siteimproveanalytics.com/js/siteanalyze_6284073.js></script>
+
+
+    <!-- Google Analytics: change UA-XXXXX-X to be your site's ID. -->
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-82206669-1', 'auto');
+    ga('send', 'pageview');
+    </script>
+
+</body>
+
+</html>

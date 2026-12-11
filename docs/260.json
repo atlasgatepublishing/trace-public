@@ -1,0 +1,156 @@
+[
+ {
+  "file": "01-cec-centralized-dispatch-recommendation-2013.pdf",
+  "url": "https://co.sangamon.il.us/Portals/0/Departments/Citizens%20Efficiency%20Commission/Docs/Centralized%20Dispatch%20Recommendation.pdf",
+  "curl_tail": "000 text/html; charset=UTF-8 https://sangamonil.gov/Portals/0/Departments/Citizens%20Efficiency%20Commission/Docs/Centralized%20Dispatch%20Recommendation.pdf",
+  "size": 0,
+  "head": ""
+ },
+ {
+  "file": "10-icc-wetsa-fy2014-full-report.pdf",
+  "url": "https://www.auditor.illinois.gov/audit-reports/Compliance-Agency-List/ICC/ICC%20WETSA/FY14-ICC-WETSA-Comp-Full.pdf",
+  "curl_tail": "200 application/pdf https://www.auditor.illinois.gov/audit-reports/Compliance-Agency-List/ICC/ICC%20WETSA/FY14-ICC-WETSA-Comp-Full.pdf",
+  "size": 1362095,
+  "head": "%PDF-1.7"
+ },
+ {
+  "file": "11-icc-wetsa-fy2014-digest.pdf",
+  "url": "https://www.auditor.illinois.gov/Audit-Reports/Compliance-Agency-List/ICC/ICC%20WETSA/FY14-ICC-WETSA-Comp-Digest.pdf",
+  "curl_tail": "200 application/pdf https://www.auditor.illinois.gov/Audit-Reports/Compliance-Agency-List/ICC/ICC%20WETSA/FY14-ICC-WETSA-Comp-Digest.pdf",
+  "size": 208475,
+  "head": "%PDF-1.6"
+ },
+ {
+  "file": "20-ipa-membership-directory-2024.pdf",
+  "url": "https://www.illinoispress.org/Portals/1/Membership12_10_24.pdf",
+  "curl_tail": "000  https://www.illinoispress.org/Portals/1/Membership12_10_24.pdf",
+  "size": 0,
+  "head": ""
+ },
+ {
+  "file": "21-ipa-regular-membership-2025.pdf",
+  "url": "https://illinoispress.org/Portals/1/RegularMembership-8_14_25.pdf",
+  "curl_tail": "000  https://illinoispress.org/Portals/1/RegularMembership-8_14_25.pdf",
+  "size": 0,
+  "head": ""
+ },
+ {
+  "file": "02-sangamon-etsd-sccds-page.html",
+  "url": "https://sangamonil.gov/departments/d-l/e911/etsd-sccds",
+  "curl_tail": "200 text/html; charset=utf-8 https://sangamonil.gov/departments/d-l/e911/etsd-sccds",
+  "size": 181792,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "03-sangamon-etsd-board-page.html",
+  "url": "https://sangamonil.gov/departments/d-l/e911/etsd-sccds/etsd-board",
+  "curl_tail": "200 text/html; charset=utf-8 https://sangamonil.gov/departments/d-l/e911/etsd-sccds/etsd-board",
+  "size": 207217,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "04-sangamon-sccds-board-of-directors-page.html",
+  "url": "https://sangamonil.gov/departments/d-l/e911/etsd-sccds/sccds-board-of-directors",
+  "curl_tail": "200 text/html; charset=utf-8 https://sangamonil.gov/departments/d-l/e911/etsd-sccds/sccds-board-of-directors",
+  "size": 185544,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "05-sangamon-boards-and-commissions-page.html",
+  "url": "https://sangamonil.gov/departments/a-c/county-board/boards-and-commissions/county-board-appointed-boards-and-commissions",
+  "curl_tail": "200 text/html; charset=utf-8 https://sangamonil.gov/departments/a-c/county-board/boards-and-commissions/county-board-appointed-boards-and-commissions",
+  "size": 228938,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "06-sangamon-e911-department-page.html",
+  "url": "https://sangamonil.gov/departments/d-l/e911",
+  "curl_tail": "200 text/html; charset=utf-8 https://sangamonil.gov/departments/d-l/e911",
+  "size": 180690,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "12-83-ill-adm-code-1325-215-justia.html",
+  "url": "https://regulations.justia.com/states/illinois/title-83/part-1325/subpart-b/section-1325-215/",
+  "curl_tail": "403 text/html; charset=UTF-8 https://regulations.justia.com/states/illinois/title-83/part-1325/subpart-b/section-1325-215/",
+  "size": 5426,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "22-inp-rochester-public-library-district-participant.html",
+  "url": "https://www.library.illinois.edu/inp/participant_results_wp.php?location=Rochester+Public+Library+District",
+  "curl_tail": "200 text/html; charset=UTF-8 https://www.library.illinois.edu/inp/participant_results_wp.php?location=Rochester+Public+Library+District",
+  "size": 5716,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "23-standard-periodical-directory-2013-p1448.html",
+  "url": "https://content.yudu.com/A20s1y/SPD2013/resources/1448.htm",
+  "curl_tail": "403 application/xml https://content.yudu.com/A20s1y/SPD2013/resources/1448.htm",
+  "size": 263,
+  "head": "<?xml ve"
+ },
+ {
+  "file": "24-south-county-michelich-obituary.html",
+  "url": "https://www.southcountypublications.net/articles/obituaries/joseph-michelich-jr/",
+  "curl_tail": "403 text/html; charset=UTF-8 https://www.southcountypublications.net/articles/obituaries/joseph-michelich-jr/",
+  "size": 6467,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "25-ihsa-illinois-weekly-newspapers.html",
+  "url": "https://www.ihsa.org/data/media/illweek.htm",
+  "curl_tail": "200 text/html https://www.ihsa.org/data/media/illweek.htm",
+  "size": 67468,
+  "head": "<HTML>\r\n"
+ },
+ {
+  "file": "30-alpl-newspapers-on-microfilm.html",
+  "url": "https://presidentlincoln.illinois.gov/learn/scholars-researchers/Library-Collections/newspapers-on-microfilm",
+  "curl_tail": "200 text/html; charset=utf-8 https://presidentlincoln.illinois.gov/learn/scholars-researchers/Library-Collections/newspapers-on-microfilm",
+  "size": 123102,
+  "head": "\r\n\r\n<!do"
+ },
+ {
+  "file": "31-rutgers-vanderbilt-tv-news-archive-guide.html",
+  "url": "https://www.libraries.rutgers.edu/databases/tv-newsearch",
+  "curl_tail": "200 text/html; charset=utf-8 https://www.libraries.rutgers.edu/databases/tv-newsearch",
+  "size": 50324,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "32-vanderbilt-tv-news-collection-details.html",
+  "url": "https://researchguides.library.vanderbilt.edu/tvnews/collection-details",
+  "curl_tail": "200 text/html; charset=UTF-8 https://researchguides.library.vanderbilt.edu/tvnews/collection-details",
+  "size": 30396,
+  "head": "      <!"
+ },
+ {
+  "file": "33-genealogybank-sjr-archive-page.html",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/illinois/springfield/state-journal-register",
+  "curl_tail": "202 text/html; charset=UTF-8 https://www.genealogybank.com/explore/newspapers/all/usa/illinois/springfield/state-journal-register",
+  "size": 0,
+  "head": ""
+ },
+ {
+  "file": "34-crimestoppers-lipskis-notice.html",
+  "url": "https://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2010-death",
+  "curl_tail": "200 text/html; charset=utf-8 https://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2010-death",
+  "size": 73340,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "40-lincoln-library-vertical-file-index.html",
+  "url": "https://www.lincolnlibrary.info/learn/sangamon-valley-collection/indexes-pathfinders/vertical-files",
+  "curl_tail": "200 text/html; charset=utf-8 https://www.lincolnlibrary.info/learn/sangamon-valley-collection/indexes-pathfinders/vertical-files",
+  "size": 2541235,
+  "head": "<!DOCTYP"
+ },
+ {
+  "file": "41-lincoln-library-indexes-pathfinders.html",
+  "url": "https://www.lincolnlibrary.info/learn/sangamon-valley-collection/indexes-pathfinders",
+  "curl_tail": "200 text/html; charset=utf-8 https://www.lincolnlibrary.info/learn/sangamon-valley-collection/indexes-pathfinders",
+  "size": 39153,
+  "head": "<!DOCTYP"
+ }
+]
