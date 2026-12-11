@@ -1,0 +1,16 @@
+CAPTURE RECORD
+Item: Rochester Illinois Police Department Labor Day traffic safety release post, August 15, 2026 (Lane AL-2)
+Source: Facebook connector, facebook-cli post read and post comments read, read only
+URL as returned by the connector: https://facebook.com/100068951658492/posts/pfbid024SkoA8NzB6j96k7fwdiEJYLpy6mD6Vmb1tdtVSyAMnxqTeVY4aSB8aC9Gq1gZ4uUl/
+Post ID: 1370018785306497
+Owner: Rochester Illinois Police Department, owner ID 100068951658492, profile https://facebook.com/RochesterILPolice
+Capture date: December 9, 2026 (America/Chicago)
+Connector retrieved_at: 2026-12-09T20:46:17.044-06:00 (user_local), 2026-12-10T02:46:17.044Z (UTC)
+Post created: 2026-08-15T20:19:08.000-05:00 user_local, media type enttimelinestatusphoto, visibility public, comments count in post record: 1
+Thumbnail as returned: https://www.facebook.com/photo.php?fbid=1370018725306503&set=a.192186713089716&type=3
+
+CAPTION: No caption text was returned by the connector for this post. NOTE BASED LIMIT: the post text is inside the release image, which the connector does not return as text, so any wording of the release itself is note based in this lane, from the search summary only, and is not quoted in the lane report.
+
+COMMENT AS RETURNED BY THE CONNECTOR (1 comment, retrieved_at 2026-12-09T20:46:26.935-06:00 user_local; this pass pulled the comment the original lane had not separately pulled):
+1. 2026-08-18T12:43:16-05:00, comment ID 1683186709440290, reply_count 0: "Thank you for protecting all of our Rochester citizens."
+Comment URL as returned: https://facebook.com/100068951658492/posts/pfbid024SkoA8NzB6j96k7fwdiEJYLpy6mD6Vmb1tdtVSyAMnxqTeVY4aSB8aC9Gq1gZ4uUl/?comment_id=1683186709440290

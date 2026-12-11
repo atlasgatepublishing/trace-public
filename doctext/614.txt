@@ -1,0 +1,20 @@
+CAPTURE RECORD
+Item: Springfield Unsolved Lipskis reel, promo version (Lane AL-11)
+Source: Facebook connector, facebook-cli post read and post comments read, read only
+URL: https://facebook.com/reel/896027063557264/
+Post ID: 27972096299080414
+Owner: Prez A. Dent, owner ID 100001202572847, profile https://facebook.com/TheNotoriousPrez
+Capture date: December 9, 2026 (America/Chicago)
+Connector retrieved_at: 2026-12-09T20:44:17.365-06:00 (user_local), 2026-12-10T02:44:17.365Z (UTC)
+Post created: 2026-07-21T16:09:51.000-05:00 user_local, media type entfbstatusupdatevideo, visibility public, comments count in post record: 0
+
+FULL CAPTION AS RETURNED BY THE CONNECTOR:
+Found Dead in Her Home… Initially Called a Fall | The Unsolved Murder of Norma Lipskis (2013)
+
+Full video👇🏾👇🏾👇🏾
+
+Found Dead in Her Home… Initially Called a Fall | The Unsolved Murder of Norma Lipskis (2013)
+https://youtu.be/OcbiKP1-moI
+
+COMMENTS CAPTURE:
+Connector post comments read, December 9, 2026, retrieved_at 2026-12-09T20:46:51.902-06:00 user_local: data returned empty, result_note "No results matched this command's filters." No comments returned for this reel.

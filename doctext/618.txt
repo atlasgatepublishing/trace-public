@@ -1,0 +1,23 @@
+CAPTURE RECORD
+Item: Rochester Illinois Police Department speed enforcement release post, August 4, 2026 (Lane AL-1)
+Source: Facebook connector, facebook-cli post read and post comments read, read only
+URL as returned by the connector: https://facebook.com/100068951658492/posts/pfbid021vXKaknm62kcnYGrVkKKD8jv83sbSHqQuitYX5HVvhpQz7THaKX2XCSwYR4gLUNrl/
+Post ID: 1360537989587910
+Owner: Rochester Illinois Police Department, owner ID 100068951658492, profile https://facebook.com/RochesterILPolice
+Capture date: December 9, 2026 (America/Chicago)
+Connector retrieved_at: 2026-12-09T20:45:46.411-06:00 (user_local), 2026-12-10T02:45:46.411Z (UTC)
+Post created: 2026-08-04T18:25:33.000-05:00 user_local, media type enttimelinestatusphoto, visibility public, comments count in post record: 8
+Thumbnail as returned: https://www.facebook.com/photo.php?fbid=1360537922921250&set=a.192186713089716&type=3
+
+CAPTION: No caption text was returned by the connector for this post. NOTE BASED LIMIT: the post text is inside the release image, which the connector does not return as text, so any wording of the release itself is note based in this lane, from the search summary only, and is not quoted in the lane report.
+
+COMMENTS AS RETURNED BY THE CONNECTOR (7 comments returned of 8 in the post record, retrieved_at 2026-12-09T20:46:00.578-06:00 user_local):
+1. 2026-08-12T09:13:31-05:00, comment ID 1583755029817385, reply_count 8: "How can you run radar all the way down 29 past hilltop almost to Springfield?  You have jurisdiction that far?"
+2. 2026-08-05T12:15:40-05:00, comment ID 4643581645962745, reply_count 0: "Recall 1 that gave 25? in one day.a 12 hrs shift"
+3. 2026-08-05T07:33:46-05:00, comment ID 2150971002507261, reply_count 0: "And Guinevere in Camelot."
+4. 2026-08-05T07:17:49-05:00, comment ID 1059658166590131, reply_count 0: "Not even 1 per day . . . and it took Federal Traffic Safety Funds to do it?  Traffic is entirely out of control, I would think you could give 21 per day?"
+5. 2026-08-05T06:59:19-05:00, comment ID 1011953361608479, reply_count 0: "Sit on N Walnut"
+6. 2026-08-05T06:22:59-05:00, comment ID 1519540652820999, reply_count 0: "And who got the high score?"
+7. 2026-08-04T19:57:47-05:00, comment ID 3580990758715300, reply_count 0: "only 21? sit on s walnut st"
+Each comment's URL as returned follows the pattern https://facebook.com/100068951658492/posts/pfbid021vXKaknm62kcnYGrVkKKD8jv83sbSHqQuitYX5HVvhpQz7THaKX2XCSwYR4gLUNrl/?comment_id=<comment ID above>.
+No returned comment mentions Lipskis, a cold case, or Henton.
