@@ -1,0 +1,41 @@
+=== CIUS 2012 Table 8 ILLINOIS header: City | Population | Violent crime | Murder and nonnegligent manslaughter | Forcible rape | Robbery | Aggravated assault | Property crime | Burglary | Larceny- theft | Motor vehicle theft | Arson1
+2012 | Divernon | 1182 | 4 | 0 | 0 | 0 | 4 | 7 | 1 | 6 | 0 | 0
+2012 | Grandview | 1452 | 4 | 0 | 0 | 1 | 3 | 44 | 16 | 27 | 1 | 2
+2012 | Loami | 750 | 0 | 0 | 0 | 0 | 0 | 12 | 3 | 9 | 0 | 0
+2012 | Pawnee | 2760 | 0 | 0 | 0 | 0 | 0 | 14 | 3 | 11 | 0 | 0
+2012 | Pleasant Plains | 808 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 5 | 0 | 0
+2012 | Riverton | 3482 | 16 | 1 | 0 | 1 | 14 | 106 | 20 | 83 | 3 | 1
+2012 | Sherman | 4178 | 2 | 0 | 0 | 0 | 2 | 20 | 0 | 20 | 0 | 0
+2012 | Springfield | 117131 | 1138 | 10 | 76 | 260 | 792 | 6945 | 1670 | 5033 | 242 | 41
+2012 Sangamon County city rows present: ['Divernon', 'Grandview', 'Loami', 'Pawnee', 'Pleasant Plains', 'Riverton', 'Sherman', 'Springfield']
+2012 Rochester present: False
+
+=== CIUS 2013 Table 8 ILLINOIS header: City | Population | Violent crime | Murder and nonnegligent manslaughter | Rape (revised definition)1 | Rape (legacy definition)2 | Robbery | Aggravated assault | Property crime | Burglary | Larceny- theft | Motor vehicle theft | Arson
+2013 | Divernon | 1173 | 0 | 0 |  | 0 | 0 | 0 | 16 | 6 | 10 | 0 | 0
+2013 | Grandview | 1437 | 0 | 0 |  | 0 | 0 | 0 | 30 | 16 | 13 | 1 | 0
+2013 | Jerome | 1650 | 11 | 0 |  | 0 | 0 | 11 | 39 | 8 | 30 | 1 | 0
+2013 | Leland Grove | 1574 | 0 | 0 |  | 0 | 0 | 0 | 8 | 1 | 6 | 1 | 0
+2013 | Loami | 755 | 1 | 0 |  | 0 | 0 | 1 | 8 | 2 | 6 | 0 | 0
+2013 | Pawnee | 2747 | 0 | 0 |  | 0 | 0 | 0 | 7 | 1 | 5 | 1 | 0
+2013 | Pleasant Plains | 807 | 0 | 0 |  | 0 | 0 | 0 | 6 | 2 | 4 | 0 | 0
+2013 | Riverton | 3480 | 16 | 0 |  | 2 | 0 | 14 | 68 | 18 | 47 | 3 | 2
+2013 | Rochester | 3786 | 4 | 1 |  | 1 | 0 | 2 | 17 | 5 | 12 | 0 | 0
+2013 | Sherman | 4396 | 2 | 0 |  | 0 | 0 | 2 | 25 | 3 | 19 | 3 | 0
+2013 | Springfield | 117351 | 1191 | 4 |  | 71 | 287 | 829 | 5905 | 1300 | 4439 | 166 | 44
+2013 Sangamon County city rows present: ['Divernon', 'Grandview', 'Jerome', 'Leland Grove', 'Loami', 'Pawnee', 'Pleasant Plains', 'Riverton', 'Rochester', 'Sherman', 'Springfield']
+2013 Rochester present: True
+
+=== CIUS 2014 Table 8 ILLINOIS header: City | Population | Violent crime | Murder and nonnegligent manslaughter | Rape (revised definition)1 | Rape (legacy definition)2 | Robbery | Aggravated assault | Property crime | Burglary | Larceny- theft | Motor vehicle theft | Arson
+2014 | Chatham | 12186 | 18 | 0 | 1 |  | 1 | 16 | 87 | 16 | 65 | 6 | 0
+2014 | Divernon | 1163 | 0 | 0 | 0 |  | 0 | 0 | 13 | 2 | 11 | 0 | 0
+2014 | Grandview | 1437 | 9 | 0 | 1 |  | 0 | 8 | 25 | 12 | 13 | 0 | 0
+2014 | Jerome | 1650 | 8 | 0 | 0 |  | 1 | 7 | 39 | 10 | 29 | 0 | 0
+2014 | New Berlin | 1366 | 1 | 0 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0
+2014 | Pawnee | 2732 | 2 | 0 | 0 |  | 0 | 2 | 11 | 1 | 10 | 0 | 0
+2014 | Pleasant Plains | 807 | 0 | 0 | 0 |  | 0 | 0 | 1 | 0 | 1 | 0 | 1
+2014 | Riverton | 3470 | 20 | 0 | 1 |  | 1 | 18 | 35 | 6 | 27 | 2 | 2
+2014 | Rochester | 3786 | 2 | 1 | 0 |  | 0 | 1 | 13 | 4 | 9 | 0 | 1
+2014 | Springfield | 117134 | 1248 | 4 | 97 |  | 258 | 889 | 5535 | 1110 | 4300 | 125 | 55
+2014 Sangamon County city rows present: ['Chatham', 'Divernon', 'Grandview', 'Jerome', 'New Berlin', 'Pawnee', 'Pleasant Plains', 'Riverton', 'Rochester', 'Springfield']
+2014 Rochester present: True
+

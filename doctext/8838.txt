@@ -1,0 +1,35 @@
+{
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:54:09-06:00",
+    "source": "Second route attempts run after first route failures, per the depth addition to this lane's assignment",
+    "note": "Index capture. Detail for each route is also recorded in the capture file for its seed item (05, 06, 07, and 08)."
+  },
+  "widened_routes": [
+    {
+      "seed": "3",
+      "route": "post read by the alternate pfbid URL returned in the comments summary",
+      "result": "Same post, metadata comments still 22"
+    },
+    {
+      "seed": "4",
+      "route": "groups posts listing, queries 'Lipskis' and 'Notorious Escapades'",
+      "result": "Announcement returned by the second query at comment_count 0, conflicting with post read metadata 2; comments themselves returned by no route"
+    },
+    {
+      "seed": "5",
+      "route": "timeline fetch on the profile ID; groups search by the show name; Podcasters group posts listing",
+      "result": "Timeline fetch 403; groups search 0; listing confirms the profile ID as a mention target only"
+    },
+    {
+      "seed": "6",
+      "route": "timeline fetch on the Rochester page vanity; groups search by 'Sangamon County Sheriff' and by 'Rochester Police Illinois'; in group post searches in the open Rochester Police Department named group",
+      "result": "Timeline fetch 403; no target page surfaced by group search; the named group holds 0 Lipskis posts"
+    },
+    {
+      "seed": "1-2",
+      "route": "reply layer: no second CLI route exists. The comments command has no reply operation and returned no paging cursor on either page thread, so there was no cursor route to follow. Stated plainly rather than retried blindly.",
+      "result": "30 Leaks replies, 10 Ledger replies, and 1 American Dread reply remain unread by the CLI"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "routes_tried": [
+    {
+      "route": "facebook-cli profile info --profile-id RochesterILPolice (vanity recorded in prior case files)",
+      "result": "FAILED: HTTP 403 Forbidden, Profile Not Accessible. Same error category as the Notorious Escapades attempt; guidance already run once for this category in this round and returned no guidance. Not retried."
+    },
+    {
+      "route": "facebook-cli groups search --keywords 'Crime Stoppers Sangamon Menard' --limit 5",
+      "result": "3 groups returned, none of them a Crime Stoppers group and none of them any of the three target pages. One result was the Sangamon County SO Reunion Patrol group (CLOSED, 218 members), which Round 12 also recorded."
+    },
+    {
+      "route": "facebook-cli pages commands",
+      "result": "Not usable for these pages. Per the connector Pages guide, pages commands work only on Pages the user manages. These three pages are not managed pages, so there is no CLI operation that lists their recent posts."
+    },
+    {
+      "route": "facebook-cli timeline fetch --profile-id RochesterILPolice --limit 20",
+      "result": "FAILED: HTTP 403 Forbidden, Profile Not Accessible. Second route for the Rochester Police Department page, same wall."
+    },
+    {
+      "route": "facebook-cli groups search --keywords 'Sangamon County Sheriff' --limit 5",
+      "result": "3 groups returned, none of them the Sheriff's Office page. Results were a reunion group, a scanner group, and a civic group, all recorded in the exclusions section of LANE-REPORT.md where they are not case material."
+    },
+    {
+      "route": "facebook-cli groups search --keywords 'Rochester Police Illinois' --limit 5",
+      "result": "Returned an OPEN group named Rochester Police Department (id 129725647158365, 3,000 members), which is a group, not the department page."
+    },
+    {
+      "route": "facebook-cli groups posts --group-id 129725647158365 --query 'Lipskis' --limit 20",
+      "result": "0 posts. No case post in that group at this search depth."
+    },
+    {
+      "route": "facebook-cli groups posts --group-id 129725647158365 --query 'cold case' --limit 20",
+      "result": "2 posts returned, neither case related. Both are listed in the exclusions section of LANE-REPORT.md and were not filed as captures."
+    }
+  ],
+  "case_related_post_captured": null,
+  "finding": "Not found at CLI depth in this round after widened routes, scoped exactly: no CLI route lists recent posts on an unmanaged Page; the Rochester page vanity read and its timeline fetch both returned 403; the open group that shares the department name holds no Lipskis post at search depth; and no page IDs or vanities for the Crime Stoppers page or the Sheriff's Office page appear in the prior lane files this lane read. This is not proof that no case related post exists on any of the three pages. A device browser page scroll is the only stronger test, as Round 12 also concluded.",
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:52:40-06:00",
+    "source": "CLI routes tried for Crime Stoppers of Sangamon and Menard Counties, Rochester Police Department, and Sangamon County Sheriff's Office pages",
+    "note": "Structured extract of the facebook-cli JSON response, following the Round 6 Lane AZ and Round 12 Lane CF capture style. Long post captions are summarized, not reproduced verbatim. No author_name or author_id field was returned for any comment in any thread in this round."
+  }
+}

@@ -1,0 +1,15 @@
+# Lane G evidence: ILETSB lookup attempts, December 9, 2026
+
+1. ILETSB Officer Lookup page, https://www.ptb.illinois.gov/resources/officer-lookup
+   Text fetch returned only the page title and the Board header line (Keith Calloway, Executive Director; JB Pritzker, Governor). The lookup form is script driven and did not render fields or results.
+
+2. ILETSB public portal, https://beta.ptb.illinois.gov/ptbid-lookup/home/publicportal
+   Text fetch rendered the search form only: fields "Last Name:" and "First Name:", and an empty results table with columns PTB ID, First Name, Middle Name, Last Name. A text fetch cannot type into the form or submit it, so no result for any name was obtained.
+
+3. ILETSB Annual Report, Officer Professional Conduct Database, Calendar Year 2025 (dated March 1, 2026), full text read, including the complete list of 23 officers decertified in 2025 and the 9 voluntary decertifications. A find for "Henton" in the full text returned no match. Sean P. Grayson is entry 23. The report also states the public searchable database fields required by 50 ILCS 705/9.2(d): employing agency, date of initial certification, current certification status, and any sustained complaint that resulted in decertification.
+
+4. National Police Index (Invisible Institute): the underlying cleaned data files are held in a Dropbox folder (national-post-db), per the project's public GitHub repository README (National-Police-Index/us-post-data). The GitHub repository itself contains cleaning code, not the Illinois officer data file. The NPI web search at national.cpdp.co is interactive and did not return officer records by text fetch (consistent with Lane B's result).
+
+5. data.illinois.gov: searches for an ILETSB officer roster dataset returned no such dataset. Not found.
+
+Conclusion: no ILETSB certification status, PTB ID, initial certification date, or training record for Andrew J. Henton was obtained by any text route. The lookup itself is a blocked route requiring a live browser session.

@@ -1,0 +1,531 @@
+ILLINOIS STATE BAR ASSOCIATION                                                           JUNE 2021            VOL 67 NO. 12
+
+
+
+
+                  Trusts & Estates
+                The newsletter of the Illinois State Bar Association’s Section on Trusts & Estates
+
+
+
+Selling Land Owned With No                                                                     Selling Land Owned With No
+                                                                                               Survivorship: Bond in Lieu of
+
+Survivorship: Bond in Lieu of                                                                  Probate or Probate?
+                                                                                               1
+
+
+Probate or Probate?                                                                            Legal Considerations of
+                                                                                               Cryptocurrency Ownership for
+                                                                                               Senior Citizens: Management
+BY ELLEN BETH GILL                                                                             and Security—Part 1
+                                                                                               1
+   “Bond in lieu of probate,” or simply,      Sometimes probate is safer and cheaper,
+“bond in lieu” can be a quick and easy        and in some instances, quicker.
+method for transferring title to Illinois                                                      All Taxpayers Are Now Eligible
+real estate from a deceased sole owner or     What Is a Bond in Lieu of Probate?               for Identity Protection PINs
+a deceased tenant in common. It’s quick,         Using a bond in lieu to transfer a            5
+convenient, and often cheaper than filing     decedent’s title means the title company
+a probate. However, the bond in lieu is       insures a deed from the heirs of the             Don’t Be a Cat and Other
+not always the best choice for your client.               Continued on next page               Zoom Tips
+                                                                                               6
+
+Legal Considerations                                                                           Spotlight on Trusts & Estates
+
+
+of Cryptocurrency
+                                                                                               Section Council Members:
+                                                                                               Steven Dawson & Tiffanie B.
+                                                                                               Powell
+
+
+Ownership for Senior
+                                                                                               7
+
+
+
+
+Citizens: Management and
+Security—Part 1
+BY CURT FERGUSON
+
+    “Cryptocurrency” is a catch-all phrase    these issues, the increasing popularity
+ used to describe digital assets such as      of cryptocurrencies have helped them
+ Bitcoin, Litecoin, Ethereum, Dogecoin,       find a place in many investors’ portfolios.
+ and thousands of other virtual currencies.   Consequently, attorneys must now be
+ By their very nature cryptocurrencies have   prepared to handle the legal questions
+ certain inherent complexities, notably the   that arise with cryptocurrency ownership,
+ nature of their ownership and the methods    particularly, when dealing with older clients.
+ by which they are transferred. Despite                    Continued on page 4
+ Trusts & Estates       JUNE 2021 / VOL 67 / NO. 12
+
+
+
+
+                    ▼
+Selling Land Owned With No Survivorship: Bond in Lieu of Probate or
+Probate?                                                                                                                 Trusts & Estates
+CONTINUED FROM PAGE 1                                                                                 This is the newsletter of the ISBA’s
+                                                                                                      Section on Trusts & Estates. Section
+                                                                                                      newsletters are free to section
+deceased to the insured buyer without an           affidavit of heirship to recite the facts of the   members and published at least four
+order of the probate court admitting a will        decedent’s life relevant to the question of the    times per year. Section membership
+                                                                                                      dues are $30 per year.
+or declaring heirship. Absent bond in lieu,        identity of all remaining heirs under the laws
+                                                                                                      To join a section, visit www.isba.org/
+the title company requires an order from           of descent and distribution, then conclude         sections or call 217-525-1760.
+the probate court admitting the will and           by listing the heirs.
+                                                                                                      OFFICE
+declaring heirship, together with a deed from          Examples of preferred affidavit of heirship    ILLINOIS BAR CENTER
+the executor or administrator, or the heirs or     language include:                                  424 S. SECOND STREET
+                                                                                                      SPRINGFIELD, IL 62701
+devisees named in the notice of probate and                  “The Deceased was married once
+                                                                                                      PHONES: 217-525-1760 OR 800-252-8908
+release of estate’s interest, as grantor.                and only once to [name of spouse].”          WWW.ISBA.ORG
+    The term bond in lieu is a bit of a                      “The Deceased was married twice,         EDITORS
+misnomer because the title company                       and no more than twice, first to [name       Colleen L. Sahlas, Managing Editor
+                                                                                                      Jennifer L. Bunker Skerston, Articles Editor
+does not accept or create a bond. The title              of first spouse] said marriage having
+company charges an extra risk premium                    ended in divorce [or by death of said        PUBLICATIONS MANAGER
+                                                                                                      Sara Anderson
+to cover: 1) the risk that an unknown or                 first spouse], and next to [name of
+                                                                                                       sanderson@isba.org
+unnamed heir later appears and claims an                 second spouse] who predeceased the
+                                                                                                      TRUSTS & ESTATES SECTION COUNCIL
+interest in the estate; and 2) claims against            Deceased.”                                   Raymond W. Prather, Chair
+the estate for liens and debts of the deceased               “The Deceased had three children         George L. Schoenbeck, III, Vice-Chair
+                                                                                                      Patrick D. Owens, Secretary
+during the two-year statutory claims period              and no more, being: [names and birth         Susan T. Bart, Ex-Officio
+                                                                                                      Nora Baker
+when no probate is filed.1                               dates of each child], no child being         Nathan W. Beemster
+    If the sale of the land closes within                under a legal disability.”                   Steven M. Dawson
+                                                                                                      Darrell E. Dies
+the two-year claims period, the extra risk             Some title companies provide affidavit of      Zisl Taub Edelson
+                                                                                                      Michael L. English
+premium can be as much as 2 percent of             heirship forms, but when using a form, you         Aaron David Evans
+the value of the estate, usually calculated        should make sure the information is as clear       Daniel P. Felix
+                                                                                                      Neil T. Goltermann
+as 2 percent of the purchase price of the          and unequivocal as the above examples.             Janet L. Grove
+                                                                                                      Mia O. Hernandez
+home. When I began my career as a real                 Depending on your title company and            Kaylan V. Huber
+estate attorney in 1985, the risk premium          county recorder, the affidavit of heirship may     Dennis J. Jacknewitz
+                                                                                                      Edward Jarot, Jr.
+was returned after two years. Now, it is not       be recorded in the public records along with       Philip E. Koenig
+                                                                                                      William R. Kuehn
+returned, making it a risk premium and not         the deed.                                          Sarah M. LeRose
+a bond.                                                If an heir survived the deceased, but died     James M. Lestikow
+                                                                                                      Oana Lavinia Militaru
+                                                   prior to closing, the requirements separately      Joseph P. O’Keefe
+Typical Bond in Lieu of Probate                    apply to the deceased heir, meaning two            Katherine M. Oswald
+                                                                                                      William A. Peithmann
+Requirements                                       separate title clearance packages are              Tiffanie B. Powell
+    Requirements will differ by title company      required, one for the deceased owner and
+                                                                                                      Marcos A. Resendiz
+                                                                                                      Amina A. Saeed
+and county, but typically, in addition to the      another for the deceased heir.                     Colleen L. Sahlas, Managing Editor
+                                                                                                      Bryan Joseph Schrempf
+risk premium, the title underwriter will ask                                                          Abby Lynn Sgro
+you to produce the following paperwork for         The Case for Bond in Lieu of                       Jennifer B. Skerston, Articles Editor
+                                                                                                      Kathryn S. VanEeuwen
+review and approval prior to the closing: an       Probate                                            Angelica W. Wawrzynek
+                                                                                                      Sarah J. Woollen
+affidavit of heirship signed by someone with          The bond in lieu procedure is convenient        Heather A. McPherson, Board Liaison
+knowledge of the family, but preferably not        for many reasons. Heirs and their real             Hon. Kenneth Wright, Jr., Board Liaison
+                                                                                                      Melissa L. Burkholder, Staff Liaison
+one of the heirs (although in practice the         estate attorney need not spend time filing a       Kerry R. Peck, Associate Member
+
+affiant is almost always an heir); a copy of       probate case, seeking waivers from heirs and       DISCLAIMER: This newsletter is for subscribers’ personal use
+
+the will, if the decedent died testate; a copy     devisees, or sending notices and publishing,       only; redistribution is prohibited. Copyright Illinois State Bar
+                                                                                                      Association. Statements or expressions of opinion appearing
+of any trust that is a devisee under the will;     and extending closing dates to accommodate         herein are those of the authors and not necessarily those of
+                                                                                                      the Association or Editors, and likewise the publication of any
+and a personal undertaking signed by all of        the extra work and hearing date. The               advertisement is not to be construed as an endorsement of the
+                                                                                                      product or service offered unless it is specifically stated in the ad
+the named heirs agreeing to indemnify the          additional risk premium is often cheaper           that there is such approval or endorsement.
+
+title insurer for any claims against the estate    than court costs and attorney’s fees.              Articles are prepared as an educational service to members
+                                                                                                      of ISBA. They should not be relied upon as a substitute for
+or claims of unnamed or unknown heirs. A                                                              individual legal research.
+
+title company is unlikely to accept a simple       What Does the Law Say about                        The articles in this newsletter are not intended to be used and
+
+list of the heirs. The attorney should draft the   Bond in Lieu of Probate?                           may not be relied on for penalty avoidance.
+
+
+
+                                                                          2
+    Nothing. Bond in lieu is not a legal             the bond in lieu procedure may not survive       them to the probate court. Once they
+procedure. However, the Probate Act gives us         a transition to blockchain. Deeds from heirs,    presented an inaccurate affidavit, I could not
+some clues about what a court might rule if          not the record landowner or an executor          be comfortable with the heir in attendance,
+asked. Section 6-3 of the Probate Act sets out       or administrator of the estate, can spoil a      wondering if there were more heirs out there.
+the duties of an executor under a will:              blockchain that requires the end of a prior      In this case of initial mistake or deception,
+           Sec. 6-3. Duty of executor to             block to match the beginning of the next         the title company needed the process and
+       present will for probate.) (a) Within         block.                                           limitations of the court and Probate Act to
+       30 days after a person acquires                   Some county recorders have at times          protect it.
+       knowledge that he is named as                 objected to deeds from undeclared heirs, but         In another instance, weeks after I had
+       executor of the will of a deceased            those situations appear resolved for now.        accepted an affidavit of heirship in a closing,
+       person, he shall either institute a                                                            the attorney called me to disclose that
+       proceeding to have the will admitted          The Case for Probate                             unbeknownst to his clients, the deceased
+       to probate in the court of the proper             If the deceased left a will, bond in         had a wife and child living in another
+       county or declare his refusal to act as       lieu is arguably in contravention of the         state. Luckily, the entire family came to a
+       executor. If he fails to do so, except        Illinois Probate Act which states the            settlement and everyone ultimately signed
+       for good cause shown, the court               executor shall file a probate case as noted      off on a family settlement agreement and
+       on its motion or on the petition of           above. Also, the heirship affidavit used in      signed a new deed. On a separate note, what
+       any interested person may deny                a bond in lieu transaction, particularly if      if that previously undisclosed child had been
+       him the right to act as executor and          signed by an heir or heirs named therein, are    a minor? There would have been further
+       letters of office may be issued by            self-serving documents. The title company        complications requiring a guardianship.
+       the court as if the person so named           will often attempt to verify heirship by             Finally, remember that the heirs signing
+       were disqualified to act as executor.         checking sources such as obituaries or           the affidavit of heirship are required to
+           (b) When 30 days have elapsed             Ancestry.com, but not everyone has an            sign a personal undertaking to the title
+       since the death of the testator and           obituary published and not everybody can         company, making them liable if the affidavit
+       no petition has been filed to admit           be found on Ancestry.com, and these sources      proves incorrect. They take on the liability
+       his will to probate, the court may            are also self-serving, and can be inaccurate.    of unknown heirs. They also take on any
+       proceed to probate the will without               Further, the heir or heirs signing the       unknown debts of the deceased as the
+       the filing of a petition therefor,            affidavit of heirship may believe they know      personal undertaking covers claims against
+       unless it appears to the court that           the correct heirship, but do not. It is not      the estate for two years after the date of
+       probate thereof is unnecessary                impossible to predict that someone’s mom         death. If your client is an heir of his great
+       and failure to probate it will not            or dad had a child as a teenager or young        Aunt Alice, he may not know that she racked
+       prejudice the rights of any interested        woman or man, or even during the marriage,       up a huge Capitol One bill, and you need
+       person. Such notice of the hearing            and never revealed that fact to the family. If   to warn him that the personal undertaking
+       on the admission of the will to               parental rights weren’t legally relinquished     makes him responsible for it if Capitol One
+       probate shall be given to the persons         or the child hadn’t been adopted while           attempts to file a probate and make a claim.
+       in interest as the court directs.2            the biological mother or father lived, the           Apart from the risks of unknown heirs
+    The statute doesn’t say the                      child could be an heir under descent and         and unknown debts of the deceased,
+executor may institute the probate                   distribution.3 If the deceased was not           privacy issues could cause an attorney to
+proceeding if he or she finds it convenient. It      married and had no children, the heirs           recommend against the bond in lieu of
+says the executor shall institute the probate        could be siblings, nieces and nephews or         probate procedure. Some counties and title
+proceeding or resign. So, at least for testate       even cousins. They may not know, or know         companies record the affidavit of heirship.
+estates, the named executor has a duty to file       of, each other. In my several years in real      The affidavit could contain a lot of private
+a probate case. If the executor fails to file, the   estate and title, I have seen a few of these     family information that your clients may
+court may do so. I’ve never seen the court           situations go bad. Once, an escrow closer        hesitate to put in the public record.
+file its own probate, but it can and probably        called me worried that the heirs who were
+has, and you can add that to the risk of using       the sellers on the buy/sell agreement, and       Should You Use the Bond in Lieu
+the bond in lieu procedure. However, bond            disclosed on the affidavit of heirship, were     Procedure or Probate?
+in lieu has been used in many transactions           not the only heirs of the deceased landowner.        When the heirs know to a high degree of
+for many years without courts overturning            Another group of people showed up to her         certainty that the deceased has no unknown
+deeds from heirs.                                    closing claiming to be heirs of the deceased.    heirs or unknown debts, bond in lieu can
+                                                     I will never forget the closer’s comment to      be a quick, convenient way to pass title
+Other Issues With Bond in Lieu                       me, “They all look alike.” It turned out that    without a probate in Illinois counties willing
+   While the future of blockchain in real            the additional, uninvited closing attendees      to record a deed signed by the heirs of the
+estate is murky, there was much enthusiasm           were heirs. When the initial group finally       record title holder. The procedure has been
+for it not long ago, so it should be noted that      admitted the mistake or deception, I referred    around for decades and claims incidents, to
+
+                                                                            3
+ Trusts & Estates       JUNE 2021 / VOL 67 / NO. 12
+
+
+
+
+                    ▼
+my knowledge, are relatively low.                signatures of all parties, heirs and devisees.      technology guru many argue that probate
+    Clients who are removed from the                 Probate may be more attractive when             keeps the land records cleaner and more
+decedent by relation or circumstances or         an heir is subject to a lien of his or her own      useful for new technologies including
+miles may not know about all potential heirs     in the county where the land is situated            blockchain and AI title examination. The
+or all potential debts of the deceased. Then,    making it too expensive to allow the land           fraud investigator may worry about family
+the bond in lieu adds risk they may not want     to pass through the debtor heir’s hands. A          members attempting to cut each other out
+to take on. In any event, the risks should be    sale from an executor or administrator for          of the deceased’s estate. If, however, the heirs
+explained to the clients.                        the decedent avoids liens against individual        are certain they have a cut and dry situation
+    Sometimes it’s cheaper to probate. If the    heirs because, while the land vests in the          with no unusual risks, as their attorney
+likely purchase price of the home means          heirs at the time of death by operation of          has explained, and the numbers work out
+that the 1-2 percent risk premium is a more      law, a probate case and power of sale in a          in favor of paying the risk premium over
+than the average cost of probate, and there’s    will or under the Probate Act divests the           the cost of probate, bond in lieu can help
+plenty of time before closing, probate may       heirs of ownership.                                 the real estate attorney simplify a sale at a
+be the better choice.                                In a closing, you may have to pay off the       favorable cost and complete a closing with a
+    It should be noted that sometimes the        deceased’s mortgage. Some lenders do not            short contractual deadline.n
+title company will refuse a bond in lieu         understand or care about bond in lieu, and
+and require a probate. When the deceased         require an order naming an executor or
+landowner died testate and the will gives        administrator before they will issue a payoff
+the land to anyone other than the heirs or       letter for a deceased sole owner’s mortgage.        Ellen Beth Gill is an Illinois attorney concentrating
+                                                                                                     her practice in the areas of real estate, estate planning,
+in different share than they would have              The probate attorney may argue that
+                                                                                                     probate practice and title insurance since 1985.
+received under descent and distribution, the     probate is not too time consuming or                Currently, she works as the underwriting counsel for
+title company may decline because it cannot      expensive and leaves the client with no             Precision Title Company in Schaumburg.
+take property rights away from a lawful will     latent risk. Claims against the estate can
+                                                                                                     1, 755 ILCS 5/18-12.
+devisee. However, the heirs may resolve the      be eliminated in as little as 6 months              2. 755 ILCS 5/6-3.
+problem with a settlement agreement and          if notice procedures are followed. The              3. 755 ILCS 5/2-4(d).
+
+
+
+Legal Considerations of Cryptocurrency Ownership for Senior Citizens: Management and Security—Part 1
+CONTINUED FROM PAGE 1
+
+
+
+    Unlike other assets, cryptocurrencies        Management and Security                             courts issue letters of conservatorship to a
+are not supposed to be stored on a central       Considerations of Crypto Assets                     conservatee’s financial institutions to ensure
+database or in a physical location. Typically,   Held by Elderly Clients                             only the conservator can withdraw or move
+after purchase, cryptocurrencies are moved                                                           funds. However, crypto currencies are not
+                                                 Considerations for Conservators
+from a cryptocurrency exchange to a digital      Regarding Financially Dependent Senior              held in financial institutions and letters of
+“wallet” where they are held anonymously         Citizen’s Management of Digital Assets.             conservatorship have no power over them.
+on a decentralized block chain that can only         Senior citizens are generally at an             In such cases, elder clients suffering from
+be accessed by an individual holding the         increased risk of suffering from a cognitive        Alzheimer’s or other forms of dementia may
+access credentials for that specific wallet.     impairment. If a client’s faculties are so          pose a risk to their own assets. For example,
+Access credentials, known as “seed phrases”,     deteriorated that he/she is not able to handle      if a client forgets that he/she has digital assets
+are a series of unrelated randomly generated     finances, a conservator is needed to make           or forgets the seed phrase, those assets will
+words that give a user access to their private   financial decisions on behalf of the client.        be lost permanently.
+wallet. If the seed phrase is lost, there is     This ensures that clients who are no longer             Alternatively, if an individual knows
+no way to retrieve the assets stored on that     mentally equipped to manage their own               he/she has digital assets and informs the
+wallet.                                          finances are taken care of and not exploited.       conservator of this fact but refuses to give
+    There are three primary considerations       In these cases, conservators are given total        the conservator the seed phrase, there is
+for attorneys with elderly clients holding       financial control of a client’s assets and have a   nothing the conservator can do to control
+crypto assets: responsible management and        fiduciary duty to ensure that those assets are      the conservatee’s access to those funds.
+security practices, estate planning, and tax     protected. However, a conservator’s capacity        Moreover, even if a conservator is given
+implications. This is part one of a three-part   to fulfill their duties may be undermined by        access to a client’s digital assets by grant of
+article series.                                  a client’s ownership of digital assets.             the seed phrase, the conservator cannot
+                                                     When a conservator is appointed,                restrict the client’s access to those funds.
+                                                                                                     Anyone who has access to the seed phrase
+                                                                         4
+can access the digital assets associated           conservator’s failure to convert digital assets   reminded to always store their assets in a
+with that phrase without the conservator’s         to a more stable and shielded security could      digital wallet, keep their seed phrases private
+knowledge or permission.                           be considered a breach of fiduciary duty.         but accessible to a trusted individual, never
+    Practice Tip: The best option for              Security Considerations for Financially           store them digitally, and only access their
+conservators who are given a client’s seed         Independent Senior Citizens.                      personal information from secure terminals.
+phrase is to move the client’s assets to a             Attorneys should note that even               These strategies are often inconvenient, but
+different digital wallet with a new seed phrase.   independent clients may suffer from               they are necessary to protect a client’s assets.
+Conservators should never store or transmit        cognitive declines that could result in               These are only some of the many
+seed phrases digitally; even taking a photo        complications with cryptocurrency                 considerations that attorneys should
+of a seed phrase with a cellphone may be           ownership. Research has shown that as a           keep in mind when dealing with elderly
+considered a security breach. The best practice    person ages they become more trustful,            clients holding digital assets. Responsible
+is to hand write the seed phrase on a piece of     and it is harder for them to infer the true       management of digital assets is paramount
+paper that is held in a secure location.           intentions of others.6 This puts senior           to retaining those assets. Elderly clients
+    Conservators also have a fiduciary             citizens at an increased risk for fraud. Senior   should be informed of safe cyber security
+duty to conservatees to manage their               citizens should be aware that there is never      practices and fully informed of the risks of
+property responsibly and prudently.                any reason to share their seed phrases with       cryptocurrency ownership before investing
+However, digital assets make this difficult        anyone. If they have questions regarding          in such assets. The next installment of
+for conservators. Cryptocurrencies are             their digital assets they should elect to speak   this three-part series will focus more on
+notorious for erratic highs and lows. It           to an attorney.                                   estate planning and succession planning
+is not unusual for cryptocurrencies to                  Senior citizens are also less likely to      considerations in advising elderly clients
+fall as much as 20% on any given day.4             engage in diligent cyber security practices.      with cryptocurrency assets.n
+Conservators should be mindful of these            Senior citizens often access the internet
+risks and ensure that a client’s portfolio is      through shared computers in senior
+well diversified to reduce the risk of extreme     centers, shared family computers, or public
+                                                                                                     1. See, e.g., The Bitcoin Volatility Index, https://www.
+loss. Experts generally agree that no more         networks. Others fall into the bad habit          buybitcoinworldwide.com/volatility-index/; Paul Vigna,
+than 10% of an individual’s assets should be       of recycling simple passwords or writing          Bitcoin: What to Know Before Investing, WSJ, Feb. 16,
+                                                                                                     2021, https://www.wsj.com/articles/bitcoin-what-to-
+invested in cryptocurrencies.5 Further, as         passwords down to make digital access             know-before-investing-11613498045; Dirk G. Baur &
+cryptocurrencies are not stored in banks,          easier. These unsecured terminals and bad         Thomas Dimpfl, The volatility of Bitcoin and its role
+                                                                                                     as a medium of exchange and a store of value. Empir
+they are not insured by the Federal Deposit        habits can give hackers and snoops access         Econ, Jan. 5, 2021, https://doi.org/10.1007/s00181-020-
+Insurance Corporation or the Securities            to a client’s sensitive personal data. Clients    01990-5.
+                                                                                                     2. Charles Boviard, How Much of Your Portfolio Should
+Investor Protection Corporation. In the            who have not moved their digital assets from      be in Crypto, Forbes, May 7, 2019, https://www.forbes.
+event of a hack, there is no loss protection       cryptocurrency exchanges to crypto wallets,       com/sites/cbovaird/2019/05/07/how-much-of-your-port-
+for cryptocurrencies. The illiquidity and                                                            folio-should-be-in-crypto/?sh=6836c0873611.
+                                                   or who store their seed phrases on their          3. See, e.g., Stephen Deane, Elder Financial Exploita-
+volatility of cryptocurrencies is a threat         computers run the extreme risk of losing          tion: Why it is a Concern, What Regulators are Doing
+to a conservator’s ability to fulfill legal                                                          About it, and Looking Ahead, June 2018, https://www.
+                                                   their digital assets in these situations.         sec.gov/files/elder-financial-exploitation.pdf.
+responsibilities. Considering these issues, a          Practice Tip: Elderly clients should be
+
+
+
+All Taxpayers Are Now Eligible for Identity
+Protection PINs
+BY PAUL MEINTS
+
+   The IRS has expanded the Identity               information.                                               identities.
+Protection PIN Opt-In Program to all                  Here are a few key things to know about           •     An IP PIN is valid for a calendar
+taxpayers who can verify their identity.           the IP PIN Opt-In program.                                 year.
+   The Identity Protection PIN is a six-              • This is a voluntary program.                    •     People must get a new IP PIN each
+digit code known only to the taxpayer                 • Taxpayers must pass a rigorous                        filing season.
+and to the IRS. It helps prevent identity                  identity verification process.               •     The online IP PIN tool is offline
+thieves from filing fraudulent tax returns            • Spouses and dependents are eligible                   between November and mid-January
+using a taxpayers’ personally identifiable                 for an IP PIN if they can verify their             each year.
+
+                                                                          5
+Trusts & Estates       JUNE 2021 / VOL 67 / NO. 12
+
+
+
+
+                   ▼
+   •    Correct IP PINs must be entered on        written near the signature line on paper tax         Taxpayers who verify their identity in-
+        electronic and paper tax returns to       returns.                                          person will have an IP PIN mailed to them
+        avoid rejections and delays.                  Options for taxpayers who can’t verify        within three weeks. Once in the program,
+   •    Taxpayers should Never share their        their identity online.                            the IP PIN will be mailed to these taxpayers
+        IP PIN with anyone but their trusted          Taxpayers whose adjusted gross income         each year.
+        tax provider.                             is $72,000 or less may complete Form                 Confirmed identity theft victims.
+   •     The IRS will never call, text or email   15227,4 Application for an Identity Protection       Current tax-related identity theft victims
+         requesting their IP PIN.                 Personal Identification Number, and mail          who have been receiving IP PINs by mail will
+   • People should beware of scams to             or fax it to the IRS. A customer service          experience no change.
+         steal their IP PIN.                      representative will contact the taxpayer and         Taxpayers who are confirmed identity
+   • There currently is no opt-out option         verify their identity by phone. Taxpayers         theft victims or who have filed an identity
+         but the IRS is working on one for        should have their prior year tax return for       theft affidavit because of suspected stolen
+         2022.                                    verification process.                             identity refund fraud will automatically
+   How to get an IP PIN.                              Taxpayers who verify their identity this      receive an IP PIN by mail once their cases
+   Taxpayers who want an IP PIN for 2021          way will have an IP PIN mailed to them            are resolved.n
+should use Get an IP PIN tool1 on IRS.gov.2       the following tax year. This is for security
+This tool uses Secure Access authentication       reasons. Once in the program, the IP PIN
+verify a person’s identity. Taxpayers should      will be mailed to these taxpayers each year.
+review the Secure Access requirements 3               Taxpayers who can’t verify their identity
+before they try to use the Get An IP PIN          online or by phone and are ineligible for file    1. https://www.irs.gov/identity-theft-fraud-scams/get-an-
+                                                                                                    identity-protection-pin.
+tool. There is no need to file a Form 14039,      Form 15227 can contact the IRS and make           2. https://www.irs.gov/.
+Identity Theft Affidavit, to join the program.    an appointment at a Taxpayer Assistance
+                                                                                                    3. https://www.irs.gov/individuals/secure-access-how-to-
+                                                                                                    register-for-certain-online-self-help-tools.
+   Once a taxpayer have authenticated their       Center5 to verify their identity in person.       4. https://www.irs.gov/pub/irs-pdf/f15227.pdf.
+                                                                                                    5. https://www.irs.gov/help/contact-your-local-irs-office.
+identity, their 2021 IP PIN immediately will      They’ll need to bring should bring two forms
+be revealed to them. This PIN must be used        of identification, including one government-
+when prompted by electronic tax returns or        issued picture identification.
+
+
+
+
+Don’t Be a Cat and Other Zoom Tips
+BY MATT LOAR
+
+
+    By now it’s likely you have seen the viral    employees don’t need to be in the office to be        •     Dedicated workspace. Zooming
+video of the Texas lawyer who unwittingly         productive. Consequently, there are massive                 from the kitchen table with spouses
+joined a virtual hearing behind a cat filter.     rent savings to be had by reducing office                   and kids walking past is so 2020. Set
+It has been nearly a year since COVID-19          footprint. All this means that Zoom meetings                up a dedicated space in your home
+turned the world upside down and we had           (and those using other videoconferencing                    to get your work done. If you don’t
+to learn how to practice law without leaving      technology) are likely here to stay. So, it may             have a full room available, set up one
+our homes. We now have vaccines, but the          be worth the time and expense to upgrade                    corner, or even a closet.
+frustratingly slow pace of their deployment       your Zoom setup to present your best                  •     Camera. Are you still using your
+mean “normal” is still at least several months    professional self. Here are a few tips:                     laptop’s built-in camera? Not only are
+away. Meanwhile, there are increasing                 Dedicated device. The New York                          laptop cameras often low-resolution,
+signs that this massive shift to remote work      Times reported that Rod Ponton, the now-                    but they treat the other meeting
+isn’t going to completely reverse once the        infamous lawyer cat, was using his secretary’s              participants to a great view of your
+pandemic has abated.                              computer for the hearing. You might want                    chin and the ceiling. Now is a great
+    The technology-averse judiciary has           to ensure that you are the only user of the                 time to invest in an external monitor
+been dragged into the 21st century, and           device you use for Zoom meetings, lest you                  and an HD USB webcam to mount
+many employers are discovering that               become the subject of the next viral video.                 on top of it. This will allow you to
+
+                                                                         6
+        make those you meet with feel like                 they can turn you into an amorphous             •   Lighting. Finally, you want to be sure
+        they’re sitting across the desk from               blob with limbs and hair that appear                that your setup is well-lit, lest you
+        you. Many of the more expensive                    and disappear. You can purchase a                   appear in shadow like a two-bit film
+        cameras also have high-quality                     screen that attaches to the back of                 noir lawyer. Think about placement
+        microphones that capture clear, crisp              your office chair and dramatically                  of windows and light fixtures so that
+        audio without you needing to wear a                improves the appearance of a virtual                you can be lit from above and behind
+        headset.                                           background. You could be just like                  the camera.
+   •    Background. Zoom virtual                           those lawyers on TV, sitting in front           With a little bit of effort, you can be well-
+        backgrounds are all the rage. Many                 of a bookshelf. I appear in front            prepared to practice law in this new digital
+        are available for free, to be found                of a wall on which my university             age. n
+        by simply Googling “free zoom                      diplomas and bar admission
+        backgrounds” (NB: be wary of spam                  certificate are hung. My boss calls
+        links). Alternatively, you could                   it the “I love me” wall. I call it the
+        assemble a real-world background.                  “I spent a lot of time and money on
+        But if you’re not using a green screen,            these” wall.
+
+
+
+
+Spotlight on Trusts & Estates Section
+Council Members: Steven Dawson &
+Tiffanie B. Powell
+BY MIA O. HERNANDEZ
+
+    The Trusts & Estates Section Council          law school was in tax at the CPA firm Arthur          administration presents a learning opportunity
+has members from throughout the state             Andersen. That job involved tax compliance            and you can observe the things that went
+of Illinois with a variety of professional        and consulting work for large companies,              just as planned, and sometimes problems or
+achievements, skills, and practices. In this      but what it lacked was any real human                 unanticipated circumstances to deal with; but,
+newsletter, we continue a monthly series of       connections. I found that estate planning,            either way, you learn something and can then
+articles in a question-and-answer format that     particularly the tax planning aspect, involves        replicate or avoid a certain approach in the
+highlights the backgrounds, interests, and        sophisticated, complicated work but with a            future. Handling post-death administration
+experiences of the members of the Trusts          distinctly human element and the ability to           makes you a better lawyer at the planning
+& Estates Section Council as a way to get to      build long-term client relationships that may         stage.
+know more about them.                             involve several generations of a family.                  Q: What is the most challenging part of
+                                                      Q: What is your favorite part of the              he practice?
+Steven                                            practice?                                                 A: To me, keeping up with current
+Dawson                                                A: If you look at crafting an estate plan         developments is the most challenging part of
+Harrison &                                        like building a boat, then my favorite part of        our practice. There are constant federal and
+Held, LLP,                                        the practice is when I see that boat finally sail.    state case law and legislative developments.
+Edwardsville,                                     That’s not to say I look forward to my clients’       Just in the past few years, we have seen the
+Illinois and St.                                  demise! But it’s part of what we do. We can           adoption of the Illinois Trust Code, a doubling
+Louis, Missouri
+                                                  spend months or years working with clients            of the federal estate tax exemption, and
+    Q: What got
+                                                  and building and refining their estate plans          proposals to reduce the estate tax exemption
+you into the
+                                                  to transfer wealth on the terms they choose.          and increase rates. Every change warrants
+trusts and estates
+                                                  So, whether it is putting an irrevocable trust        consideration of minor tweaks or sometimes
+practice?
+                                                  into place or seeing a plan “mature” upon a           major changes in how we practice and the
+    A: My undergraduate degree is in
+                                                  client’s death, it is always interesting to see the   techniques we propose. Even changes in
+accounting, so I was naturally drawn to a
+                                                  plans we drafted actually put into operation.         interest rates can impact the recommendations
+tax-focused practice area. My first job out of
+                                                  I think it’s because every post-death trust           we make to clients. The other reason to stay
+                                                                           7
+ Trusts & Estates       JUNE 2021 / VOL 67 / NO. 12
+
+
+
+
+                    ▼
+current, frankly, is my clients inevitably will         Q: What is the most challenging part of
+read an article in Forbes or The Wall Street        the practice?
+Journal about a new tax law proposal or a               A: Unfortunately, there is very little
+technique that is becoming fashionable, and         representation of people of color in the
+they will call to ask me what I think.              estate planning environment. This adversely
+    Q: What is the most interesting part of         impacts my community because few people
+the practice?                                       are teaching the importance of creating,
+    A: We sometimes represent multiple              maintaining, and properly transferring
+generations of a family, and it can be              generational wealth within the African
+fascinating to see family dynamics at play. The     American community. In my effort to promote
+relationships among parents and children,           change in this area, I make education a top
+siblings, and in-laws can be very interesting.      priority in my practice. I take the time to share
+There are certain traits you observe from           the importance of proper estate planning and
+family to family, but no two families are the       fiscal responsibility with everyone I meet. My
+same.                                               focus has always been to utilize my platform
+    Q: What do you like to do when you are          as a law firm business owner to create
+not administering trusts/estates?                   something bigger than myself that would also
+    A: During my free time, I enjoy cooking,        allow me to be a wife, mother and serve my
+watching my son’s soccer games, spending            community in a meaningful way. It has been
+time in (or working on) my home theater,            quite a journey, but I wouldn’t have it any
+and lately supervising our quarantine puppy,        other way.
+Molly (a Rhodesian Ridgeback). As we move               Q: What is the most interesting part of
+into a post-pandemic world, I look forward to       the practice?
+traveling with my wife and seeing live music.           A: Learning how to build a thriving legal
+                                                    practice during the COVID-19 pandemic,
+Tiffanie B.                                         amid the enactment of the Illinois Trust Code
+Powell                                              and SECURE Act, in addition to a host of
+Tiffanie B.                                         other changes, is without a doubt the most
+Powell &                                            interesting part of the practice. Each day is
+Associates,                                         an adventure and an opportunity to learn
+Matteson,                                           something new. I have learned to appreciate
+Illinois
+                                                    the pivots and changes, as each one makes me
+    Q: What got
+                                                    a better lawyer and businesswoman.
+you into the
+                                                        Q: What do you like to do when you are
+trusts and estates
+                                                    not administering trusts/estates?
+practice?
+                                                        A: I enjoy spending time with my family
+    A: I wanted to help families preserve,
+                                                    and learning more about my new hobby:
+protect, and properly transfer their wealth so
+                                                    photography.
+that families could follow a clear path to legacy
+                                                        Please stay tuned for the next issue when
+development, rather than the confusion and
+                                                    we will feature additional members of the
+discord many of us see upon the disability or
+                                                    Trusts & Estates Section Council. n
+death of our loved ones.
+    Q: What is your favorite part of the
+practice?
+    A: My clients are the BEST part of my
+practice. They are patient, flexible, and always
+willing to do what is necessary to complete
+their estate plans. There is never a dull
+moment. We have lots of laughs, sometimes
+we shed a few tears, but most importantly, we
+work together just like family. I am grateful for
+the opportunity to work with such amazing
+people!
+                                                                            8
+

@@ -1,0 +1,107 @@
+{
+  "command": "facebook-cli post comments read --post-id 122156861487206304 --limit 20",
+  "post_id": "122156861487206304",
+  "post_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/",
+  "comments_returned": 11,
+  "paging_cursor_returned": false,
+  "author_names_returned": false,
+  "reply_count_sum": 10,
+  "reply_layer_read": false,
+  "podcaster_comment_note": "The podcast host's own comment known from the Round 6 platform summary (in substance, yes more coverage, and that she is the only podcaster to cover this case) is again absent from the top level return in this round. That is the third top level read (Rounds 6, 12, 14) that does not contain it, which places it in the reply layer with growing confidence. It is not captured by the CLI.",
+  "comments": [
+    {
+      "id": "1425237999819273",
+      "created_user_local": "2026-10-24T19:56:53-05:00",
+      "reply_count": 2,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1425237999819273",
+      "author_name_as_shown": null,
+      "content_summary": "Thanks, no detail"
+    },
+    {
+      "id": "1423803335978271",
+      "created_user_local": "2026-10-24T20:12:23-05:00",
+      "reply_count": 0,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1423803335978271",
+      "author_name_as_shown": null,
+      "content_summary": "Thanks, no detail"
+    },
+    {
+      "id": "1640698521083404",
+      "created_user_local": "2026-10-25T08:23:26-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1640698521083404",
+      "author_name_as_shown": null,
+      "content_summary": "Thanks for covering the case"
+    },
+    {
+      "id": "4626891997592282",
+      "created_user_local": "2026-10-25T17:15:13-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=4626891997592282",
+      "author_name_as_shown": null,
+      "content_summary": "Tag of the American Dread page"
+    },
+    {
+      "id": "1438101490979799",
+      "created_user_local": "2026-10-26T08:52:19-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1438101490979799",
+      "author_name_as_shown": null,
+      "content_summary": "Tag of the Crime Junkie Podcast page"
+    },
+    {
+      "id": "905833722497463",
+      "created_user_local": "2026-10-26T12:08:56-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=905833722497463",
+      "author_name_as_shown": null,
+      "content_summary": "Tag of the Crime Junkie Podcast page"
+    },
+    {
+      "id": "1707910177405200",
+      "created_user_local": "2026-10-26T14:25:07-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1707910177405200",
+      "author_name_as_shown": null,
+      "content_summary": "She was such a nice lady, no detail"
+    },
+    {
+      "id": "1807909023853718",
+      "created_user_local": "2026-10-26T17:53:07-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1807909023853718",
+      "author_name_as_shown": null,
+      "content_summary": "Tag of a named individual, Morgan Brummett Bieri, as shown in the comment text tag"
+    },
+    {
+      "id": "2179108332711996",
+      "created_user_local": "2026-10-30T08:00:42-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=2179108332711996",
+      "author_name_as_shown": null,
+      "content_summary": "Prayer emoji only"
+    },
+    {
+      "id": "2346485745757585",
+      "created_user_local": "2026-10-30T16:17:55-05:00",
+      "reply_count": 1,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=2346485745757585",
+      "author_name_as_shown": null,
+      "content_summary": "Interesting, no detail"
+    },
+    {
+      "id": "1472461431711570",
+      "created_user_local": "2026-12-07T17:17:20-06:00",
+      "reply_count": 0,
+      "comment_url": "https://facebook.com/61586189141913/posts/pfbid0bzu9ff8MDypP37dtHFPYLBdzhtMgtU6DZ4bja631yMe2LE7aG8XA6FF3stjxTHVwl/?comment_id=1472461431711570",
+      "author_name_as_shown": null,
+      "content_summary": "Tags of two true crime shows: Annie Elise x 10 to LIFE and Crime Weekly. Latest activity on the thread"
+    }
+  ],
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:52:08-06:00",
+    "source": "post comments read, post_id 122156861487206304",
+    "note": "Structured extract of the facebook-cli JSON response, following the Round 6 Lane AZ and Round 12 Lane CF capture style. Long post captions are summarized, not reproduced verbatim. No author_name or author_id field was returned for any comment in any thread in this round."
+  }
+}
