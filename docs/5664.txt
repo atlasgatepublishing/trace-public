@@ -1,0 +1,19 @@
+LANE BL SEARCH LOG, December 9, 2026
+Text captures of searches run by Lane BL itself. Search result pages are text, not screenshots, per the Screenshot Proof Rule as applied to a non browser lane. People search aggregator results were returned by some queries; they were not opened, are not relied on for any fact, and no private detail from them is reproduced here or in the lane file.
+
+Search 1: "Erin Lawrence" Rochester Illinois Lipskis Norma granddaughter
+Result: no source connecting an Erin Lawrence to Norma Lipskis, to Rochester, Illinois, or to this case, outside the Notorious Escapades episode 55 podcast itself. Results were unrelated people of the same common name and aggregator listings, not used.
+
+Search 2: "Liz Lawrence" Rochester Illinois Norma Lipskis obituary granddaughter
+Result: no source connecting a Liz Lawrence to this case outside Norma Lipskis's own obituary as carried on Legacy.com. Results were unrelated people and unrelated obituaries, not used.
+
+Search 3: "Elizabeth Lawrence" Springfield Illinois Rochester obituary Lawrence Lipskis
+Result: no record giving the granddaughter a full legal first name of Elizabeth, and no Lawrence family obituary in the Springfield or Rochester area naming her. Results were unrelated, not used.
+
+Search 4: Norma Lipskis Rochester 2013 granddaughter found 911
+Result: the Crime Stoppers (cashfortips.us) notice "Seeking information about 2013 death of Norma Lipskis" and its Cold Cases archive, and the Apple Podcasts listing for episode 55, "Norma Lipskis," published 2025-02-02, described as an interview with Chief Tim Sommers, first on scene. The Crime Stoppers text names no granddaughter and no finder other than the responding officers. No news source naming a granddaughter was returned.
+
+In file searches, December 9, 2026, across the whole investigation base folder (all rounds, markdown, text and HTML):
+Every occurrence of "Erin Lawrence" traces to one source, the episode 55 transcript and documents copied or derived from it.
+Every occurrence of "Liz Lawrence" traces to one source, Norma Lipskis's obituary and documents copied or derived from it.
+No file in any round contains a court record, a deed, an assessor or treasurer record, a probate filing, or a second family obituary naming either name.

@@ -1,0 +1,30 @@
+【8ea0】
+URL https://www.facebook.com/springfieldleaks/posts/pfbid0P5GFpLuKRufV5Dy9UKmcxQvc1kdswEreHLWqne8hN9dL3rQimeEhbL4y58kzgQval
+Type image
+Created 2025-02-06 21:14:41 UTC
+140 Likes
+46 Comments
+Summary: The image is a color photograph of an older woman sitting on a couch in what appears to be a home living room. She has short, curly dark hair, wears light-tinted eyeglasses, and is dressed in a gray turtleneck sweater. She is facing the camera and smiling broadly, showing her teeth. Behind her is a patterned couch cover with geometric designs in teal, brown, and cream tones. On the wall above the couch hangs a framed landscape painting depicting a calm body of water surrounded by trees and foliage. The lighting is indoor and somewhat flat, typical of a casual snapshot from an earlier era. The overall tone is benign, domestic, and unremarkable, with no text, action, or contextual cues suggesting humor, controversy, or risk.
+Temporal Data of event in content: 2013-07-25, Details: Post discusses a 2013 homicide and reflects on it in 2025.
+CommentSummary: Commenters respond with condolences and prayers for Norma Lipskis' family, expressing sadness that the 2013 homicide remains unsolved. Several share personal anecdotes remembering her as a kind neighbor and good cook, reinforcing community connection. Supporters praise Casey Rae for covering the case and encourage persistence, while others suggest additional local cold cases for investigation, including mentioning racial disparities in attention. The tone is largely empathetic and collaborative, with users tagging the Crime Junkie Podcast and discussing potential leads, reflecting sustained local interest in resolving long-standing violent crimes. 1. **Sympathy and hope for justice:** "So sad. I pray that they find who did this. Someone out there knows something" 2. **Personal memories of victim:** "Norma was a great lady and wonderful cook. I worked for her for a few years in high school." 3. **Requests to cover other cold cases:** "How about a reward for info on the homicide of Olen Randall that Petersburg and menard county can't figure out"
+Positive Sentiment
+Focus Community reaction focuses on sympathy for victim and support for podcaster's investigation.
+Entities people=Norma Lipskis (Post Caption)
+Style production_effort_type=Low; production_effort=Single subject posed indoors with minimal staging.;...
+Author 【entity-Springfield Leaks¦author_id=user-223574707174336664480】
+73K Followers
+Language en
+
+<RESPONSE_INSTRUCTIONS>
+Use the information above from all the posts from the `meta_1p.content_search` tool to help ground the response. This information can be relevant to the user's prompt especially when it comes to information about current public discourse and knowledge after your learning cutoff such as: trends, memes, news, events, social context & discourse, and general info. 
+When presenting these results to the user:
+- Draw from multiple distinct sources. Do not over-represent a single account when the search results include content from several.
+
+CRITICAL — Agentic multi-loop search:
+This tool is built for agentic search. A single call is almost never enough to give the user a thorough answer. You MUST evaluate these results right now and decide whether to search again. If the results are thin, one-sided, off-topic, or missing an angle the user cares about, you MUST call `meta_1p.content_search` again — immediately, in the same turn — with adjusted parameters. Go through as many agentic loops as needed until you have comprehensive coverage:
+- Go broader: widen `semantic_queries`, remove filters, try a different `ranking_intent`.
+- Go deeper: narrow `semantic_queries` to a specific facet, add `key_celebrities` or `authors`, tighten `since`/`until`.
+- Mix tools: use `browser.search` to learn factual context, then feed what you learn into a more targeted `meta_1p.content_search` call.
+Do NOT present a weak or shallow answer when another loop would improve it. The `<iterative_refinement>` section in the system prompt has detailed examples of how to run these loops.
+Do not mention a post's visibility tag unless the user explicitly asks about it.
+</RESPONSE_INSTRUCTIONS>

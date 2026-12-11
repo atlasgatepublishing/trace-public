@@ -1,0 +1,28 @@
+Source file: /home/hatch/workspace/user/files/8186_email_12_2cdv.pdf
+Source size bytes: 476059
+Source MD5: 8f20c900796f7630380ab93042b02100
+Capture date: 2026-12-09 20:45 CST
+Command: pdfinfo <file> ; pdfinfo -meta <file>
+---
+Title:           Microsoft Outlook - Memo Style
+Author:          Abby Hamelin
+Producer:        Microsoft: Print To PDF
+CreationDate:    Mon Nov 30 20:48:11 2026 UTC
+ModDate:         Mon Nov 30 20:48:11 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       476059 bytes
+Optimized:       no
+PDF version:     1.7
+
+--- pdfinfo -meta (XMP) ---
+(no XMP metadata stream output)
