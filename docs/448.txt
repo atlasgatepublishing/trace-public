@@ -1,0 +1,13 @@
+TEXT CAPTURE (not a screenshot)
+Source: InsidePrison, Rochester, IL crime statistics profile
+URL: https://www.insideprison.com/city_crime_statistics.php?cityCaseR=Rochester&stateNorm=IL&zipC=62563&stateID=
+Capture date: December 9, 2026
+Method: browser text fetch, page crawled 2026-12-10 02:50 UTC per fetch tool
+
+Sex Offenders section, as fetched:
+Of the 730,000 sex offenders in the United States, there are a total of 1 sex offender(s) in Rochester.
+On a per capita basis, there are approximately 27 sex offender(s) per 100,000 people in Rochester.
+To search the official state sex offender registry for Illinois see http://www.isp.state.il.us/sor/
+Data note on the page: Data estimated from arrests and clearances from a sample from the Uniform Crime Reports, Federal Bureau of Investigation, U.S. Department of Justice. Washington, D.C. 2011.
+
+Note: this page is one of the contemporaneous form citations of the former registry address isp.state.il.us/sor/ relied on in the lane, and its count of one is the about 2011 snapshot the lane uses for scale only.

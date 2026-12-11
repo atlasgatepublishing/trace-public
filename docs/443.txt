@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot), PARTIAL
+Source: Illinois Times, Parolee accused of murder has long criminal record, July 11, 2013 print edition, via the Wehaa newspaper archive
+URL: https://npaper-wehaa.com/illinoistimes/2013/07/11/?article=1955846&g=print
+Capture date: December 9, 2026
+Method note: a browser text fetch of this URL on the capture date returned only a loading shell (the words IllinoisTimes by Wehaa and Loading). The article text below is the search indexed text read for this page on the capture date, not a full page fetch. Treat this file as a partial capture. A live browser opening of the Wehaa reader is the route to a full page capture.
+
+Search indexed text relied on by the lane:
+A prison parolee accused of beating a homeless woman to death on June 1 faces decades in prison if convicted. Meanwhile, the transitional home in Springfield to which he was paroled faces zoning violations that could shut it down.
+On June 1, 47-year-old homeless woman Rebecca Cleaton was found beaten and strangled to death in an abandoned house on North Ninth Street.
+A few days after Cleaton was found dead, Mark Anthony Brown, 50, was found 75 miles away in Champaign. He had illegally removed his electronic monitoring bracelet and left Springfield without notifying authorities.
+Brown was finally paroled in January 2011, after a year-and-a-half, but just six months later he was again convicted of failing to register as a sex offender, for which he received another three-year prison sentence. Once more, Brown came up for parole but was not released because there was no host site for him. Finally, in April 2013, Brown was paroled to Springfield, where he lived in one of the transitional parolee homes called House of the Rainbow along the 10th Street rail corridor on Springfield's north side.
+Less than two months later, a warrant was issued for Brown's arrest when he removed his GPS tracking bracelet and skipped town. IDOC parole officers and the U.S. Marshals Service found Brown in Champaign on June 3 and returned him to Springfield.
+Brown, who is being held on a $2 million bond, has pleaded not guilty to three charges of first degree murder.
+Meanwhile, the House of the Rainbow transitional homes where Brown was living face zoning citations from the City of Springfield. Owned by David Kettelkamp of Taylorville.

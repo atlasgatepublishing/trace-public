@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot), SEARCH INDEXED TEXT
+Source: CountyOffice, Willimantic Road, Rochester, IL Property Records (street index, republishing Sangamon County parcel data)
+URL: https://www.countyoffice.org:443/willimantic-rd-rochester-il-property-records/
+Capture date: December 9, 2026
+Method note: a direct browser text fetch of this URL on the capture date failed with a service rate limit error (429) and was not retried. The text below is the search indexed text for this exact page, read on the capture date, combined with the parcel detail the lane recorded from the individual CountyOffice pages it opened in full (6 and 11 Willimantic Rd). A live browser opening remains the route to a full page capture of each individual parcel page.
+
+Page head: Willimantic Road has 9 properties with a median sale price of $232,500 and median tax bill of $4,543.
+Indexed entries include: Last Sale $252,000 (Jul 2019) for one parcel; Last Sale $21,500 (Apr 2013) for 11 Willimantic Rd; Assessed Market Value $262,560 for 11 Willimantic Rd; the highest property tax on Willimantic Road is 11 Willimantic Rd, at $6,534.
+
+Parcel detail recorded in the lane from the individual pages opened in full in the lane:
+6 Willimantic Rd: parcel 23-20.0-129-004, Lot 4, Oak Hills Subdivision, 0.286 acres, deed document 2021R28023, 2022 tax and assessment figures on the page.
+11 Willimantic Rd: parcel 23-20.0-127-009, Lot 7, Oak Hills Estates 3rd Addition, sale April 16, 2013 for $21,500, deed document 2013R12170, deed book and page 2 and 98, prior sale June 3, 2005, 2022 assessed market value $262,560, 2022 tax bill $6,534.16.
+5 Willimantic Rd: parcel 23-20.0-128-006, north part of Lot 16 and southeast part of Lot 17, Oak Hills Subdivision, 0.689 acres.
+Owner names on these pages are withheld behind placeholders (Individual Owner on File, Verified Name on Deed), as the lane records.
