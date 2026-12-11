@@ -1,0 +1,29 @@
+TEXT CAPTURE OF WEB SEARCH RESULTS (not screenshots)
+Captured: December 9, 2026
+Method: browser web search in this capture pass, repeating the searches Lane Y ran on December 9, 2026. Each query and its outcome is recorded below. A search result is a search result only. It does not prove a record does not exist inside a database that is not web indexed.
+
+1. Query: Crime Stoppers Sangamon Menard Norma Lipskis 2013 death cashfortips
+Outcome: the Crime Stoppers notice and its archive copies. No agency case number in any result.
+
+2. Query: WCIA cold case of murder reopened Norma Lipskis June 29 2016
+Outcome: the WCIA article (digital-stage.wcia.com), the Crime Stoppers notice, the podcast listings, and social summaries. No agency case number in any result.
+
+3. Query: "Norma Lipskis" case number incident report
+Outcome: the Crime Stoppers notice, the WCIA article, and a Housecreep page that reproduces the Crime Stoppers text and links the State Journal Register article. No Rochester, Sheriff, Coroner, or FBI number in any result.
+
+4. Query: Norma Lipskis NamUs
+Outcome: no NamUs page. Results were the Crime Stoppers notice, the WCIA article, the obituary listings, and the podcast listings.
+
+5. Query: site namus.nij.ojp.gov Lipskis
+Outcome: no NamUs page at all. The engine returned unrelated pages for other people named Lipskis and Lipski, none on the NamUs domain and none this victim.
+
+6. Query: Norma Lipskis FBI ViCAP
+Outcome: no FBI page, no ViCAP alert, no FBI Seeking Information poster, and no news item mentioning the FBI in this case. Results were the Crime Stoppers notice and the podcast listings.
+
+7. Query: Norma Lipskis Doe Network Project Cold Case Uncovered Illinois State Police cold case
+Outcome: no Doe Network entry, no Project Cold Case entry, no Uncovered entry, and no Illinois State Police cold case listing entry for her. Results were the Crime Stoppers notice, the WCIA article, and the podcast listings.
+
+8. Query: State Journal Register August 4 2014 police pursuing leads Rochester Norma Lipskis people of interest
+Outcome: the obituary listings and social summaries. The search snippet carried by another result in this pass for the SJ-R article itself reads, in part: "The Sangamon County Sheriff's Office says it has developed 'people of interest' in the mysterious death of 78-year-old Norma Lipskis. Lipskis was found dead in her Rochester home last J..." No Sheriff number and no detective named in the portion returned. The full article remains NOTE BASED. See evidence-index.md.
+
+Findings supported: the not found verdicts in Sections 1, 2, 4, 5, and 6, each limited to what an open web search can see.

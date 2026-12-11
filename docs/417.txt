@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot)
+Source: NamUs home page, National Missing and Unidentified Persons System
+Source URL: https://namus.nij.ojp.gov/
+Captured: December 9, 2026
+Method: browser text fetch of the home page only. The case database behind this page is an interactive application and was NOT searched in this capture. See the NOTE BASED entry for the NamUs database search in evidence-index.md.
+
+Key content of the home page as fetched:
+Important Notice: Temporary Delay in NamUs Services. NamUs is currently experiencing temporary processing and service delays.
+What Is NamUs? The National Missing and Unidentified Persons System (NamUs) is a national centralized repository and resource center for missing, unidentified, and unclaimed person cases across the United States. NamUs helps investigators match long-term missing persons with unidentified remains to resolve cases and bring resolution to families.
+Who Uses NamUs: Law Enforcement; Medical Examiners and Coroners; Families of Missing Persons.
+NamUs Services: NamUs Database (a unified, online, free, secure database for unidentified remains and missing persons records); Forensic Services; Investigative Support; Training and Outreach.
+Case headings linked from the home page: Missing Persons, Open Cases and Resolved Cases; Unidentified Persons, Open Cases and Resolved Cases; Unclaimed Persons, Open Cases and Resolved Cases.
+
+Finding supported: NamUs is a repository for missing, unidentified, and unclaimed person cases, and its case search sits behind the database links on this page. It does not by itself prove whether any entry for Norma Lipskis exists. Section 5.
