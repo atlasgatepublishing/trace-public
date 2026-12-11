@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Illinois Newspaper Directory, detailed record, Rochester Times
+Source URL: https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=56434022
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+Title: Rochester times (Rochester, Ill.). OCLC Number 56434022. Published In Rochester, IL, (Sangamon County). Language English. Years Published 1993 to 9999, the directory open ended code for still publishing. Supports lane Section 1B: the one Rochester title publishing in 2013. Holdings table: see note based file NB-01.

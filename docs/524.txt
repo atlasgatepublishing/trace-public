@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Legacy.com, Norma Lipskis short death notice, published by The State Journal Register on Jul. 29, 2013
+Source URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=32233755
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+Norma J. Lipskis, 78, passed away Thursday, July 25, 2013, at her home. Final arrangements will be published later in the SJ R. Wilson Park Funeral Home in Rochester is serving the family. Published by The State Journal Register on Jul. 29, 2013. Supports lane Section 2A, item 1.

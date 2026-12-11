@@ -1,0 +1,10 @@
+TEXT CAPTURE (not a screenshot)
+Source: Sangamon Sun republication, Village of Rochester Board of Trustees met April 24 (2017)
+Source URL: https://sangamonsun.com/village-of-rochester-board-of-trustees-met-april-24-2
+Capture date: December 9, 2026 (CST)
+Captured by: Lane AB evidence capture, Round 4, via browser text fetch
+Published in the source: June 26, 2017
+
+Full text returned by the fetch:
+"Village of Rochester Board of Trustees met at 6:01 p.m. Monday, April 24. Here is the minutes provided by the Board: Chairman, Village President Armstrong called the meeting to order at 6:01 p.m. Present: President Armstrong, Trustee Eandi, Trustee Hendrickson, Trustee Hill, Trustee Munroe, Trustee Zobrist, Village Manager Elderton, Chief of Police Bragg, Corporal Patterson, Public Works Superintendent Folder, Deputy Clerk Patterson. Absent: Trustee Laningham. Notice on Hearing: Notice of Public Hearing on the Proposed Appropriation Ordinance for Fiscal Year 2017-2018 of the Village of Rochester, Sangamon County, Illinois. Notice was posted on the Village of Rochester Website at www.rochesteril.org. Public Comments: None at this time. Public Hearing was concluded at 6:30pm."
+The page also links the underlying hearing PDF at rochesteril.org, Board_of_Trustees_Public_Hearing_4-24-17.pdf.

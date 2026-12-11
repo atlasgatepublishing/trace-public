@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: South County Publications, Joseph Michelich, Jr. obituary (publisher's own site)
+Source URL: https://www.southcountypublications.net/articles/obituaries/joseph-michelich-jr/
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+He bought the Auburn Citizen and Divernon News in 1959, added the Chatham Clarion, the Pawnee Post and the Rochester Times in the 1960s and 1970s, purchased the New Berlin Bee and the Pleasant Plains Press in 2000, and added the Riverton Register, Williamsville Sun Times and the Tri City Register in 2007. Supports lane Section 1C chain history and the Pleasant Plains Press point.

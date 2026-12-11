@@ -1,0 +1,16 @@
+TEXT CAPTURE (not a screenshot)
+Source: Sangamon County Sheriff, Cold Cases page
+URL: https://sangamonil.gov/departments/s-z/sheriff/cold-cases
+Captured: December 9, 2026 (CST), by public text fetch. Raw HTML saved beside this file as 07-sheriff-cold-cases-page.html.
+Verification run on the saved raw HTML on the capture date: the name Lipskis occurs 0 times. The page lists eight cases, in this order:
+
+1. Mike Schmidt (MISSING PERSON), Case Number SG18-20717, last seen June 10, 2018, Pawnee.
+2. Michael E. Dunn (HOMICIDE), Case Number SG16-21699, July 9, 2016, Springfield.
+3. Michelle Bianco (MISSING PERSON), Case Number SG08-8065, last seen April 5, 2008, Springfield. Page update records her remains were located April 15, 2024.
+4. Marianne "Misty" Pippenger (HOMICIDE), Case Number SG98-8799, March 29, 1998, Springfield.
+5. Patricia Abu-Tayeh (Danner) (MISSING PERSON), Case Numbers C89-601 and SG96-23737, last seen January 7, 1989, Glenarm.
+6. Brenda S. Bottoms (MISSING PERSON), Case Numbers C87003619 and SG22-12342, last seen June 28, 1987, Auburn.
+7. H. W. "Dick" Buecker (MISSING PERSON), Case Number SG81-39068, last seen November 18, 1981, Loami. Entry notes a $5,000 reward was established for information leading to an arrest.
+8. Louis Silotto (HOMICIDE), Case Number SG71-15, January 6, 1971, Springfield.
+
+Finding supported: Norma Lipskis is not on the Sheriff Office own Cold Cases page. Page heading: "Cold Cases. They are not forgotten." Tip route on the page: Crime Stoppers at (217) 788-8427.
