@@ -1,0 +1,13 @@
+CAPTURE: Lane CH, Round 12
+URL: https://www.familytreenow.com/records/people/address/3930-walnut-st-n_springfield-il-62707
+Source: FamilyTreeNow.com, people records page for 3930 Walnut St N, Springfield, IL
+Capture date: December 9, 2026 (page crawl shown by fetch tool as December 10, 2026, 03:51 UTC)
+Method: browser.open page text fetch. Full page read in this lane.
+
+Relevant entry on the page, summarized (telephone numbers on the page are NOT reproduced in this lane report; they are unverified aggregator data):
+- Name: Norma Lipskis. Born: Apr 1935. Age shown: 91 (stale; she died July 25, 2013, aged 78, per her obituary, corpus C-017).
+- Relatives shown: Eugene J Lipskis, Victoria L Lipskis.
+- Addresses shown: 6 [street address withheld] Rd, Rochester, IL 62563; 609 N 5th St #7, Springfield, IL 62702; PO Box 592, Rochester, IL 62563; 4945 Autumn Oaks Dr, Maryville, IL 62062.
+- A second entry for Eugene Lipskis on the same page lists him as Deceased (Aug 2008), with addresses including 6 [street address withheld] Rd and PO Box 592, Rochester.
+
+Lane note: Commercial people search aggregator. Label: Alleged in a source, unverified. No case information of any kind on the page. New to the investigation (no earlier lane file names FamilyTreeNow); not in Lane CB corpus C-001 to C-110.

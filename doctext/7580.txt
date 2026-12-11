@@ -1,0 +1,18 @@
+CAPTURE HEADER
+Lane CK, Round 12. Capture date: December 9, 2026 (CST).
+Source: Rochester Public Library District (Rochester, Illinois), Orange Judd / Local History page.
+URL: https://www.rochesterlibrary.org/orange-judd/
+Method: full page text fetch in this lane. Text fetch, not a screenshot.
+
+PAGE TEXT AS FETCHED
+# Orange Judd/Local History - Rochester Public Library District
+## & Orange Judd
+## Rochester Library has digitized many local history items. Other information is available to the public through the Abraham Lincoln Presidential Library and Museum. We have provided links below.
+The Rochester Historical Preservation Society is dedicated to remembering the town's notable history, celebrating the present, and preserving it all for future generations. Visit their website by clicking on the button.
+Explore the meaning behind the Village of Rochester's Coat of Arms.
+The Abraham Lincoln Presidential Library and Museum has sponsored a collection of community stories from the Rochester area. They are accessible at this link.
+The Library is pleased to announce our digitization of the 1918 Orange Judd Pictorial Community Album of Rochester Township and Village. We have made the Orange Judd Album available freely online as a digital flipbook, which can be viewed below. If you need help using the flipbook, see the photo guide at the bottom of the page. We recommend that you view the album in full-screen, as this will allow you to see the pictures in greater detail. Please contact the Library with any questions.
+HOW TO USE THE ORANGE JUDD FLIPBOOK: [instructions omitted in this index copy; full text in lane report search log]
+### CONNECT. DISCOVER. CREATE.
+
+LANE NOTE: The page names exactly one digitized local history item of the library's own: the 1918 Orange Judd Pictorial Community Album of Rochester Township and Village, as an online flipbook. The album is a 1918 item; it predates Norma Lipskis (born 1935) and cannot mention her or the restaurant. No obituary index, newspaper index, photo collection search, or Rochester Times digitization is offered on this page. The library's homepage (https://www.rochesterlibrary.org, fetched same date) returned only a mission statement and a contact form to text fetch; its navigation and catalog links do not render to a text fetch. The library's catalog system is Polaris with Aspen Discovery (libraries.org technology profile, reported), a session driven catalog a text fetch cannot submit searches to.

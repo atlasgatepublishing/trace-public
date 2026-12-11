@@ -1,0 +1,19 @@
+CAPTURE HEADER
+Lane CK, Round 12. Capture date: December 9, 2026 (CST).
+Source: Dominican Sisters of Springfield, Illinois, obituary page for Sister Aniceta Skube, OP.
+URL: https://springfieldop.org/sister-aniceta-skube-op/
+Method: full page text fetch in this lane, read in full. Text fetch, not a screenshot.
+Relevance: Dorothy (Skube) Henton, mother of Joseph R. Henton as his obituary states it (Round 7 sublane A capture), is a Skube by birth. This obituary is one of the records that documents her family of origin.
+
+TEXT AS FETCHED, COMPLETE
+"Springfield Dominican Sister M. Aniceta Skube died on July 19, 2016, at Sacred Heart Convent. She was born in Springfield in 1929 and named Catherine Lucille by her parents John and Anna Buedel Skube. She was one of twelve children. She made her profession of vows in 1951 at Sacred Heart Convent, Springfield.
+Sister M. Aniceta gave the first 29 years of her life as a primary school educator and principal in Chicago, Springfield, Jacksonville, Paris, and Newton, Ill., and Duluth Minn. In 1984 she became a pastoral associate at St. Peter and Paul Parish, Naperville, Ill., and served there until her retirement in 2007. She loved the people of the parish and loved to organize activities and outings for the seniors club.
+She completed a master's in elementary education at the University of Illinois and kept up-dated through numerous educational certificate programs including religious education and theology.
+She was preceded in death by her parents, her brothers John, William, Thomas and Edward Skube, and her sisters Franciscan Sister M. Anna, Marcella Layton, Anna Marie Skube, Mary Virgina 'Jenny' Murphy, Dolores Phillips, and Dorothy Henton.
+She is survived by her brother, Brother Francis Skube, OSF, Chatham, many nieces and nephews, and great nieces and nephews.
+Visitation is 3:30-6:15 p.m. Thursday, July 21, Sacred Heart Convent, 1237 W. Monroe St., Springfield, prayer service at 3:45. Funeral Mass in the convent chapel, 6:30 p.m., Rev. Peter Witchousky, OP, celebrant.
+Final Commendation and Burial: 10:30 a.m., Friday, July 22, Sacred Heart Convent to Calvary Cemetery.
+In lieu of flowers, donations may be made to the Dominican Sisters Retirement Fund, 1237 W. Monroe St., Springfield, IL 62704.
+The Dominican Sisters and family of Sister M. Aniceta are being served by Vancil-Murphy Funeral Homes, 437 South Grand Ave., W, Springfield. Please visit vancilmurphy.com to offer your condolences."
+
+FACTS THIS RECORD DOCUMENTS: Dorothy Henton was a daughter of John and Anna Buedel Skube, one of twelve children, and she predeceased her sister Aniceta, who died July 19, 2016. Aniceta's burial: Calvary Cemetery (Springfield), July 22, 2016, Vancil-Murphy Funeral Homes serving the family. The record gives no dates for Dorothy Henton herself.

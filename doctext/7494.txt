@@ -1,0 +1,13 @@
+CAPTURE: Lane CH, Round 12
+URLs (verbatim from search results):
+- Dedicated item: https://sangamonsun.com/6-willimantic-road-rochester-purchased-by-amanda-broyles
+- Recorder listing page fetched in full: https://sangamonsun.com/organization/sangamon-county-recorder?after=WzE2MzQwNDY1MzYwMDAsIjU1YjZmMjJjLTFjZGMtMTFlZi04OWE5LTAyNmRlMDVjNDMxMSJd--120a25125acc84c54baae22cd4e4eb1192e0bf1a2c6c7646fc41f027967575f4
+Source: Sangamon Sun, republishing BlockShopper from Sangamon County Recorder data
+Capture date: December 9, 2026 (fetch crawl December 10, 2026, 03:52 UTC)
+Method: browser.open page text fetch of the Recorder listing page, plus search result text for the dedicated item.
+
+What the pages carry, summarized:
+- Listing page item: "Ashley R. Flemming and Richard A. Baker sell 6 [street address withheld] Road, Rochester. On Oct. 12, Ashley R. Flemming and Richard A. Baker sold their home at 6 [street address withheld] Road, Rochester to Amanda Broyles for $145,000." Timestamp shown 8:07 a.m. Oct 12.
+- Dedicated item, per search result text: the home was sold on June 25, 2021 by the same sellers to the same buyer for $150,000; property tax paid for 2019 was $3,570.18; the home last sold for $140,000 on May 20, 2016; two registered voters at the address as of Oct. 10, 2020 are named in the item; story found on BlockShopper.com; page updated May 24, 2024.
+
+Lane note: The two versions conflict on date and price ($145,000 / Oct. 12 against $150,000 / June 25, 2021), a conflict already documented in Lane K. This item is NOT in Lane CB corpus C-001 to C-110, but it IS already held in the investigation (Lane K, Lane AS item AS-12, Lane BF evidence). It is therefore not new to the investigation. Label: Reported.

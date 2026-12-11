@@ -1,0 +1,29 @@
+Spotify (open.spotify.com) episode page: # 55 Norma Lipskis
+URL: https://open.spotify.com/episode/43W7DDSi29Se8EDlgLbpTc
+Captured: 2026-12-09 (CST), page fetched by Lane CI and saved as raw HTML in this evidence folder
+PDF print of the fetched page text (Lane CI, Round 12). The raw page file is held alongside this PDF.
+
+Page metadata as served to a non-logged-in fetch: title '# 55 Norma Lipskis', show 'Notorious
+Escapades', og:description 'Notorious Escapades - Episode'.
+The served HTML (260,974 bytes, held as spotify-open-ep55-2026-12-09.html) contains no comment
+text, no rating value, and no occurrence of the word 'comments'. Spotify episode comments and
+show ratings are served only inside the Spotify app or logged-in web player through an
+authenticated internal API; they are not in the public page.
+Extracted visible text of the served page follows.
+# 55 Norma Lipskis | Listen to the Podcast on Spotify
+# 55 Norma Lipskis
+Notorious Escapades
+E
+Feb 2, 2025
+58 min
+I sit down with Chief Tim Sommers who was first on scene for Norma·s case.See all episodes
+More episodes like this
+501|DC Gang Convictions
+491|And his momma cried...
+Bonus Episode - Interview with Richard Raugust
+298. WM3 - A Little Less Conversation
+Episode 2: 911 Recap and Bodycam AnalysisE
+Episode 23: Gabe ZimmermanE
+HomeSearchYour LibraryPremium
+,
+

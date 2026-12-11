@@ -1,0 +1,201 @@
+# Lane C: The Brady and Giglio Claim About Lt. Andrew J. Henton
+
+Atlas Gate Publishing, Henton and Lipskis investigation, ordered December 9, 2026
+Lane C only. Research date: December 9, 2026, America/Chicago.
+Labels used throughout: Documented, Reported, Alleged in a source, Not found.
+Nothing was sent and no office was contacted in this lane.
+
+## Bottom line, stated first
+
+Not found: any official source stating that Lt. Andrew J. Henton of the Sangamon County Sheriff's Office is on a Brady list, a Giglio list, a do not call list, or a disclosure list.
+
+Documented: a reader tip links a profile page for Andrew James Henton on giglio-bradylist.com, a private aggregator. That page could not be retrieved in this lane because the site returned a 403 block, and no search indexed snippet of that specific page was found. What can be proven about that site, from its own indexed pages for other Sangamon County Sheriff's Office personnel, is that it creates a profile page for person after person at the agency, and that the standard text on those pages says, in the site's own words, that there are no records of previously disclosed Brady material available for that person, and that a profile's presence should not by itself be understood as an allegation, finding, or adverse determination.
+
+That pattern matters. On this record, the existence of a Henton profile page, if it follows the site's standard form, would prove the opposite of the tip's reading of it. It would not prove a listing. The tip's claim is therefore Alleged in a source (the tipster's reading of the link), not Documented, and it is contradicted in tendency by the site's own boilerplate for comparable profiles.
+
+## 1. The aggregator page for Andrew James Henton
+
+### 1.1 What was attempted
+
+Documented: the tip, logged at ~/workspace/tips-intake/withheld-tip-2026-12-09.md, links https://giglio-bradylist.com/individual/andrew-james-henton and states, as the tipster's claim, that Henton "was added to the Brady List."
+
+Documented: a direct fetch of that URL on December 9, 2026 returned HTTP 403, access denied. No page text, no listing date, no stated reason, no stated source, and no linked document for Henton was retrieved. The attempt is saved in this folder as evidence-giglio-page-fetch-attempt.txt. The blocked route is listed here, not forced, and it was not retried.
+
+Documented: this block is not new. The December 4, 2026 Lane S pass in the Taylorville full sweep hit the same Cloudflare block on the same site's individual profile for Ryan Tapp of the Taylorville Police Department and saved only a Cloudflare "Sorry, you have been blocked" page. See P5-giglio-bradylist-tapp.html and Section C of P5-search-log.txt in ~/workspace/taylorville-full-sweep-2026-12-04/round3/S-sa-cases/evidence/.
+
+Not found: any search indexed snippet, cached text, or other public copy of the Henton profile's own wording. Three targeted searches were run for the Henton profile and for Henton together with Brady and Giglio. None returned the profile text, a date, a reason, or a source document for Henton.
+
+So, item by item, for the Henton page itself:
+
+- Listing date: Not found. No date for Henton was retrieved from the page or from any indexed copy.
+- Stated reason: Not found. No reason for Henton was retrieved.
+- Stated source: Not found. No source document for Henton was retrieved, and no document link for Henton was retrieved.
+- Agency named: Reported only from the tip's framing and from the site's naming pattern. Comparable indexed profiles title the agency "Sangamon County Sheriff's Office" and give its address as 900 to 1036 East Adams Street, Springfield, Illinois 62701. Whether the Henton page uses that exact heading was not verified, because the page was blocked.
+- Documents it links: Not found for Henton. No linked document was retrieved.
+
+### 1.2 What the same site says on comparable Sangamon profiles, verbatim in substance
+
+Documented, from search indexed copies of the site's Sangamon County Sheriff's Office profiles for Thomas Allard, Ronald Beckner, Stephen Wieland, Jo Burke, Alek Votava, Marsha Rector, Matthew Pyle, and Michael Adams, each crawled 103 to 139 days before December 9, 2026:
+
+- Heading form: "[Name] | Sangamon County Sheriff's Office Brady List," followed by the person's full name and the agency address above.
+- Notice heading: "Notice of Brady Disclosure Record Status for [Name]."
+- Core sentence, identical across profiles: "At this time, there are no records of previously disclosed Brady material available for [Name]."
+- Disclaimer sentence, present on several profiles: "The presence of a profile on this platform is non-punitive and should not, by itself, be understood as an allegation, finding, or adverse determination."
+- Agency boilerplate, identical across profiles: Sangamon County Sheriff's Office is "not in compliance" with its Brady disclosure obligations, and "Illinois does not maintain a functioning system for the tracking, verification, and disclosure of Brady-related information." That compliance claim is the site's own wording, Alleged in a source, and it is applied word for word to every agency and office the site profiles, including, in indexed examples, the Illinois Attorney General and county attorneys in other states. It is not a Sangamon specific finding.
+- Direction sentence: "For a more complete assessment of [Name]'s record, inquiries should be directed to Sangamon County Sheriff's Office, any prior employers, relevant prosecuting agencies, and other official custodians of personnel, disciplinary, and Brady disclosure records."
+
+Documented: the site also carries a Sangamon County Sheriff's Office agency page and a Sean Grayson profile under the same agency heading. The Grayson indexed snippet shows "No Date Provided" and a generic Illinois Freedom of Information Act section, and does not, in the snippet retrieved, state a Brady reason or source either.
+
+Assessment: a profile page on this site is a roster entry, not a listing finding. The site manufactures a page for a person, states that it has no disclosed Brady material for that person, and warns readers not to treat the page itself as an adverse determination. Anyone reading a Henton page of that standard form as proof that Henton "was added to the Brady List" has inverted what the page says.
+
+### 1.3 The site itself: who runs it, sources, methodology, disclaimers
+
+Documented, from the site's own indexed agency pages: the site describes its content, in its own words, as information that "has been curated by journalists and private citizens," and describes the platform as "available as-a-service to all Peace Officer Standards and Training [POST] Departments, Prosecutors, and Law Enforcement Organizations." It calls itself "the nationwide, public-facing, platform of record: The Brady List."
+
+Not found: a named individual operator, editor, or organization with a verifiable identity in the material retrieved in this lane. No methodology page retrieved in this lane explains a verification standard for placing a name, a submission standard, a document requirement, or a correction and challenge process for a named officer.
+
+Documented: the site's own ADA and terms style page, as indexed, disclaims warranties, stating in substance that, to the extent permitted by law, the Brady List disclaims all warranties, express or implied, and does not warrant that the site will be uninterrupted or error free.
+
+Reported: a public Facebook post by Jim Corrigan, dated October 27, 2026 and returned in search, challenges news organizations to investigate this same site, arguing that it is privately operated and not an official state Brady or Giglio registry, and posing questions about ownership, submission standards, documentation, and whether prosecutors authorized it. That post is commentary, not a finding, and it is noted here only to show that the site's status has been publicly questioned on the same grounds this lane raises.
+
+Grading, consistent with the December 4, 2026 Lane S grading of the same site: Unverified private source. Not an official record, not a prosecutor list, not a source for any claim that a named officer is Brady or Giglio material.
+
+## 2. The Invisible Institute database: Henton query and full Sangamon County results
+
+### 2.1 What the database is
+
+Documented, from its methodology file, P5-brady-methodology.txt in the Taylorville sweep evidence folder: the Illinois Brady and Giglio officer database lists officers and law enforcement experts who appear on Brady or Giglio lists or in related records kept by Illinois prosecuting offices. It contains 1,094 records. Prosecutors in 41 counties listed at least one officer. The underlying records came from a Freedom of Information Act request sent to all 102 Illinois county prosecutors, the Illinois Attorney General's Office, and the Illinois State's Attorneys Appellate Prosecutor, last sent in April 2026. Returned records took the form of lists, memos, emails, court transcripts, and sustained disciplinary findings. Names were matched to Illinois Law Enforcement Training and Standards Board (ILETSB) identification numbers, and current status and current agency come from ILETSB data current as of August 2026. Reporting by Max Blaisdell and Sam Stecklow.
+
+Documented, completeness limits, in the methodology's own limitations section, in substance: the database is not a complete list of officers who should be on Brady lists; many officers might be missing; the data cannot tell readers how many officers in a county have credibility problems or other material prosecutors should disclose; the database reflects what prosecutors provided; offices differ in how they define, track, and share this information; some records came without a date or a reason; current status reflects ILETSB data as of August 2026.
+
+Meaning of a negative result, stated plainly: absence from this database does not prove an officer is not Giglio material in some prosecutor's file, because the database is expressly incomplete and depends on what each office provided. Absence is still probative the other way for the tip's claim: the one large, prosecutor sourced Illinois database in hand does not support the claim.
+
+### 2.2 Henton query, run fresh in this lane on December 9, 2026
+
+Documented: the cleaned CSV at ~/workspace/taylorville-full-sweep-2026-12-04/round3/S-sa-cases/evidence/P5-brady_giglio_cleaned.csv was queried directly, all fields, case insensitive. Full output saved in this folder as evidence-invisible-institute-query-2026-12-09.txt.
+
+- "Henton": 0 hits.
+- "Andrew Henton": 0 hits.
+- "Andrew J. Henton": 0 hits.
+- Name field search for Henton as a surname: 0 hits.
+
+Result: Not found. Andrew J. Henton does not appear in the Invisible Institute database in any field, under any variant searched.
+
+### 2.3 All Sangamon County rows, in full
+
+Documented: six rows have Sangamon in the "County who placed on Brady List" field, counting a multi county row once. Every one is listed here, with name, ILETSB ID, department of misconduct, date of finding, category, type of source, current status, and current agency, exactly as the CSV carries them.
+
+1. William Wichern, ILETSB ID 65104935. Counties who placed: Bond, Fayette, Morgan, Sangamon, Washington. Department of misconduct: Illinois Department of Natural Resources. Date: Sept. 18, 2015. Category: Credibility/Bias Issue. Source: Letter. Status: Active. Current agency: Illinois Dept of Natural Resources. Current county: Multiple.
+2. Grant Peterson, ILETSB ID 65075161. County: Sangamon. Department: Riverton. Date: blank. Category: No Reason Listed. Source: List. Status: Decertified. Current agency: blank.
+3. James Foxx, ILETSB ID 65136591. County: Sangamon. Department: Springfield. Date: blank. Category: No Reason Listed. Source: List. Status: Active. Current agency: Springfield Police Dept. Current county: Sangamon.
+4. Rhet Spengel, ILETSB ID 65092259. County: Sangamon. Department: Springfield. Date: blank. Category: No Reason Listed. Source: List. Status: Inactive. Current agency: blank.
+5. Travis Koester, ILETSB ID 65052667. County: Sangamon. Department: Sangamon Co. Sheriff. Date: blank. Category: No Reason Listed. Source: List. Status: Active. Current agency: Sangamon County Sheriff's Office. Current county: Sangamon.
+6. Tricia Langan, ILETSB ID 65003937. County: Sangamon. Department: Riverton. Date: blank. Category: No Reason Listed. Source: List. Status: Inactive. Current agency: blank.
+
+Documented, two further rows touch Sangamon in another field and are listed so the picture is complete, with the distinction kept clear:
+
+- Sean Grayson, ILETSB ID 65149298. County who placed: Christian, not Sangamon. Department of misconduct: Sangamon Co. Sheriff. Date: 2024. Category: Criminal Conviction. Source: Letter. Status: Inactive. He is the sole Sangamon County Sheriff's Office deputy in the database besides Koester, and his listing county is Christian.
+- Nicholas Gartner, ILETSB ID 65033106. County who placed: Kendall. Department: Aurora. Date: 2004. Category: Complaint. Source: List. Status: Active. Current agency: Secretary of State Police. Current county: Sangamon. Sangamon appears only as his current county, not as the listing county and not as the department of misconduct.
+
+Not found in the Sangamon set: any row for Henton, and any Sangamon row with a date more recent than 2015 except the Grayson row, which is dated 2024 and filed under Christian County. Five of the six Sangamon listing rows give No Reason Listed and, except for Wichern, no date. That thinness is itself part of the Sangamon picture: what the Sangamon County State's Attorney's Office provided to the April 2026 request, as compiled here, was a list with names and almost nothing else.
+
+Note on Koester, for context only: Travis Koester is separately Documented in a public Illinois Labor Relations Board decision, S-CA-16-133, as a Sangamon County deputy removed from the Tactical Response Unit in 2016, in a case in which a Deputy Andrew Henton testified as a witness. That decision contains no Brady or Giglio finding about either man. It is noted here only because a reader following the Koester row may land on it.
+
+## 3. Sangamon County State's Attorney Giglio and Brady practice, from public sources
+
+### 3.1 No published Sangamon list or policy found
+
+Not found: any published Brady or Giglio policy, list, disclosure list, or do not call list issued by the Sangamon County State's Attorney's Office, in this lane's searches or in the December 4, 2026 Lane S searches, which also found no published Illinois State's Attorneys Appellate Prosecutor Brady list or policy and no site:ilsaap.org Brady result.
+
+Reported, from a law firm explainer by W. Scott Hanken, a former Sangamon County prosecutor, last reviewed November 16, 2026, saved in the Taylorville sweep as P5-hanken-brady-illinois.html: "In Sangamon County, no public Brady list exists. A specific written demand naming each officer is the reliable way to force disclosure." The same page states that Illinois does not require State's Attorneys to keep a Brady list, that a statewide reporting bill, HB 3174, has stalled in committee, and that disclosure in Sangamon County depends on what the defense specifically demands and what the prosecutor actually searches. This is a private law firm blog. It is Reported background, not an official source, and it is the clearest public description of Sangamon practice found.
+
+Documented, from the Invisible Institute data itself: the Sangamon rows in Section 2.3 show that the Sangamon County State's Attorney's Office did produce something in response to the April 2026 FOIA, in the form the database labels simply "List" for five rows and, through the multi county Wichern row, a "Letter." No policy document accompanied those rows in the database.
+
+### 3.2 News coverage touching Giglio in Sangamon County
+
+Documented and Reported, from prior Atlas Gate files and from this lane's searches:
+
+- The Grayson thread is the main Sangamon Giglio coverage. Reported, from NPR Illinois and Invisible Institute reporting in 2024, summarized in the Hanken page and in the December 4, 2026 log: before Sean Grayson joined the Sangamon County Sheriff's Office, a Logan County Sheriff's Office supervisor confronted him in 2022 about a written report that did not match dash camera footage and asked whether he realized he had just "Giglio'd" himself; the supervisor's final report did not accuse him of dishonesty and recommended only training, and the Logan County State's Attorney said his office had received no notice of credibility issues. Separately, Reported, from the September 5, 2024 Invisible Institute, IPM Newsroom, and Illinois Times reporting on the dropped Adkins case in Christian County: a law professor quoted in the piece said the Christian County State's Attorney's Office, once aware of the video and evidentiary issues, had a responsibility to document the issues and, if a dismissal rested on Grayson's untruthfulness or misconduct, an obligation to document and disclose in future cases under Brady and Giglio; a request for comment to that office went unreturned, per the piece. No source in this thread states that any State's Attorney placed Grayson on a formal Brady list before the Massey killing, and the database row for Grayson is dated 2024 and rests on a Letter, category Criminal Conviction.
+- Reported, November 2026: Capitol News Illinois published the Invisible Institute statewide investigation, built on Brady records requested from more than 100 prosecutors' offices, reporting more than 580 active Illinois officers flagged and at least 1,700 subpoenaed testimonies by flagged officers, a figure the reporters called an undercount. Coverage ran in Capitol City Now and IPM Newsroom as well. No Sangamon specific Giglio letter or list, and no Henton mention, was found in the versions checked on December 4, 2026, and no Henton mention was found in this lane's searches.
+- Documented, Sangamon County's own post Massey reform paper: the Massey Commission Call to Action No. 4, adopted October 27, 2025 and hosted at sangamonil.gov, would require, as part of a new vetting protocol for Sangamon County Sheriff's Office applicants, written verification from the Sangamon County State's Attorney's Office and all prior employing jurisdictions regarding any Brady or Giglio listings for honesty or credibility issues, and would have the first annual vetting report include Brady and Giglio findings. This is a commission recommendation for hiring vetting. It is not a State's Attorney disclosure policy, it does not publish any list, and it names no officer. Its premise, that verification has to be sought in writing from the State's Attorney because no public list exists, is consistent with the Hanken description.
+
+Not found: any news item, in this lane or in the December 4, 2026 pass, reporting a Giglio letter, a Brady notification letter, or a disclosure about Henton, or about any currently serving Sangamon County Sheriff's Office lieutenant, from the Sangamon County State's Attorney's Office.
+
+### 3.3 How Illinois State's Attorneys handle Giglio material generally
+
+Documented, from the Invisible Institute methodology and the sources above, in substance:
+
+- There is no single statewide Brady list in Illinois. Each of the 102 county prosecutors handles Brady and Giglio material in that office's own way, with its own criteria, tracking, and sharing practices. That is why the Invisible Institute had to FOIA every office separately, and why only 41 counties produced any named officer.
+- The legal duty comes from Brady v. Maryland (1963), Giglio v. United States (1972), and Illinois Supreme Court Rule 412, which require disclosure to the defense of material that could help the defense, including material that undermines a witness officer's credibility. The duty is a disclosure duty in a case. It does not, by itself, require a public list, and Illinois law does not require State's Attorneys to keep a Brady list, per the Reported Hanken summary.
+- Cook County is the documented exception in scale: former State's Attorney Kim Foxx maintained a do not call list and a disclosure list, and current State's Attorney Eileen O'Neill Burke maintained disclosure and stripped officer lists and an internal Brady and Giglio file, all of which appear as source labels in the database. Reported, from the Chicago Bar Association's @theBar, November 20, 2025: under the Cook County process, an officer placed on a list was notified through the employer, given the reason, and had 90 days to submit a written challenge to a Brady and Giglio Committee. Smaller counties may have less formal processes or no written appeals procedure at all, per the Reported StatesLaws summary. No Sangamon equivalent procedure was found in public sources.
+- Documented, statute: 50 ILCS 705/9.2(c)(1) makes the ILETSB Officer Professional Conduct Database accessible to the State's Attorney of any county and to the Attorney General for the purpose of complying with Brady and Giglio obligations. Defense lawyers cannot search that confidential database. It is a prosecutor side research tool, not a public Brady list.
+- Practical consequence for verification: because Sangamon practice, on the public record found, is case by case disclosure triggered by a defense demand naming the officer, Giglio material about a Sangamon officer will ordinarily surface, if it surfaces publicly at all, inside a criminal case file as a disclosure letter or a filing, not on a published list.
+
+### 3.4 What official confirmation or denial would require
+
+Stated as the lane's assessment, grounded in the sources above:
+
+- The office that decides: the Sangamon County State's Attorney's Office. Only that office can say whether it holds Giglio material on Henton, whether it has made or would make a Giglio disclosure about him in a case, or whether he appears on any internal list, file, memo, or letter it keeps. The Sheriff's Office can speak to employment, discipline, and internal affairs. It cannot confirm a prosecutor's Giglio determination.
+- The record that would count: a record from that office, obtained in hand, naming Andrew J. Henton and stating the Giglio or Brady status, for example a disclosure letter filed or sent in a named criminal case, a list or memo produced in response to a FOIA request in the Invisible Institute form ("records sufficient to show" officers identified as subject to disclosure under Brady, Giglio, and Rule 412), or a written statement from the State's Attorney's Office confirming or denying that it holds such material on him. A court filing in a Sangamon County criminal case in which the State discloses Giglio material about a testifying Henton would be the same class of record.
+- What would not count: a profile page on a private aggregator, a decertification record (see Section 4), a traffic citation, an internal affairs outcome by itself, or a news report repeating the aggregator. None of those is a prosecutor's Giglio determination.
+- Caveat to carry with any FOIA answer: a "no records" answer from the State's Attorney's Office would be strong evidence against the claim as of that date, in the same way the Invisible Institute's April 2026 production, which named six Sangamon officers and not Henton, is evidence against it as of that production. It would not logically exclude a later, case specific disclosure decision. Any confirmation or denial should be dated and quoted exactly.
+
+No FOIA was sent and no office was contacted in this lane.
+
+## 4. Any other public source repeating the Henton listing claim
+
+Not found, across all of the following, each labelled:
+
+- News: Not found. Searches for Henton together with Brady and Giglio, and for the Henton profile, returned only crash coverage of the September 24, 2026 pedestrian strike (State Journal Register, WCIA, Illinois Times, Capitol City Now, as already in Atlas Gate's files) and unrelated people named Andrew Henton in other states and countries. No news item repeats a Brady or Giglio listing claim about Henton.
+- Court filings and opinions: Not found. No published opinion or filing retrieved in this lane, and none in the December 4, 2026 pass, discusses Giglio disclosure about Henton. The one Sangamon adjacent Giglio discussion in the press is the Grayson Logan County episode in Section 3.2, which is about Grayson, not Henton.
+- Other databases: Not found. Henton is absent from the Invisible Institute database (Section 2.2). No National Registry of Exonerations entry, no national Brady database entry, and no other prosecutor list entry for Henton was found in this lane's searches. Note, for accuracy: the National Registry of Exonerations catalogs exonerations, not Giglio listings, so absence there would in any event prove little, and it is recorded here only because the lane was asked to check it.
+- ILETSB decertification: Not found for Henton, and a distinction is required. Decertification by ILETSB, which removes an officer's certification and ability to work as an officer in Illinois, is a separate thing from a Giglio determination, which is a prosecutor's disclosure decision about credibility material. An officer can be Giglio material and still certified, and a decertified officer is not automatically on a prosecutor's list, although the database does carry a Decertified current status for some rows, including Sangamon's Grant Peterson. Documented, from public sources in this lane: Henton is described as a currently serving Sangamon County Sheriff's Office lieutenant, Patrol Division, and Commander of the Tactical Response Unit, in a Spearpoint Tactics team biography, and as an instructor in a September 23, 2026 Law Enforcement Training Advisory Commission course notice, in both cases as an active officer. No decertification record for Henton was found. That is consistent with active service and proves nothing about Giglio status, in either direction.
+- The aggregator itself, repeated elsewhere: Not found. No second public source was found repeating the giglio-bradylist.com Henton claim, and, as Section 1 shows, the claim appears to be the tipster's reading of the page rather than a statement the site's standard page form even makes.
+
+## 5. The verification ladder
+
+### Proven now, Documented
+
+1. A profile URL for Andrew James Henton exists on giglio-bradylist.com and was linked in a reader tip on December 9, 2026. The page itself was blocked to this lane (403) and its Henton specific wording was not retrieved.
+2. That site is a private aggregator. By its own words, its information is curated by journalists and private citizens. Its standard Sangamon profile text says no previously disclosed Brady material is available for the profiled person, and warns that a profile's presence is not, by itself, an allegation, finding, or adverse determination. It applies identical "not in compliance" boilerplate to every agency it profiles.
+3. Henton does not appear, under his full name or any variant searched, in the Invisible Institute Illinois Brady and Giglio database of 1,094 prosecutor sourced records, queried directly from its CSV on December 9, 2026.
+4. That database's Sangamon County listing set is six names: William Wichern, Grant Peterson, James Foxx, Rhet Spengel, Travis Koester, and Tricia Langan, with Sean Grayson additionally carried under Christian County for Sangamon Co. Sheriff misconduct. Henton is not among them.
+5. No public Brady list or published Giglio policy for Sangamon County was found. The only public description of Sangamon practice found is a former prosecutor's law firm page stating that no public list exists and that disclosure is driven by a written defense demand naming the officer.
+6. Henton is documented in public sources as an active Sangamon County Sheriff's Office lieutenant in 2026. No decertification record for him was found. Decertification and Giglio status are separate things.
+
+### Probable, on this record
+
+1. The Henton aggregator page, if it follows the site's uniform Sangamon form, which every indexed comparator does, says that no disclosed Brady material is available for him. On that reading, the tip has mistaken a roster profile for a listing. This is probable, not proven, because the Henton page's own text was blocked and has not been read.
+2. The Sangamon County State's Attorney's Office had not identified Henton as Brady or Giglio material in what it produced to the Invisible Institute's April 2026 FOIA, because its production, as compiled, names other officers and not him. This is probable as of that production, subject to the database's stated incompleteness.
+
+### Unproven, and not to be stated as fact
+
+1. That Henton "was added to the Brady List." Alleged in a source only: the tipster's claim. No official source in hand says so.
+2. That any prosecutor, in Sangamon County or anywhere else, holds Giglio material on Henton, has sent a Giglio letter about him, or has decided not to call him as a witness.
+3. Any date, reason, or source document for a supposed Henton listing. None was retrieved from any source.
+4. Any connection between a supposed listing and any other matter. This lane makes no such connection, and none is supported by anything in this file.
+
+### The single record that would settle it
+
+A dated record from the Sangamon County State's Attorney's Office, in hand, naming Andrew J. Henton and stating whether that office holds Brady or Giglio material on him, holds him on any internal list, file, memo, or letter, or has made a Giglio disclosure about him in any case. The cleanest forms are a production, or a certified no records response, to a FOIA request in the Invisible Institute form, or a Giglio disclosure letter filed in a named Sangamon County criminal case in which Henton was a witness. Until one of those is in hand, the correct Atlas Gate wording is: a private aggregator carries a profile page for Henton, that site's standard page says it has no disclosed Brady material for the people it profiles, Henton is absent from the prosecutor sourced Invisible Institute database, and no official source confirms any Brady or Giglio listing for him.
+
+## Sources and files relied on
+
+- Tip intake: ~/workspace/tips-intake/withheld-tip-2026-12-09.md (read only).
+- Invisible Institute CSV, methodology, prior query results, and search log: ~/workspace/taylorville-full-sweep-2026-12-04/round3/S-sa-cases/evidence/P5-brady_giglio_cleaned.csv, P5-brady-methodology.txt, P5-brady-csv-query-results.txt, P5-brady-csv-surname-exact.txt, P5-search-log.txt, P5-giglio-bradylist-tapp.html, P5-hanken-brady-illinois.html (all read only).
+- This lane's evidence files: evidence-giglio-page-fetch-attempt.txt and evidence-invisible-institute-query-2026-12-09.txt, in this folder.
+- Public web, by search and indexed copies, December 9, 2026: giglio-bradylist.com Sangamon County Sheriff's Office profiles and agency pages, Illinois Attorney General page, and ADA page, as indexed; Hanken law firm, Brady List Illinois, reviewed November 16, 2026; Massey Commission Call to Action No. 4, sangamonil.gov, October 27, 2025; Chicago Bar Association @theBar, Disclosure List and Do Not Call Lists, November 20, 2025; StatesLaws, Illinois Brady List summary; Invisible Institute Brady reporting launch and Grayson misconduct pages; Illinois Labor Relations Board decision S-CA-16-133; Spearpoint Tactics team page; Law Enforcement Training Advisory Commission course notice, September 23, 2026.
+- Blocked route, listed and not forced: https://giglio-bradylist.com/individual/andrew-james-henton, HTTP 403 on direct fetch, December 9, 2026.
+
+## Addendum, December 9, 2026, 7:52 PM: the Henton page itself, obtained
+
+Terry obtained and supplied a saved copy of the giglio-bradylist.com individual page for Andrew James Henton (snapshot dated December 10, 2026, 01:52 GMT; saved in this folder as evidence-giglio-henton-page-saved-by-terry-2026-12-09.mht). The page was read in full. This closes blocked route 4 in the master report.
+
+What the page actually says:
+
+- Title and affiliation: "Andrew James Henton | Rochester Police Department | Brady List." The profile lists him under the Rochester Police Department, 1 Community Drive, Rochester, IL 62563, phone +1 217-498-7125, with "Additional Affiliations: Sangamon County Sheriff's Office."
+- The disclosure notice, verbatim in substance: "At this time, there are no records of previously disclosed Brady material available for Andrew Henton. This should not be interpreted as a conclusive determination regarding Andrew Henton's conduct, credibility, professional history, or performance. The presence of a profile on this platform is non-punitive and should not, by itself, be understood as an allegation, finding, or adverse determination."
+- The page carries NO listing date, NO stated reason, NO stated source, and NO linked disclosure document for Henton. There is no Brady material of any kind attached to his profile.
+- The page's remaining content is the site's standing Illinois advisory essay, which asserts among other things that the Rochester Police Department "is not in compliance with its Brady disclosure obligations" and that Illinois maintains no functioning tracking system. That language is the site's template text about agencies and the state generally; it is not a finding about Henton, and it names no Rochester case, record, or date.
+
+Conclusion, updated: the tip's premise, that Henton "was added to the Brady List," is contradicted by the very page the tipster linked. The page is a profile in a private database whose own notice states that no disclosed Brady material exists for him. A profile existing in that database is not a Brady listing, and the Lane C assessment's grading of the site as an unverified private source stands, now on the page's own text rather than on its boilerplate as seen on other profiles. The official question remains exactly where Lane C left it: only a dated record from the Sangamon County State's Attorney's Office can state whether that office holds Brady or Giglio material on him.

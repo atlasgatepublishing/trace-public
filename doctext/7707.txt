@@ -1,0 +1,382 @@
+                  UNITED STATES DEPARTMENT OF JUSTICE
+                            INTERIM POLICY
+      FORENSIC GENETIC GENEALOGICAL DNA ANALYSIS AND SEARCHING
+
+                                            I.       Purpose and Scope 1
+        The purpose of this interim policy is to promote the reasoned exercise of investigative,
+scientific, and prosecutorial discretion in cases that involve forensic genetic genealogical DNA
+analysis and searching (‘FGGS’). 2 It provides guidance to Department agencies when
+formulating a thoughtful and collaborative approach to important interdisciplinary decisions in
+cases that utilize this investigative technique. Collaboration between investigators, laboratory
+personnel, and prosecutors is important because the decision to pursue FGGS may affect privacy
+interests, the consumption of forensic samples, and law enforcement’s ability to solve violent
+crime.
+        The Department must use FGGS in a manner consistent with the requirements and
+protections of the Constitution and other legal authorities. Moreover, the Department must
+handle information and data derived from FGGS in accordance with applicable laws, regulations,
+policies, and procedures. When using new technologies like FGGS, the Department is
+committed to developing practices that protect reasonable interests in privacy, while allowing
+law enforcement to make effective use of FGGS to help identify violent criminals, exonerate
+innocent suspects, and ensure the fair and impartial administration of justice to all Americans.
+         The Department will continue to assess its investigative tools and techniques to ensure
+that its policies and practices properly reflect its law enforcement mission and its commitment to
+respect individual privacy and civil liberties. This interim policy establishes general principles
+for the use of FGGS by Department components during criminal investigations and in other
+circumstances that involve Department resources, interests, and equities.
+        The scope of this interim policy is limited to the requirements set forth herein. It does not
+control investigative, scientific, or prosecutorial activities or decisions not specifically addressed.
+The Department’s individual law enforcement components may issue additional guidance that is
+consistent with the provisions of this interim policy.
+
+
+
+1
+  This interim policy provides Department components with internal guidance. It is not intended to, does not, and
+may not be relied upon to create any substantive or procedural rights or benefits enforceable at law or in equity by
+any party against the United States or its departments, agencies, entities, officers, employees, agents, or any other
+person in any matter, civil or criminal. This interim policy does not impose any legal limitations on otherwise
+lawful investigative or prosecutorial activities or techniques utilized by the Department of Justice, or limit the
+prerogatives, choices, or decisions available to, or made by, the Department in its discretion.
+2
+  As used in this interim policy, the term ‘forensic genetic genealogical DNA analysis and searching,’ or ‘FGGS,’
+means the forensic genetic genealogical DNA analysis of a forensic or reference sample of biological material by a
+vendor laboratory to develop an FGG profile and the subsequent search of that profile in a publicly-available open-
+data personal genomics database or a direct-to-consumer genetic genealogy service.
+
+                                                          1
+Approved: 09.02.2019                                                                         Effective: 11.01.2019
+                                               II.        Application
+        This interim policy applies to: 1) all criminal investigations in which an investigative
+agency in the Department of Justice (‘investigative agency’) 3 has exclusive or concurrent
+jurisdiction of the crime under investigation and the agency has lawful custody, control, or
+authority to use a forensic sample for FGG/FGGS; or 2) any criminal investigation in which the
+Department provides funding to a federal, state, local, or tribal agency to conduct FGG/FGGS; or
+3) any criminal investigation in which Department employees or contractors conduct
+genealogical research on leads generated through the use of FGGS; or 4) any federal agency or
+any unit of state, local, or tribal government that receives grant award funding from the
+Department that is used to conduct FGG/FGGS. 4
+
+                                                III.     Background
+
+    a. STR DNA Typing and CODIS
+      Forensic DNA typing has historically been used to compare 13-20 STR DNA markers 5
+between a forensic sample 6 and one or more reference samples. 7 When a suspect’s identity is
+unknown, a participating crime laboratory may upload a forensic profile 8 into the FBI’s
+Combined DNA Index System (CODIS). CODIS is a law enforcement database that compares
+DNA profiles derived from forensic samples to those of known offenders.
+         CODIS was created by the DNA Identification Act of 1994, Pub. L. No. 103-322 (1994),
+codified at 34 U.S.C. § 12592. This legislation authorized the FBI to create and maintain a
+national database comprised of designated DNA indices that are routinely searched against one
+another. If a CODIS search results in a confirmed match between a forensic profile and a known
+offender, a law enforcement lead is generated and the name of the matching offender is released.
+If the search does not result in a confirmed match, no lead is generated.
+
+
+
+
+3
+  As used in this interim policy, the term ‘investigative agency’ includes any federal, state, local, or tribal law
+enforcement agency that receives funding from the Department of Justice to conduct FGG/FGGS.
+4
+  The Department will implement this policy under its federal grant programs (as applicable) through the inclusion
+of a specific condition(s) in federal awards.
+5
+  STR DNA typing is a widely-used forensic DNA technology that examines 13-20 (or more) genetic locations on
+the non-sex chromosomes that contain 2 to 6 base-paired segments known as nucleotides, which tandemly repeat at
+each location. A ‘marker’ is a genetic locus, or location.
+6
+  A ‘forensic sample’ is biological material reasonably believed by investigators to have been deposited by a
+putative perpetrator and that was collected from a crime scene, a person, an item, or a location connected to the
+criminal event. For purposes of this interim policy, the term ‘forensic sample’ also includes the unidentified human
+remains of a suspected homicide victim.
+7
+  A ‘reference sample’ is biological material from a known source.
+8
+  As used in this interim policy, ‘forensic profile’ means an STR DNA typing result, and an STR and/or
+mitochondrial DNA typing result for unidentified human remains, derived from a forensic sample.
+
+                                                         2
+Approved: 09.02.2019                                                                        Effective: 11.01.2019
+    b. Forensic Genetic Genealogical DNA Analysis and Searching
+       Forensic genealogy is law enforcement’s use of DNA analysis combined with traditional
+genealogy research to generate investigative leads for unsolved violent crimes. Forensic genetic
+genealogical DNA analysis (‘FGG’) differs from STR DNA typing in both the type of
+technology employed and the nature of the databases utilized.
+        FGG examines more than half a million single nucleotide polymorphisms 9 (‘SNPs’),
+which replace the STR DNA markers analyzed in traditional forensic DNA typing. These SNPs
+span the entirety of the human genome. This allows scientists to identify shared blocks of DNA
+between a forensic sample and the sample donor’s potential relatives. Recombination or
+reshuffling of the genome is expected as DNA from each generation is passed down, resulting in
+larger shared blocks of identical DNA between closer relatives and shorter blocks between more
+distant relatives. Due to predicted levels of recombination between generations, it is possible to
+analyze these blocks of genetic information and make inferences regarding potential familial
+relationships.
+        Department laboratories currently do not analyze SNPs during forensic DNA casework.
+Thus, in appropriate cases, it is necessary to outsource biological material to vendor laboratories
+that perform FGG. 10 After a forensic or reference sample is genotyped by a vendor laboratory,
+the resulting FGG profile 11 is entered into one or more publicly-available open-data personal
+genomics DNA databases or direct-to-consumer genetic genealogy services (‘DTC service(s)’) 12
+(collectively referred to herein as ‘GG service(s)’). The FGG profile is then compared by
+automation against the genetic profiles of individuals who have voluntarily submitted their
+biological samples or entered their genetic profiles into these GG services (‘service users’). A
+computer algorithm is used to evaluate potential familial relationships between the (forensic or
+reference) sample donor and service users.
+
+        It is important to note that personal genetic information is not transferred, retrieved,
+downloaded, or retained by GG service users — including law enforcement — during the
+automated search and comparison process. In addition, the investigative use of FGGS involves
+different DNA technologies, genetic markers, algorithms, and databases from those used by
+
+
+9
+  ‘Single nucleotide polymorphisms’ are DNA sequence variations that occur when a single nucleotide (A, T, G, or
+C) in a genomic sequence is altered. These variations may be used to distinguish people for purposes of biological
+relationship testing.
+10
+   Contracts with vendor laboratories for FGG services should be reviewed by legal counsel to ensure that they
+contain appropriate language requiring maintenance of privacy and security controls for handling biological
+samples, FGG profiles, and other information and data both submitted to, and generated by, those vendor
+laboratories.
+11
+   The term ‘FGG profile’ means the SNP-based genetic profile generated from a forensic or reference sample by a
+vendor laboratory for the purpose of conducting FGGS.
+12
+   Direct-to-consumer genetic genealogy services are companies that offer a variety of DNA genomics tests and/or
+genetic genealogy services directly to the public (rather than through clinical health care providers), typically via
+customer access to secure online websites.
+
+                                                          3
+Approved: 09.02.2019                                                                         Effective: 11.01.2019
+CODIS. Information and data derived from FGGS is not, and cannot be, uploaded, searched, or
+retained in any CODIS DNA Index.
+
+                                                  IV.      Limitations
+
+        If the search of an FGG profile results in one or more genetic associations, 13 the GG
+service typically generates and provides the service user with a list of genetically associated
+service usernames along with an estimated relationship and (in some cases) the amount of DNA
+shared by those individuals. A genetic association means that the donor of the (forensic or
+reference) sample may be related to a service user. However, information derived from genetic
+associations is used by law enforcement only as an investigative lead. Traditional genealogy
+research and other investigative work is needed to determine the true nature of any genetic
+association.
+
+         A suspect shall not be arrested based solely on a genetic association generated by a GG
+service. If a suspect is identified after a genetic association has occurred, STR DNA typing must
+be performed, and the suspect’s STR DNA profile must be directly compared to the forensic
+profile previously uploaded to CODIS. 14 This comparison is necessary to confirm that the
+forensic sample could have originated from the suspect.
+
+                                                V.        Case Criteria
+        Investigative agencies may initiate the process of considering the use of FGGS when a
+case involves an unsolved violent crime 15 and the candidate forensic sample 16 is from a putative
+perpetrator, 17 or when a case involves what is reasonably believed by investigators to be the
+unidentified remains of a suspected homicide victim (‘unidentified human remains’). In
+addition, the prosecutor, as defined in footnote twenty of this interim policy, may authorize the
+investigative use of FGGS for violent crimes or attempts to commit violent crimes other than
+homicide or sexual offenses (while observing and complying with all requirements of this
+
+
+13
+   A ‘genetic association’ is determined by the amount of DNA shared between two individuals whose genetic
+profiles (including, in some cases, an FGG profile) have been entered into a GG service. This amount is measured
+and reported in centiMorgans. In general, the more DNA shared between two individuals, the higher the number of
+centiMorgans and the closer the genetic kinship relationship.
+14
+   Manual comparison is sufficient.
+15
+   As used in this interim policy, the term ‘violent crime’ means any homicide or sex crime, including a homicide
+investigation during which FGGS is used in an attempt to identify the remains of a suspected homicide victim. It
+also includes other serious crimes and criminal offenses designated by a GG service for which investigative use of
+its service by law enforcement has been authorized by that service.
+16
+   A ‘candidate forensic sample’ is: 1) the remaining portion of a forensic sample or extract being considered for
+FGGS, and from which a forensic profile was previously derived and uploaded to CODIS; or 2) one or more
+additional forensic samples or extracts from the same case that share the same forensic profile(s) as that derived
+from the forensic sample(s) uploaded to CODIS.
+17
+   A ‘putative perpetrator’ is one or more criminal actors reasonably believed by investigators to be the source of, or
+a contributor to, a forensic sample deposited during, or incident to, the commission of a crime.
+
+                                                           4
+Approved: 09.02.2019                                                                          Effective: 11.01.2019
+interim policy) when the circumstances surrounding the criminal act(s) present a substantial and
+ongoing threat to public safety or national security. Before an investigative agency may attempt
+to use FGGS, the forensic profile derived from the candidate forensic sample must have been
+uploaded to CODIS, and subsequent CODIS searches must have failed to produce a probative
+and confirmed DNA match.
+        The investigative agency with jurisdiction of either the crime or the location where the
+unidentified human remains were discovered (if different) must have pursued reasonable
+investigative leads 18 to solve the case or to identify the unidentified human remains. Finally,
+when applicable, relevant case information must have been entered into the National Missing and
+Unidentified Persons System (‘NamUs’) and the Violent Criminal Apprehension Program
+(‘ViCAP’) national database. 19
+
+                                       VI.       Investigative Collaboration
+        If each of the criteria set forth in Section V has been satisfied, the investigative agency
+shall contact a designated official at the CODIS laboratory (‘designated laboratory official’ or
+‘DLO’) that uploaded the forensic profile to CODIS. The DLO must determine if the candidate
+forensic sample is from a single source contributor or is a deduced mixture. The DLO will also
+assess the candidate forensic sample’s suitability (e.g., quantity, quality, degradation, mixture
+status, etc.) for FGG and advise the investigative agency about the results of that evaluation. In
+addition, the DLO may advise the investigative agency of any reasonable scientific alternatives
+to FGGS, given the nature and condition of the candidate forensic sample, and the availability of
+other DNA technologies or techniques. The investigative agency shall document its consultation
+with the DLO.
+        After consulting with the DLO, the investigative agency shall contact the prosecutor. 20
+The investigative agency shall advise the prosecutor of the nature and status of the investigation,
+the results of the DLO’s evaluation of the candidate forensic sample, and any reasonable
+scientific alternatives to FGGS provided by the DLO. 21 After discussing these issues, and based
+on the information provided, the prosecutor and the investigative agency must agree that the
+
+18
+   ‘Reasonable investigative leads’ are credible, case-specific facts, information, or circumstances that would lead a
+reasonably cautious investigator to believe that their pursuit would have a fair probability of identifying a suspect.
+19
+   This latter requirement only applies if the case meets relevant ViCAP case entry criteria.
+20
+   As used in this interim policy, the term ‘prosecutor’ refers, as applicable, to the Assistant Attorney General,
+United States Attorney, state or local prosecuting attorney, or state attorney general (or his or her designee), with
+jurisdiction of either the crime under investigation or the location where the unidentified human remains were
+discovered (if different). When the Department of Justice and one or more state or local prosecuting authorities
+have concurrent jurisdiction of the crime(s) under investigation, the ‘prosecutor’ means the Assistant Attorney
+General, United States Attorney, or the state or local prosecuting official whose office will prosecute the case in the
+event that charges are filed.
+21
+   If circumstances permit, it is best practice to have the DLO join (telephonically or otherwise) this meeting. The
+DLO’s participation can help ensure provision of the most complete and detailed information possible regarding
+sample status, testing options, and possible alternatives to FGGS. This information can, in turn, help optimize
+subsequent investigative decisions.
+
+                                                           5
+Approved: 09.02.2019                                                                           Effective: 11.01.2019
+candidate forensic sample is suitable for FGG, and that FGGS is a necessary and appropriate step
+at that stage of the investigation to develop investigative leads or to identify the unidentified
+human remains. If agreement is reached on these points, FGGS may proceed.
+
+                                           VII.     Investigative Caution
+        Investigative agencies shall identify themselves as law enforcement to GG services and
+enter and search FGG profiles only in those GG services that provide explicit notice to their
+service users and the public that law enforcement may use their service sites 22 to investigate
+crimes or to identify unidentified human remains. The investigative agency shall, if possible,
+configure service site user settings that control access to FGG profile data and associated account
+information in a manner that will prevent it from being viewed by other service users.
+
+        In certain cases, the genetic association of an FGG profile with a GG service user, in
+conjunction with subsequent genealogy research, may identify one or more third parties 23 who
+may have a closer kinship relationship to the donor of the forensic sample than the associated
+GG service user. In such cases, the acquisition of reference samples from these third parties for
+the purpose of conducting FGGS may help the investigative agency identify the donor of the
+forensic sample.
+        An investigative agency must seek informed consent from third parties before collecting
+reference samples that will be used for FGGS, unless it concludes that case-specific
+circumstances provide reasonable grounds to believe that this request would compromise the
+integrity of the investigation. If that determination is made, the investigative agency shall
+consult with, and receive approval from, the prosecutor 24 before covertly collecting any
+reference samples that will be used for FGGS. The investigative agency shall also consult with
+the DLO, who may provide guidance to investigators about the type and nature of biological
+samples that may prove most conducive to FGG analysis. Covert collection shall be conducted
+in a lawful manner. In addition, a search warrant shall be obtained by the investigative agency
+before a vendor laboratory conducts FGG analysis on any covertly-collected reference sample.
+       Investigative agencies shall use biological samples and FGG profiles only for law
+enforcement identification purposes and shall take all reasonable and necessary steps and
+precautions to ensure that same limited use by others who have authorized access to those
+samples and profiles. Biological samples and FGG profiles shall not be used by investigative
+
+
+22
+   The term ‘service site’ means the online web page and content of a GG service.
+23
+   As used in this interim policy, the term ‘third party’ means a person who is not a suspect in the investigation.
+24
+   Before authorization is granted, the prosecutor should notify and consult with the prosecutor in the jurisdiction
+where the sample will be covertly collected (if different) to ensure that all applicable legal authorities and local
+procedures relevant to sample acquisition are followed. When the Department of Justice and one or more state or
+local prosecuting authorities have concurrent jurisdiction of the crime(s) under investigation, the ‘prosecutor’ means
+the Assistant Attorney General, United States Attorney, or the state or local prosecuting official whose office will
+prosecute the case in the event that charges are filed.
+
+                                                          6
+Approved: 09.02.2019                                                                         Effective: 11.01.2019
+agencies, vendor laboratories, GG services, or others to determine the sample donor’s genetic
+predisposition for disease or any other medical condition or psychological trait.
+        FGGS is a law enforcement technique used to generate investigative leads. Investigative
+agencies shall not arrest a suspect based solely on a genetic association generated by a GG
+service. Traditional genealogy research and other investigative work is required to determine the
+true nature of any genetic association.
+
+                           VIII. Sample and Data Control and Disposition
+       All FGG profiles and GG service account information and data shall be treated as
+confidential government information consistent with any applicable laws, regulations, policies,
+and procedures. These materials are subject to transfer and disclosure by Department employees
+and contractors only during the discharge of their official duties and only for authorized
+purposes.
+        If a suspect is arrested and charged with a criminal offense while FGG is in progress, the
+investigative agency shall promptly contact the relevant vendor laboratory or DTC service and
+direct that all testing cease at a point in time when the (forensic or reference) sample can be
+preserved. The investigative agency shall also request that the sample, extract, 25 and amplicon 26
+be returned directly to the submitting law enforcement agency or custodial CODIS laboratory, as
+applicable. The investigative agency shall document its request and compliance by the vendor
+laboratory or DTC service.
+        If a suspect is arrested and charged with a criminal offense after an FGG profile has been
+entered into one or more DTC services, the investigative agency shall make a prompt formal
+request that all FGG profiles and associated account information and data held by any such
+service be removed from its records and provided directly to the investigative agency. 27 The
+investigative agency shall document its request and compliance by the DTC service(s). All FGG
+profiles, account information, and data shall be retained by the investigative agency for potential
+use during prosecution and subsequent judicial proceedings.
+       If a suspect is arrested and charged with a criminal offense after an FGG profile has been
+entered into an open-data personal genomics DNA database, the investigative agency shall
+promptly remove the FGG profile and all associated account information and data from the
+database. 28 The investigative agency shall document the removal of this information and data. It
+
+
+25
+   ‘Extract’ is the total amount of cellular DNA isolated from a biological sample.
+26
+   ‘Amplicon’ is the total amount of the targeted DNA segment or sequence generated by the PCR amplification
+process.
+27
+   These requests should be made only after the suspect’s known STR DNA profile has been manually compared to
+the forensic profile previously uploaded to CODIS and it has been determined that the profiles match.
+28
+   The profile, information, and data should be removed only after the suspect’s STR DNA profile has been
+manually compared to the forensic profile previously uploaded to CODIS and it has been determined that the
+profiles match.
+
+                                                      7
+Approved: 09.02.2019                                                                   Effective: 11.01.2019
+shall be retained by the investigative agency for potential use during prosecution and subsequent
+judicial proceedings.
+        Subject to applicable law, in all cases that result in a criminal prosecution, reference
+samples obtained from third parties for FGGS (including all extracts and amplicon), all
+derivative FGG profiles, and all GG service account information and data shall be destroyed by
+the investigative agency only after the entry of an appropriate judicial order. The investigative
+agency shall document the authorized destruction of these samples, profiles, information, and
+data.
+         Subject to applicable government information retention schedules, if FGGS does not
+result in an arrest and the filing of criminal charges, the investigative agency shall promptly
+destroy all third-party reference samples (including all extracts and amplicon), all derivative
+FGG profiles, and all GG service account information and data after their investigative use is
+complete. The investigative agency shall document the destruction of these samples, profiles,
+information, and data.
+
+                                 IX.    Collection of FGGS Metrics
+        Each Department component that either uses or funds another agency to use FGG/FGGS
+for criminal investigative purposes, or that provides any unit of federal, state, local, or tribal
+government with grant award funding that is used by a grantee to conduct FGG/FGGS for
+criminal investigative purposes, shall collect and retain the following information on an annual
+basis: 1) the type of crime investigated; 2) whether FGG/FGGS was conducted on a forensic
+sample or a reference sample; 3) the type of forensic sample subjected to FGG, and a description
+of the total amount, condition, and concentration of that sample (e.g., single source, mixed
+profile, degradation status, etc.); 4) whether FGG analysis resulted in a searchable profile; 5) the
+identity of the vendor laboratory used to conduct FGG and the GG service(s) used to search the
+FGG profile; 6) whether the investigation resulted in an arrest that was based, in part, on the use
+of FGGS; and 7) the total amount of federal funding used to conduct FGG/FGGS in each case.
+
+
+
+
+                                                 8
+Approved: 09.02.2019                                                           Effective: 11.01.2019
+

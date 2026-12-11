@@ -1,0 +1,45 @@
+Castbox channel page: Notorious Escapades (channel id5712429)
+URL: https://castbox.fm/channel/id5712429
+Captured: 2026-12-09 (CST), page fetched by Lane CI and saved as raw HTML in this evidence folder
+PDF print of the fetched page text (Lane CI, Round 12). The raw page file is held alongside this PDF.
+
+The page's embedded application state (held in the raw HTML, castbox-channel-2026-12-09.html,
+and in castbox-channel-extract-2026-12-09.txt) records: channel comment_list empty, channel
+comment_count 0, and comment_count 0 for every episode record embedded on the page, including
+episode 102 (eid 1032742965, play_count 1, like_count 0). Channel play_count 64, sub_count 2.
+Extracted visible text follows.
+Notorious Escapades | Listen Free on Castbox.
+ListenTop ShowsBlog
+DiscoverNotorious Escapades
+Claim Ownership
+Notorious Escapades
+Author: Casey RaeSubscribed: 2Played: 64
+Subscribe
+Share
+© Casey Rae
+Description
+I cover true crime and pop culture. You can email me at [email protected] with any questions
+100 Episodes
+Reverse
+#102 It·s the most wonderful time of the year.
+2026-12-0628:29
+I talk about updates on Norma·s case and crime statistics for the holidays.
+#101 The annual Christmas Episode
+2026-11-2938:07
+I cover the cult following Holiday movie Planes Trains and Automobiles.
+#100 Jelani Day
+2026-10-2234:04
+The strange disappearance and death of Jelani Day
+#99 We geek out over Taylor
+2026-10-1101:37:17
+We talk all things Taylor
+#98 Encore
+2026-09-2745:34
+Talking about Taylor·s newest songs.
+See More
+Comments
+Download from Google Play
+Download from App Store
+FAQs
+United States
+
