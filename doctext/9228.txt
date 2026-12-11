@@ -1,0 +1,2 @@
+moved_file_name	origin_path	origin_lane_or_round	reason_for_grade
+g7-02-wetmercra-reel-false-positive-capture-2026-12-09.txt	round-12-back-rooms/lane-ch-other-indexes/evidence/02-wetmercra-reel-false-positive-capture-2026-12-09.txt	Round 12, Lane CH (Group 7 row 26)	Not relevant: the register row itself records the Wetmercra reel hit as a ruled out false positive, logged only so it is not chased again; it bears on neither the victim, the night, the scene, any person in the paper, any agency, nor any tip.

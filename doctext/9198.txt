@@ -1,0 +1,6 @@
+20180817235527 http://rochesterilpolice.com/2015-crime-stats 200 text/html O7THPE74INAUNRBFPZ24CK6SDVX33OAA
+20181104020930 http://rochesterilpolice.com:80/2015-crime-stats 200 text/html MLWJVZXC7TDCPJNPWPUSY7UKI647BCIH
+20181105030204 http://rochesterilpolice.com:80/2015-crime-stats 200 text/html HEOFCHM35KSL5CX4WNERYTMQ6BN7B775
+20190105040209 http://rochesterilpolice.com:80/2015-crime-stats 200 text/html VZGOJHFOOVRJHHEG3FNOKK6FHAQK7WBY
+20190306183640 http://rochesterilpolice.com:80/2015-crime-stats 200 text/html 5A45B2IV4F7HXB3OOGXR2SEX2QLWJOT6
+20190506154658 http://rochesterilpolice.com:80/2015-crime-stats 200 text/html DZTPITFT3AHIPJN3Z33KSIN45RLLOS3B
