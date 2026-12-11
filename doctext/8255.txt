@@ -1,0 +1,795 @@
+{
+ "wayback-01-20230407101540.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": false,
+   "Pippenger": false,
+   "Patricia Abu": false,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "SG08-8065",
+   "SG18-20717"
+  ],
+  "bianco_remains": false,
+  "section_lines": 153
+ },
+ "wayback-02-20230605065734.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": false,
+   "Pippenger": false,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737"
+  ],
+  "bianco_remains": false,
+  "section_lines": 161
+ },
+ "wayback-03-20230609021631.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": false,
+   "Pippenger": false,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737"
+  ],
+  "bianco_remains": false,
+  "section_lines": 161
+ },
+ "wayback-04-20231206044442.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": false,
+  "section_lines": 176
+ },
+ "wayback-05-20231208003251.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": false,
+  "section_lines": 176
+ },
+ "wayback-06-20231214204825.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": false,
+  "section_lines": 176
+ },
+ "wayback-07-20240222132920.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": false,
+  "section_lines": 179
+ },
+ "wayback-08-20240520162458.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": false,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 209
+ },
+ "wayback-09-20240523185120.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": false,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 209
+ },
+ "wayback-10-20240726211151.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 222
+ },
+ "wayback-11-20240812145032.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 222
+ },
+ "wayback-12-20240911005617.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 226
+ },
+ "wayback-13-20241206024104.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 226
+ },
+ "wayback-14-20250224161032.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 226
+ },
+ "wayback-15-20250316130115.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 227
+ },
+ "wayback-16-20250323150528.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 227
+ },
+ "wayback-17-20250525023740.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-18-20250912104628.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-19-20251127041147.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-20-20251208111104.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-21-20260207073427.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-22-20260214233456.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-23-20260422093056.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-24-20260426031025.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-25-20260722204205.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "wayback-26-20260811221605.html": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ },
+ "cc-20240222132920.warc.txt": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": false,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": false,
+   "Buecker": false,
+   "Louis Silotto": false,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C89-601",
+   "SG08-8065",
+   "SG18-20717",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": false,
+  "section_lines": 179
+ },
+ "cc-20261115065940.warc.txt": {
+  "lipskis": 0,
+  "norma_wb": 0,
+  "known_present": {
+   "Mike Schmidt": true,
+   "Michael E. Dunn": true,
+   "Michelle Bianco": true,
+   "Misty": true,
+   "Pippenger": true,
+   "Patricia Abu": true,
+   "Brenda S. Bottoms": true,
+   "Buecker": true,
+   "Louis Silotto": true,
+   "Lipskis": false
+  },
+  "case_numbers": [
+   "C87003619",
+   "C89-601",
+   "SG08-8065",
+   "SG16-21699",
+   "SG18-20717",
+   "SG22-12342",
+   "SG71-15",
+   "SG81-39068",
+   "SG96-23737",
+   "SG98-8799"
+  ],
+  "bianco_remains": true,
+  "section_lines": 76
+ }
+}

@@ -1,0 +1,2 @@
+ERROR HTTP Error 503: Service Unavailable
+https://web.archive.org/cdx/search/cdx?url=rochesterilpolice.com/june-2014-police-beat*&fl=timestamp,original,statuscode,mimetype,digest

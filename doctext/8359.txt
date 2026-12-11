@@ -1,0 +1,29 @@
+WARC/1.0
+WARC-Type: response
+WARC-Date: 2019-01-24T00:14:39Z
+WARC-Record-ID: <urn:uuid:cb4c8883-2c21-4df6-8478-b0495a48e6b0>
+Content-Length: 610
+Content-Type: application/http; msgtype=response
+WARC-Warcinfo-ID: <urn:uuid:3e5a1675-e6fe-46c0-b5be-39c0d3f5ba4e>
+WARC-Concurrent-To: <urn:uuid:fb4157a4-d6a4-4e87-b515-657afea80f34>
+WARC-IP-Address: 74.121.180.5
+WARC-Target-URI: http://www.cashfortips.us/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases
+WARC-Payload-Digest: sha1:75PWXHRW7ULNE273GQCWYMEVBGXWVE66
+WARC-Block-Digest: sha1:PNU2K7IEPPLHM5TTPA2CQIZPQRIE6Q2I
+WARC-Identified-Payload-Type: text/html
+
+HTTP/1.1 307 Moved Temporarily
+Content-Type: text/html; charset=UTF-8
+Location: https://www.cashfortips.us/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases
+Server: 
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-ASPNET-VERSION: 
+X-POWERED-BY: 
+X-ASPNETMVC-VERSION: 
+Date: Thu, 24 Jan 2019 00:14:29 GMT
+Content-Length: 227
+
+<head><title>Document Moved</title></head>
+<body><h1>Object Moved</h1>This document may be found <a HREF="https://www.cashfortips.us/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases">here</a></body>
+

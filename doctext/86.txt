@@ -1,0 +1,140 @@
+# Lane F: Leadership Pattern Record
+## How the Sangamon County Sheriff's Office handled Lt. Andrew J. Henton, assembled from the existing record only
+
+Lane: F, Henton and Lipskis investigation opened December 9, 2026
+Assembled: December 9, 2026
+Scope: This lane assembles the existing workspace record and the published reports named in the assignment. It draws no new conclusions beyond the paper. Nothing was sent in this lane.
+Label key: DOCUMENTED means a named source states it as fact or quotes an official record or statement. REPORTED means a news outlet reported it, attributed as shown. ALLEGED means a claim by a source, reported as a claim. NOT FOUND means no item was found in the sources and files named, not that no record exists anywhere.
+Office head: Sheriff Paula Crouch, Sangamon County Sheriff's Office. DOCUMENTED in every source below and in the Sheriff's Office swearing in and release material cited in the Peters investigation files.
+
+## 1. The crash, in the record
+
+* DOCUMENTED: About 8:45 to 8:47 a.m., September 24, 2026, Lt. Andrew J. Henton, 36, off duty, driving an office issued Ford F-150, turned left from South Ninth Street onto East Monroe Street on a green light, outside the Sangamon County Complex, and struck a man in the marked crosswalk. He stopped immediately, checked on the man, and radioed for help. Sources: SJ-R, October 1 and October 2, 2026; Capitol City Now, October 2, 2026; Illinois Times, October 2 to 3, 2026; WCIA, October 2, 2026. Workspace record: Peters goal, hidden_files/w4-laneU2-roster-crosscheck.md, Section 2.3, and hidden_files/bs4-crumb-followups.md, Crumb 2.
+* DOCUMENTED: Springfield Police Department handled the investigation and cited Henton for failure to yield to a pedestrian in a crosswalk. Sources: all four outlets above.
+* DOCUMENTED: The pedestrian was a man in his 40s or 50s, described as unhoused, name never released in any source found. He was taken to Springfield Memorial Hospital. Sources: SJ-R, October 2 and October 15, 2026; Illinois Times, October 2026 and November 24, 2026.
+* DOCUMENTED: A source told SJ-R that Henton was on his way to a meeting with Crouch when it happened. Label: REPORTED, single source, SJ-R, October 1, 2026. No other outlet in the record repeats it.
+
+### The county wording against the crash report
+
+These two characterizations sit side by side in the record and both are carried here, exactly as the Peters roster lane directed.
+
+* County wording, DOCUMENTED: The Sheriff's Office, through county spokesperson Jeff Wilhite, said Springfield Police told the office the pedestrian's injuries were believed to be "non-life-threatening," in the spelling used by Capitol City Now, October 2, 2026, and "non-life-threating" in the Illinois Times rendering of the same statement, October 2026. WCIA, October 2, 2026, rendered Wilhite's version as: the office learned via Springfield Police that the pedestrian "is expected to be ok."
+* Crash report facts, DOCUMENTED: The Springfield Police crash report, obtained by SJ-R under FOIA, recorded 14 broken ribs and a lacerated kidney for the pedestrian. The report also acknowledged that while Henton had a green light, the pedestrian in the crosswalk had the right of way. Sources: SJ-R, October 2, 2026, and October 15, 2026.
+* NOT FOUND: No update on the pedestrian's condition, no civil suit by the pedestrian, and no later injury statement from the office, in any source searched in the Peters lanes through December 3, 2026. Source: bs4-crumb-followups.md, Crumb 2.
+* Social media characterizations of the injuries, including a ruptured spleen, are ALLEGED only. Illinois Times, October 2026 and November 24, 2026, attributes them to social media posts and does not adopt them. The SPD crash report items above are the documented injury record in this file.
+
+### What the office said about the crash itself
+
+* DOCUMENTED: The office called the crash an "unfortunate accident" and wished the pedestrian a speedy recovery. Sources: county news release of October 2, 2026, as carried by SJ-R, Capitol City Now, Illinois Times, and WCIA, all October 2 to 3, 2026.
+* DOCUMENTED: The office said its review of the dashcam and in car footage showed Henton was not using his phone or computer and there were no other distractions inside the vehicle at the time. Source: the same October 2, 2026 release, all four outlets.
+* DOCUMENTED: The office released two dashcam videos on October 2, 2026, eight days after the crash. Sources: SJ-R, Capitol City Now, Illinois Times, October 2 to 3, 2026.
+* DOCUMENTED: On October 13, 2026, County Board member Reggie Guyton publicly questioned why the office took over a week to address the crash publicly. Chief Deputy John Hayes, sitting in for Sheriff Crouch, answered that public handling was on "a case-by-case basis" and that for this crash the office wanted to wait until Springfield Police, the responding agency, had everything complete. Source: SJ-R, October 15, 2026.
+* DOCUMENTED: Witness Vanessa Knox said Sheriff Crouch and other Sheriff's Office officials arrived at the crash scene. Sources: SJ-R, October 1, 2026; Illinois Times, October 2026. No statement by Crouch herself about the crash appears in any published report fetched for this lane. Label for a Crouch statement on Henton: NOT FOUND.
+
+### Court status in the record
+
+* DOCUMENTED: October 15, 2026, first appearance before Associate Judge Rudolph Braud. Henton did not appear. His attorney Charles Kenney entered a not guilty plea on his behalf. Pretrial set for January 11, 2027. Sources: SJ-R, October 15, 2026; Capitol City Now via WAND, October 15, 2026; WCIA, October 16, 2026.
+* DOCUMENTED, single attributed line: SJ-R, October 1, 2026: "According to records, Henton was cited for failure to reduce speed in 2024." No case number, court, or disposition for that 2024 citation was found in any lane. Sources: w4-laneU2-roster-crosscheck.md, Section 2.3; bs4-crumb-followups.md, Crumb 2. It is carried here only as that one attributed line.
+
+## 2. Leave and discipline: the three published statements
+
+The assignment's core item is answered on the public record three times, in the office's own spokesman and in one paper's own voice. All three are DOCUMENTED as published statements.
+
+1. SJ-R, October 1, 2026: Henton "is not on leave of duty," said Sangamon County spokesman Jeff Wilhite. Fetched in full for this lane, December 9, 2026.
+2. Capitol City Now, October 2, 2026: "A county spokesman said Henton was neither placed on leave nor suffered any other repercussions from the sheriff's department." Fetched in full for this lane, December 9, 2026. The same no leave status is restated in Capitol City Now via WAND, October 15, 2026: "Henton is not on leave, officials said."
+3. Illinois Times, November 24, 2026, in the Sunley article, in the paper's own voice: "Henton didn't face discipline by his employer." Fetched in full for this lane, December 9, 2026.
+
+* NOT FOUND: Any internal affairs outcome for Henton, any later discipline, and any reporting of any kind on Henton after the October 15, 2026 plea coverage, in the sources searched in bs4-crumb-followups.md through December 3, 2026.
+* NOT FOUND: Any statement in the fetched reports that an internal affairs investigation into Henton was opened. The record shows an SPD investigation of the crash and a county dashcam review. It does not show an IA case. That question is one of the items the pending FOIA in Section 4 asks about.
+
+## 3. What each published report says the office said or declined to say
+
+### SJ-R (State Journal-Register)
+
+* October 1, 2026, "Lieutenant with sheriff's office cited for hitting pedestrian": the office, through Wilhite, said Henton was off duty, was driving his office issued Ford F-150, and is not on leave of duty. The article records no discipline statement beyond the no leave statement. It also carries the 2024 failure to reduce speed line and notes SJ-R had filed its own FOIA to the City of Springfield.
+* October 2, 2026, "Video shows lieutenant hitting pedestrian with vehicle": the office's October 2 release is the source for the dashcam release, the no phone or computer and no distractions finding, the "unfortunate accident" wording, and the citation. This article is also the one that puts the SPD crash report injuries, 14 broken ribs and a lacerated kidney, on the record against the county's non life threatening wording.
+* October 15, 2026, board meeting article: the office, through Chief Deputy Hayes, explained the week long delay as a case by case choice to wait for SPD to finish. No discipline announcement came out of that meeting in the reporting. Source for that negative: bs4-crumb-followups.md, Crumb 2.
+* Paywall note: SJ-R did not block this lane. All three articles were fetched as text on December 9, 2026. See Section 6.
+
+### Capitol City Now
+
+* October 2, 2026, "Video appears to support cop's failure-to-yield accident": carries the county release, the non life threatening wording attributed to Springfield Police through the release, and the strongest no consequences sentence in the record, quoted in Section 2 above.
+* October 15, 2026, via WAND, "Not guilty plea in deputy-pedestrian accident": restates "Henton is not on leave, officials said," and repeats the county's not life threatening characterization and "unfortunate accident" wording. It records no other office statement on discipline.
+
+### Illinois Times
+
+* October 2 to 3, 2026, "Sheriff's office releases video of officer striking pedestrian with his vehicle": carries the office statement through Jeff Wilhite, identified there as assistant county administrator, including the non life threatening wording, the statement that the office sought the victim's hospital status and was denied the information, and the "unfortunate accident" line. It records no leave or discipline statement. It also records that Illinois Times had asked Springfield Police for information several times and was told to file a FOIA.
+* November 24, 2026, "Sheriff's deputy receives multiple citations" (the Sunley article): restates, in the paper's own voice, that Henton did not face discipline by his employer, and that Wilhite said in October that Springfield Police told the office the man suffered non life threatening injuries.
+
+### WCIA
+
+* October 2, 2026, "Sangamon County Sheriff's Lieutenant ticketed for hitting pedestrian in squad car": carries Wilhite's account only: Henton stopped, checked on the pedestrian, and radioed for help; the office learned via Springfield Police that the pedestrian "is expected to be ok"; the footage review found no phone or computer use and no other distractions; "unfortunate accident." It records no statement on leave or discipline, in either direction. It also records that Springfield Police deferred all media inquiries to the Sheriff's Office.
+* October 16, 2026, plea article: repeats the "unfortunate accident" classification and the January 11 court date. No leave or discipline statement.
+
+## 4. The comparison record inside the same office
+
+### Deputy Nicholas Sunley
+
+* DOCUMENTED: November 19, 2026, about 10:50 p.m., off duty, on his own Harley Davidson motorcycle on Illinois Route 4 south of Washington Street, Sunley, 24, sideswiped a Chevrolet van while passing, did not stop, was found at his home by Illinois State Police, and was cited there. Seven citations: leaving the scene of an accident, failure to report an accident to police by the driver, failure to give aid or information, speeding, improper lane usage, disobeying a steady red traffic light, and failure to reduce speed to avoid an accident. No DUI was charged, and no impairment finding appears in any source. Sources: SJ-R, WCIA, Illinois Times, and Capitol City Now, November 23 to 24, 2026; workspace record in w4-laneU2-roster-crosscheck.md, Section 2.2, and bs4-crumb-followups.md, Crumb 1.
+* DOCUMENTED: The Sheriff's Office placed Sunley on leave, specified as paid leave by Illinois Times, pending an internal affairs investigation. The office's release, as carried by Illinois Times and Capitol City Now, November 23 to 24, 2026, said: "Deputy Sunley is currently on leave from his duties while the sheriff's office conducts an ongoing internal affairs investigation to determine whether any departmental policies were violated," and declined further detail "to protect the integrity of the ongoing investigation," while stating the office "remains committed to transparency and accountability."
+* DOCUMENTED: Sunley declined comment when contacted November 23, 2026. Source: Illinois Times, November 24, 2026.
+* NOT FOUND: Any disposition of the seven citations, any court date or plea, any IA conclusion, and any return to duty or separation for Sunley, in any source through December 3, 2026. Source: bs4-crumb-followups.md, Crumb 1.
+
+The contrast, stated only in the record's own terms: within the same office, in the same season, a deputy who left the scene of a property damage and self injury crash was put on leave within days with an IA investigation announced, and a lieutenant whose crash put a pedestrian in the hospital with 14 broken ribs and a lacerated kidney was, on the office spokesman's own statements, neither placed on leave nor given any other repercussions, a status restated as no discipline on November 24, 2026. Source for the pairing as a pattern item: bs4-crumb-followups.md, lane summary, and w4-laneU2-roster-crosscheck.md, Section 2.3, comparator note.
+
+### Probationary Deputy Matthew Klenke
+
+* DOCUMENTED: Klenke, a Sangamon County Sheriff's probationary deputy, was arrested by Illinois State Police for DUI on July 12, 2026, off duty in his personal vehicle, and resigned after the arrest. Illinois Times, November 24, 2026, states he resigned in July after the July 12 arrest and that he was hired in 2026. Capitol City Now reporting, as carried in w4-laneU1-spd-ia-unreported.md, states he resigned after the arrest and that there was no court record for the arrest in the electronic Sangamon County court records as of the July 2026 reporting.
+* NOT FOUND: Any statement in the record that the office required the resignation, and any disposition of the DUI. The record shows a resignation following an arrest, nothing more.
+
+### Luke Hildebrand, hiring comparator only
+
+* REPORTED: Hildebrand pleaded guilty to DUI in Sangamon County on September 22, 2023, while a Sherman PD officer, received court supervision, was suspended seven days by Sherman, and was then hired by the Sangamon County Sheriff's Office in April 2024 as a lateral hire, without Deputy Merit Commission review, per Capitol News Illinois, September 30 to October 1, 2024, resting on his Sherman personnel file obtained under FOIA. Source: w4-laneU2-roster-crosscheck.md, Section 2.1.
+* Label limit: The discipline in that item was Sherman's, not the Sheriff's. The Sheriff's Office item is the hiring decision itself. No Sheriff's Office statement about that hiring appears in the record assembled here.
+
+### The jail and DOJ agreement record, as it bears on leadership handling
+
+This lane was asked to include this material only where it bears on how the office's leadership handles matters. Two items meet that test, and both are about response, not about Henton.
+
+* DOCUMENTED: Atlas Gate Publishing's November 25, 2026 letter to Sheriff Paula Crouch, sent to sheriff@sangamonil.gov and verified in the Sent folder, put eleven questions on jail mental health tracking, staffing, and conflicting suicide attempt figures in the R008161, R008164, and R008166 productions, with a reply requested by December 5, 2026. Sources: the letter text at goals/sangamon-county-sheriff-foia-batches-jail-and-doj-agreement/files/Letter-Sheriff-tracking-and-suicide-count-DRAFT-2026-11-25.md (file name carries DRAFT; the send and the address were verified December 4, 2026, per memory record memory/2026-12-04.md), and the jail goal BUILD-NOTE.md.
+* DOCUMENTED: No reply from Crouch or her office had arrived at the December 5, 2026 deadline check, and a mailbox recheck on December 6, 2026 found no reply. Sources: memory/2026-12-05.md and memory/2026-12-06.md, as searched for this lane. The December 3, 2026 jail story therefore stated only that no reply had been received as of publication.
+* DOCUMENTED: The same jail goal records two DOJ related requests, R008184 and R008186, filed November 12, 2026 with a response date of November 19, 2026, as unanswered in the December 2 to 3, 2026 build record. Source: goals/sangamon-county-sheriff-foia-batches-jail-and-doj-agreement/files/BUILD-NOTE.md.
+* DOCUMENTED, background only: Lt. Mike Harth was named as the assigned DOJ complaint investigator, and the office said three times he was still seeking required training. Source: people index entry for Mike Harth, ~/memory/people/mike-harth.md, as injected for this lane. No fuller file on that item was pulled in this lane.
+* NOT FOUND in this lane: Any Henton, Sunley, or discipline material in the jail and DOJ goal folder. A grep of that folder for Henton and Sunley returned no handling record. The folder's Crouch items are the jail correspondence above and her signature on jail vendor documents, neither of which bears on the Henton handling.
+
+## 5. The pending paper: FOIA Letter 3, December 3, 2026
+
+* DOCUMENTED: Letter 3 of 4 in the bigger story batch, drafted December 3, 2026, addressed to the Sangamon County Sheriff's Office FOIA Officer, from Atlas Gate Publishing, atlasgatepublishing@gmail.com. Full text: goals/springfield-lt-charles-peters-dui-plea-investigation/files/foia-drafts-bigger-story-2026-12-03.md, Letter 3 of 4. Subject line as drafted: "FOIA request: internal affairs cases involving alcohol, DUI, and employee arrests, 2022 to 2026, including Deputy Nicholas Sunley and Lt. Andrew Henton."
+* Item 1 as drafted: a list or index of all internal affairs or professional standards cases opened from January 1, 2022 through the date of response in which the allegation involved alcohol use, driving under the influence, or the arrest or criminal charging of a Sheriff's Office employee, showing for each case the case number, the year opened, the allegation category, the finding, and any discipline imposed, with a names removed index expressly welcomed if names are withheld.
+* Item 2 as drafted, quoted in substance: records showing the internal affairs case number, status, and any leave or discipline outcome for Deputy Nicholas Sunley in connection with the November 19, 2026 off duty motorcycle incident for which he received seven citations, and for Lieutenant Andrew Henton in connection with the September 2026 crash at a Springfield crosswalk in which a pedestrian was seriously injured.
+* DOCUMENTED: Sent December 3, 2026, confirmed in the Sent folder. Status and due date in the tracking log: about December 10, 2026, five business days after receipt. Source: goals/springfield-lt-charles-peters-dui-plea-investigation/hidden_files/foia-tracking-log.md, Item 3.
+* Answer status as of December 9, 2026: NOT FOUND. The tracking log records responses received for Item 1 (Circuit Clerk, December 4, 2026, records declined as a practice) and Item 2 (City of Springfield, December 4, 2026, receipt reply, then the FOIA 49637 commercial purpose designation and fee letter). It records no response, extension, or production for Item 3, the Sheriff's Office letter, and no other file found in this lane records an answer to it. The due date, about December 10, 2026, had not yet passed on December 9, 2026, so the accurate status is: sent, answer not yet due, no answer in the record.
+
+## 6. Blocked routes and what is needed
+
+* SJ-R: NOT BLOCKED in this lane. The October 1, October 2, and October 15, 2026 articles were fetched as text on December 9, 2026. No paywall block was encountered on those three URLs.
+* No other route was blocked in this lane. Capitol City Now, Illinois Times, and WCIA all fetched as text.
+* Still unreachable on this record, carried from the Peters lanes and not retried here: the Sangamon Circuit Clerk's Clericus Magnus portal, which is the only complete route to the Henton docket, the Sunley citation dispositions, and any 2024 Henton citation record. What is needed: a live browser session or an in person clerk pull. Sources: w4-laneU2-roster-crosscheck.md, Section 1, and bs4-crumb-followups.md, opening method note.
+* NOT FOUND and needing records, not access: any IA file, IA index entry, or IA outcome for Henton or Sunley. What is needed: the Sheriff's Office answer to FOIA Letter 3, due about December 10, 2026.
+
+## 7. What this pattern record does and does not show
+
+What it shows, in the record's own terms:
+
+* DOCUMENTED: The handling of one 2026 crash by one office. A lieutenant, off duty in a county vehicle, seriously injured a pedestrian in a crosswalk on September 24, 2026, was cited by another agency, and, on the office spokesman's statements of October 1 and October 2, 2026, restated by Illinois Times on November 24, 2026, received no leave and no discipline or other repercussions from his employer.
+* DOCUMENTED: The office's public wording on the injuries, non life threatening, sits in the same record as the responding agency's crash report, 14 broken ribs and a lacerated kidney, obtained by SJ-R under FOIA.
+* DOCUMENTED: The office's public response came eight days after the crash, a delay a County Board member questioned on the record on October 13, 2026, and the office explained as a case by case choice.
+* DOCUMENTED: In the same office and season, a deputy was put on paid leave within days of receiving citations, with an internal affairs investigation announced, and a probationary deputy resigned after a DUI arrest. Those are the only same office comparators in the record assembled here.
+* DOCUMENTED: The records that would show whether an internal affairs case on Henton exists at all have been requested under FOIA and, as of December 9, 2026, have not been answered and are not yet due.
+
+What it does not show:
+
+* It shows nothing, by itself, about a decades old cold case. No item in this record connects the handling of the September 2026 Henton crash to the Norma Lipskis case, to any Brady or Giglio listing, or to Henton's employment at any earlier date or place. Those items in the December 9, 2026 tip from the tipster remain unverified claims by the tipster, logged at ~/workspace/tips-intake/withheld-tip-2026-12-09.md, and this lane found no workspace record supporting them.
+* It does not show why the office handled Henton as it did. No decision memo, IA finding, or statement by Sheriff Crouch on Henton is in the record. Motive is NOT FOUND.
+* It does not show the outcome of anything still pending: the Henton traffic case (pretrial January 11, 2027), the Sunley citations and IA case, and FOIA Letter 3 are all open on this record.
+
+## Sources for this lane
+
+Workspace, read for this lane: ~/workspace/tips-intake/withheld-tip-2026-12-09.md including its December 9, 2026 correction section; Peters goal hidden_files/w4-laneU2-roster-crosscheck.md; hidden_files/bs4-crumb-followups.md, Crumbs 1 and 2 and lane summary; hidden_files/w2-laneE-prior-incidents.md (checked, no Henton handling item beyond the Peters investigation context); hidden_files/w4-laneU1-spd-ia-unreported.md (Klenke item and IA data limits); hidden_files/foia-tracking-log.md, Item 3; files/foia-drafts-bigger-story-2026-12-03.md, Letter 3 of 4; jail and DOJ goal files/Letter-Sheriff-tracking-and-suicide-count-DRAFT-2026-11-25.md and files/BUILD-NOTE.md; memory records memory/2026-12-04.md, memory/2026-12-05.md, and memory/2026-12-06.md on the Crouch letter, found by memory search for this lane; a workspace wide grep for Henton, which returned no handling record outside the files above, the tip intake, and staging and email copies of the same material.
+
+Published, fetched as text December 9, 2026: SJ-R, October 1, 2026; SJ-R, October 2, 2026; SJ-R, October 15, 2026; Capitol City Now, October 2, 2026; Capitol City Now via WAND, October 15, 2026; Illinois Times, October 2 to 3, 2026; Illinois Times, November 24, 2026; WCIA, October 2, 2026; WCIA, October 16, 2026.

@@ -1,0 +1,1333 @@
+WARC/1.0
+WARC-Type: response
+WARC-Date: 2018-01-19T01:33:15Z
+WARC-Record-ID: <urn:uuid:b3fd188a-3cdb-4aa9-b156-fd5ce99c9645>
+Content-Length: 70711
+Content-Type: application/http; msgtype=response
+WARC-Warcinfo-ID: <urn:uuid:7bfea2aa-c4cd-44ee-829d-5413636ea809>
+WARC-Concurrent-To: <urn:uuid:b29d938c-0cc9-4ee4-a22f-7e0159e7b533>
+WARC-IP-Address: 74.121.180.5
+WARC-Target-URI: http://www.cashfortips.us/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases
+WARC-Payload-Digest: sha1:3B2EMSVY27G4Z7UP2LHE5JYY5HBJ56GZ
+WARC-Block-Digest: sha1:YZPXB2S5LO7JMCAJFXMDBDGCI7IC7AEG
+WARC-Identified-Payload-Type: text/html
+
+HTTP/1.1 200 OK
+Cache-Control: no-cache
+Pragma: no-cache
+Content-Type: text/html; charset=utf-8
+Expires: -1
+X-Frame-Options: SAMEORIGIN
+X-UA-Compatible: IE=edge
+Set-Cookie: dnn_IsMobile=False; path=/; HttpOnly
+Set-Cookie: language=en-US; path=/; HttpOnly
+Set-Cookie: .ASPXANONYMOUS=fj9pLHQxd__h6zMV669MZD5FqQPCQRbVBjDhlItJQ8Bdl_l_y8j5RusIWwEX-MeT2ntJY6LrNqWJfyL_n_q0VZXbhZnZDO50RgIRrknK-v8Zit0D0; expires=Thu, 29-Mar-2018 12:13:04 GMT; path=/; HttpOnly
+Set-Cookie: EDNView171=True; path=/; HttpOnly
+Set-Cookie: __RequestVerificationToken=uZb73dH7az59lBc32nbvozSY6CIgFt-11Smi2vrJD55kSrS5V5tBUsGJMrxC8M90WjP-tg2; path=/; HttpOnly
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-ASPNET-VERSION: 
+SERVER: 
+X-POWERED-BY: 
+X-ASPNETMVC-VERSION: 
+Date: Fri, 19 Jan 2018 01:33:04 GMT
+Connection: close
+Content-Length: 69855
+
+<!DOCTYPE html>
+<html  lang="en-US">
+<head id="Head">
+<!--*********************************************-->
+<!-- DNN Platform - http://www.dnnsoftware.com   -->
+<!-- Copyright (c) 2002-2015, by DNN Corporation -->
+<!--*********************************************-->
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type" /><title>
+	Program initiated to help resolve unsolved homicide cases
+</title><meta id="MetaGenerator" name="GENERATOR" content="DotNetNuke " /><meta id="MetaRobots" name="ROBOTS" content="INDEX, FOLLOW" /><link href="/DependencyHandler.axd/e4f5a17782f1abe0d516e45cb20d90e3/47/css" type="text/css" rel="stylesheet"/><script src="/DependencyHandler.axd/59d9f33bff77bd1b07daad42d5607ce4/47/js" type="text/javascript"></script><link id="skinStyleCss_Galore_style_custom_s9t2f5umbdo" rel="stylesheet" type="text/css" href="/Portals/_default/Skins/Galore/assets/css/custom/s9t2f5umbdo.css" />     
+        
+			    <script type="text/javascript">
+			      var _gaq = _gaq || [];
+			      _gaq.push(['_setAccount', 'UA-29269911-1']);
+			      _gaq.push(['_trackPageview']);
+			      
+			 
+			      (function() {
+				    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+				    ga.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'stats.g.doubleclick.net/dc.js';
+				    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+			      })();
+			    </script>
+        
+		  <link rel='SHORTCUT ICON' href='/Portals/0/fav_icon.ico?ver=2012-02-16-210019-910' type='image/x-icon' /><meta property="twitter:card" content="summary_large_image" /><meta property="og:site_name" content="Cash For Tips" /><meta property="og:title" content="Program initiated to help resolve unsolved homicide cases" /><meta property="twitter:title" content="Program initiated to help resolve unsolved homicide cases" /><meta property="og:description" content="Crime Stoppers of Sangamon and Menard Counties has announced a new incentive which is designed to help resolve unsolved homicide cases by providing a significantly larger reward than is usually given. The Cold Case program will offer rewards of $5,000 to individuals who provide information leading to the arrest of suspects in unsolved homicide cases.
+
+There are more than four dozen unsolved homicides in Sangamon and Menard Counties, some of which go back a number of decades. Detectives..." /><meta property="twitter:description" content="Crime Stoppers of Sangamon and Menard Counties has announced a new incentive which is designed to help resolve unsolved homicide cases by providing a significantly larger reward than is usually given. The Cold Case program will offer rewards of $5,000 to individuals who provide information leading to the arrest of suspects in unsolved homicide cases.
+
+There are more than four dozen unsolved homicides in Sangamon and Menard Counties, some of which go back a number of decades. Detectives..." /><meta property="og:url" content="http://www.cashfortips.us/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases" /><meta property="og:type" content="article" /><meta property="og:image" content="http://www.cashfortips.us/Portals/0/EasyDNNnews/171/13094391_492409914303224_5198314676775326300_n.jpg" /><meta property="twitter:image" content="http://www.cashfortips.us/Portals/0/EasyDNNnews/171/13094391_492409914303224_5198314676775326300_n.jpg" /><meta name="viewport" content="width=device-width, initial-scale=1" /><script id="eds_js1_1" src="/DesktopModules/EasyDNNnews/static/EasyDnnSolutions/EasyDnnSolutions_1.1.js" type="text/javascript" data-minor-version="0" data-init-json="{&quot;instanceGlobal&quot;: &quot;EasyDnnSolutions1_1_instance&quot;,&quot;google&quot;: {&quot;maps&quot;: {&quot;api&quot;: {&quot;key&quot;: &quot;&quot;,&quot;libraries&quot;: [&quot;geometry&quot;, &quot;places&quot;]}}}}"></script></head>
+<body id="Body">
+    
+    <form method="post" action="/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases" id="Form" enctype="multipart/form-data">
+<input type="hidden" name="StylesheetManager_TSSM" id="StylesheetManager_TSSM" value="" />
+<input type="hidden" name="ScriptManager_TSM" id="ScriptManager_TSM" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="+4OGdnL4Sr1FrjOc5nkvm9JZhga13jd7nIBztpTxdbzM84VOsSNi8bKdTLr0AJgXSCOp7aDhIG+kqjVtd3RtpMOalrJz0jym8dOz3KglxawQz4+j/yfskvFUJyTl0EsSsH5xLdIeRwlf9ZJM6wl2qO9iR+DcVz+mG5qmyNp7e2h/kT5OnI+behzRKg3Y+40rA3sbxXIOdWxMIYamoF/KllME840tVSbVeCdZw9SnqtdoJNMr4EFTyTbSiCDvXICfqHJ/HknmQtY1W3FbzEIyABza25IL3bZU+Azhj6xFw1MqesYq9j5z2FSYI6nAgwJbEp//c38Fmubn8dHR2sdbw9phbIv2c1wUbAkmKIdl8m0Jn1gQghE6vEZb2AVXAS1nZ1JCGw9Wbn/GceJXgksbjER6K1Ug7EOwCdUTKEiHuSY1R0sEAPVkXrAmxsfb5h7tPcEinMBeIb3/u79VEG2HT9bfq9jtRb8TspWEp8VH3S9vpc/Fzy/vCPTdjo9h52PtZ6m8xB9++GBaC2YKhkj/8M8m5d/fme+qBkuQ8B9StuN94LEzJ2Ii0DAl8VIVltALAOm+h/Q98OrjwGGmtDYO2UnMNwWBZo/oqN5GVQIU1fxnyD4Vq+hZi8jvk2Rqq1dLWe1xFiGvx78iBfr1t30SiQ3j2fXwG05VBDT76p9CYoXNXL7k3BDG7zC4XWnNgdqeJQbMzn5TlPgvveKBM04mzPsr3k8SgbDBJ4XcVqQccyLM7ikZWNcTh+ZyPuX9X1n9lIq3BV8wsO3USly6U+TaTygMd5R7fkrP5VQCzXFzb9lTeD6vKZhwidNidcOiNDhKbum2hJlc+yEYjp9swnVU3ZM9RfEYnqmEY9Ib8VNxfmlVCvmjuLgOMVpC9ket78Y28At+Srcc8Lax419/SlKaSj+2G+S83Epzuc3prSQYokLsQEW+6XzRlm+lLbopEwBo+wsN4MiX8479/S4jmEbGvRl1Yaf3conlM5LE3S0erEI3pu7WeWjOSPN96dy1LUZceoCGmxZZizKiryvBZzjuTb9wltneM2l4YY5KFU0s8cRtNZ0ulhicUdl9CPVnGSt5r4M91sVr4o79uA8qXBxtZxlc98L3PtmNw3ribG67N7q6J9zEGzIGPfvzBg6JgnzX7jz0Vd3+VOO/w3wn5f89mV+NKqFFjAWH2I7CyA8iALmUF9MAAB93UFbUosd/c5eDqd6v144LWqbJ+0/TJluzPfpRrOimv9s93Jgu6zAMFkpwpR6U+J2v1PfWWBy3ELEsFPNvwfWYzEtxUCi+HzbvKKAy74NCtwOy5F1ahtgxGc/HgEMIZPa7axs8kUT4Pv3pfwzJMlkZgCTqt2+wVB5kd6BqzLNkZNIX4dgDvFsm5xxmKpb5OVZUBy5OLe1rrFR871h79cvIHekq4TSO/DmG6pp2+pQHDE0kXdyRkdCud5EFAaygIiGvXKDlLEcsOw8WW6MK7lI99/R9UPOdiSHXHXdJdbT8qfab59nzWojRvBLqim9yaPU5xkPm42OOAZpyj3R/wmH24KpGN1WZeSQwwUTMBKbJYOMncGs5PYnvZPkJG3oU7DzBktJr1bHrIxhmDXvpySZN4qjx8bbZ2Jg/MwFVBZPi7oy0YqPdDNyR90ZWy6ib/9NiWZ6FjEVt85ajwu0H/+Ohc6c2eJ7d88YQwSQWWHLdBqf7JCJ8WeD5Z/r5HEPUHCcRPvbcH7dFlmfTXnj5GaFdhLOG/Jfqqvh84PFNRraEIxuWyzkpT4iPyWawL3vO+9lg7s55C73CLStxQ1qt/Y7/jNviWxRV7ZOFUuxu3Ogsm45So8Y78K1K1G2PEndZGMZtStQo7vjPTDj5IuAgGne/F4/APPtgv6/SC/9TMIDLkxYDvxuOTUnk7Mk68BUXgFBuMFURMb95KYzBIAUjXWjjlnjavTGCLjyEUVU1bKE=" />
+
+
+<script src="//platform.twitter.com/widgets.js" type="text/javascript"></script>
+<script src="//apis.google.com/js/plusone.js" type="text/javascript"></script>
+<script src="//platform.linkedin.com/in.js" type="text/javascript"></script>
+<script src="//assets.pinterest.com/js/pinit.js" type="text/javascript"></script>
+<script src="/Telerik.Web.UI.WebResource.axd?_TSM_HiddenField_=ScriptManager_TSM&amp;compress=1&amp;_TSM_CombinedScripts_=%3b%3bSystem.Web.Extensions%2c+Version%3d4.0.0.0%2c+Culture%3dneutral%2c+PublicKeyToken%3d31bf3856ad364e35%3aen-US%3a8f95decb-d716-4257-bc42-c772df7173e5%3aea597d4b%3ab25378d2" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="yYlmDE0i9XXFNi1Z7Fv4mx7IreU+wYLOtI8fBbXiZRDDz6Kizt5pJDa9ZJCeoK918+46mKlAUk42R/9YFm0cAlYdbGdrxCQRCceiJxylsiZQk3/j/LoH5iFDpVZCJ5PWowJ3YYNXJHobg3g/PyfClK1VcBVP9xOZbpc047sDaA9h+ZsytvudLPMsa268FBiQAmB3rw+fBeD0QjMyH6opUJGnYzX5qYGtufuge/PQUxzrbwg8FXCQ+MPYXRUwgr8wsGfrTPqXDdGvaRU/w7GatUOVmvymNuxTCu74GQ17t9/oSdn7Aeom8bayTh4IGS7aF1QcZw==" /><script src="/DependencyHandler.axd/adb788a7d6d2d70a37345d5bf8242ef3/47/js" type="text/javascript"></script><script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ScriptManager', 'Form', ['tdnn$ctr441$ViewEasyDNNNewsMain$ctl00$upHeader','dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upHeader','tdnn$ctr441$ViewEasyDNNNewsMain$ctl00$upArticle','dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upArticle','tdnn$ctr441$ViewEasyDNNNewsMain$ctl00$upPanelComments','dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upPanelComments','tdnn$ctr441$ViewEasyDNNNewsMain$ctl00$upContactForm','dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upContactForm'], [], [], 90, '');
+//]]>
+</script>
+
+        
+        
+        
+<!--CDF(Css|/Portals/_default/Skins/Galore/bootstrap/css/bootstrap.min.css)-->
+<!--CDF(Css|/Portals/_default/Skins/Galore/common/css/base.css)-->
+<!--CDF(Javascript|/Portals/_default/Skins/Galore/bootstrap/js/bootstrap.min.js)-->
+<!--CDF(Javascript|/Portals/_default/Skins/Galore/common/js/main.js)-->
+<!--CDF(Css|/Portals/_default/Skins/Galore/common/css/font-awesome.min.css)-->
+
+
+<!-- loader_StyleWizardTemplateSection --><!-- loader_StyleWizardTemplateSectionEnd -->
+<!-- header_StyleWizardTemplateSection -->
+<div class="EasyDNNSkin_Galore">
+	<div class="eds_headerContainer">
+		<div class="eds_fixedHeader eds_headerStyle4 eds_headerHeight" data-placeholder-selector=".eds_headerHeightHolder">
+			<div class="eds_headerBackground">
+				<header class="eds_header eds_headerBigSearch container-fluid clearfix">
+					<div id="dnn_headerBanner" class="eds_headerBanner DNNEmptyPane"></div>
+					<span class="eds_searchButton">Search</span>
+					<div class="eds_searchContainer">
+						<span id="dnn_dnnSearch_ClassicSearch">
+    
+    
+    <span class="searchInputContainer" data-moreresults="See More Results" data-noresult="No Results Found">
+        <input name="dnn$dnnSearch$txtSearch" type="text" maxlength="255" size="20" id="dnn_dnnSearch_txtSearch" class="NormalTextBox" autocomplete="off" placeholder="Search..." />
+        <a class="dnnSearchBoxClearText" title="Clear search text"></a>
+    </span>
+    <a id="dnn_dnnSearch_cmdSearch" class="SearchButton" href="javascript:__doPostBack(&#39;dnn$dnnSearch$cmdSearch&#39;,&#39;&#39;)">Search</a>
+</span>
+
+
+<script type="text/javascript">
+    $(function() {
+        if (typeof dnn != "undefined" && typeof dnn.searchSkinObject != "undefined") {
+            var searchSkinObject = new dnn.searchSkinObject({
+                delayTriggerAutoSearch : 400,
+                minCharRequiredTriggerAutoSearch : 2,
+                searchType: 'S',
+                enableWildSearch: true,
+                cultureCode: 'en-US',
+                portalId: -1
+                }
+            );
+            searchSkinObject.init();
+            
+            
+            // attach classic search
+            var siteBtn = $('#dnn_dnnSearch_SiteRadioButton');
+            var webBtn = $('#dnn_dnnSearch_WebRadioButton');
+            var clickHandler = function() {
+                if (siteBtn.is(':checked')) searchSkinObject.settings.searchType = 'S';
+                else searchSkinObject.settings.searchType = 'W';
+            };
+            siteBtn.on('change', clickHandler);
+            webBtn.on('change', clickHandler);
+            
+            
+        }
+    });
+</script>
+
+						<span class="eds_searchClose"></span>
+					</div>
+					<div class="eds_userLogin pull-left">
+						
+
+						
+<div id="dnn_LOGIN1_loginGroup" class="loginGroup">
+    <a id="dnn_LOGIN1_enhancedLoginLink" title="Login" class="secondaryActionsList" rel="nofollow" onclick="return dnnModal.show(&#39;http://www.cashfortips.us/Login?returnurl=/Archives/Cold-Cases/program-initiated-to-help-resolve-unsolved-homicide-cases&amp;popUp=true&#39;,/*showReturn*/true,300,650,true,&#39;&#39;)" href="http://www.cashfortips.us/Login?returnurl=%2fArchives%2fCold-Cases%2fprogram-initiated-to-help-resolve-unsolved-homicide-cases">Login</a>
+</div>
+					</div>
+					
+					<div class="eds_logo"><a id="dnn_dnnLOGO_hypLogo" title="Cash For Tips" href="http://www.cashfortips.us/"><img id="dnn_dnnLOGO_imgLogo" src="/Portals/0/CrimeStoppers_Logo4.png?ver=2012-07-23-162117-020" alt="Cash For Tips" /></a></div>
+				</header>
+				<div class="responsAbilityMenu eds_menuType4">
+					<div class="raMenuTriggerWrapper">
+						<span class="raMenuTrigger">Menu</span>
+					</div>
+					<div class="raMenuWrapper"><div class="eds_menuleftBg"></div><ol>
+  <li class="edsmm_menuItem edsmm_first"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/">Home</a><span class="edsmm_childIndicator"></span></span></li>
+  <li class="edsmm_menuItem"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/History">History</a><span class="edsmm_childIndicator"></span></span></li>
+  <li class="edsmm_menuItem"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/OurStaff">Our Staff</a><span class="edsmm_childIndicator"></span></span></li>
+  <li class="edsmm_menuItem"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/FAQ">FAQ</a><span class="edsmm_childIndicator"></span></span></li>
+  <li class="edsmm_menuItem edsmm_hasChild edsmm_active"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Archives">Archives</a><span class="edsmm_childIndicator"></span></span><div class="edsmm_level_1">
+      <div class="edsmm_menuListsContainer">
+        <ol>
+          <li class="edsmm_menuItem edsmm_first"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Archives/Crime-of-the-Week">Crime of the Week</a><span class="edsmm_childIndicator"></span></span></li>
+          <li class="edsmm_menuItem edsmm_active"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Archives/Cold-Cases">Cold Cases</a><span class="edsmm_childIndicator"></span></span></li>
+          <li class="edsmm_menuItem"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Archives/News">News</a><span class="edsmm_childIndicator"></span></span></li>
+          <li class="edsmm_menuItem edsmm_last"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Secure-Gallery">Secure Gallery</a><span class="edsmm_childIndicator"></span></span></li>
+        </ol>
+      </div>
+    </div>
+  </li>
+  <li class="edsmm_menuItem edsmm_last edsmm_hasChild edsmm_disabled"><span><span class="edsmm_itemContainer">Events</span><span class="edsmm_childIndicator"></span></span><div class="edsmm_level_1">
+      <div class="edsmm_menuListsContainer">
+        <ol>
+          <li class="edsmm_menuItem edsmm_first"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/TriviaNight2018">Trivia Night 2018</a><span class="edsmm_childIndicator"></span></span></li>
+          <li class="edsmm_menuItem"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/TriviaNight2017">Trivia Night 2017</a><span class="edsmm_childIndicator"></span></span></li>
+          <li class="edsmm_menuItem edsmm_last"><span><a class="edsmm_itemContainer" href="http://www.cashfortips.us/Newsroom/crime-stoppers-2nd-annual-take-flight-in-the-fight-against-crime">LRS Hangar Party Fundraiser</a><span class="edsmm_childIndicator"></span></span></li>
+        </ol>
+      </div>
+    </div>
+  </li>
+</ol><div class="eds_menuRightBg"></div></div>
+				</div>
+			</div>
+		</div>
+		<div class="eds_headerHeightHolder"></div><!-- header_StyleWizardTemplateSectionEnd -->
+		<!-- pageDetails_StyleWizardTemplateSection -->
+		<div class="eds_pageDetails eds_pageDetails1">
+			<div class="eds_pageDetailsPadding"></div>
+			<div class="container-fluid">
+				<span id="dnn_dnnCURRENTDATE_lblDate" class="eds_currentDate pull-right">Thursday, January 18, 2018</span>
+
+				<div class="eds_breadCrumbs"><span id="dnn_dnnBreadcrumb_lblBreadCrumb" itemprop="breadcrumb" itemscope="" itemtype="https://schema.org/breadcrumb"><span itemscope itemtype="http://schema.org/BreadcrumbList"><span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="http://www.cashfortips.us/Archives" class="eds_breadCrumb" itemprop="item"><span itemprop="name">Archives</span></a><meta itemprop="position" content="1" /></span><span class="fa fa-chevron-right eds_breadcrumbSeparator"></span><span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="http://www.cashfortips.us/Archives/Cold-Cases" class="eds_breadCrumb" itemprop="item"><span itemprop="name">Cold Cases</span></a><meta itemprop="position" content="2" /></span></span></span></div>
+				
+			</div>
+		</div><!-- pageDetails_StyleWizardTemplateSectionEnd -->
+		<div id="dnn_headerWide" class="eds_headerContent DNNEmptyPane"></div>
+	</div>
+	<div id="dnn_ContentPane" class="eds_container container-fluid"><div class="DnnModule DnnModule-DNN_HTML DnnModule-440"><a name="440"></a></div></div>
+	<div class="container-fluid">
+		<div class="row">
+			<div id="dnn_leftPane" class="col-sm-8 eds_container DNNEmptyPane"></div>
+			<div id="dnn_sidebarPane" class="col-sm-4 eds_container DNNEmptyPane"></div>
+		</div>
+		<div class="row">
+			<div id="dnn_sidebarLeftPane" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			<div id="dnn_rightPane" class="col-sm-8 eds_container DNNEmptyPane"></div>
+		</div>
+		<div class="row">
+			<div id="dnn_contentLeftPane" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			<div id="dnn_contentMiddlePane" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			<div id="dnn_contentRightPane" class="col-sm-4 eds_container DNNEmptyPane"></div>
+		</div>
+	</div>
+	<div class="eds_contentBellowBackground">
+		<div id="dnn_contentPane2" class="eds_container container-fluid DNNEmptyPane"></div>
+		<div class="container-fluid">
+			<div class="row">
+				<div id="dnn_leftPane2" class="col-sm-6 eds_container DNNEmptyPane"></div>
+				<div id="dnn_rightPane2" class="col-sm-6 eds_container DNNEmptyPane"></div>
+			</div>
+			<div class="row">
+				<div id="dnn_threeColumnLeftPane2" class="col-sm-4 eds_container DNNEmptyPane"></div>
+				<div id="dnn_threeColumnMiddlePane2" class="col-sm-4 eds_container DNNEmptyPane"></div>
+				<div id="dnn_threeColumnRightPane2" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			</div>
+		</div>
+		<div id="dnn_contentPane2wide" class="DNNEmptyPane"></div>
+	</div>
+	<div id="dnn_contentPane3" class="eds_contentBellow2 container-fluid eds_container DNNEmptyPane"></div>
+	<div class="eds_paralaxBackground eds_pBackground1">
+		<div id="dnn_contentPane4" class="eds_contentBellow3 container-fluid eds_container DNNEmptyPane"></div>
+		<div class="container-fluid">
+			<div class="row">
+				<div id="dnn_leftPane4" class="col-sm-8 eds_container DNNEmptyPane"></div>
+				<div id="dnn_sidebarPane4" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			</div>
+		</div>
+		<div id="dnn_contentPane4wide" class="DNNEmptyPane"></div>
+	</div>
+	<div class="container-fluid">
+		<div class="row">
+			<div id="dnn_sidebarPane5" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			<div id="dnn_rightPane5" class="col-sm-8 eds_container DNNEmptyPane"></div>
+		</div>
+	</div>
+	<div id="dnn_contentPane5" class="eds_contentBellow4 container-fluid eds_container DNNEmptyPane"></div>
+	<div class="eds_contentBellow5Background">
+		<div id="dnn_contentPane6" class="container-fluid eds_container DNNEmptyPane"></div>
+	</div>
+	<div class="eds_paralaxBackground eds_pBackground2">
+		<div id="dnn_contentPane7" class="eds_contentBellow6 container-fluid eds_container DNNEmptyPane"></div>
+		<div id="dnn_contentPane7wide" class="DNNEmptyPane"></div>
+	</div>
+	<div class="container-fluid">
+		<div class="row">
+			<div id="dnn_leftPane8" class="col-sm-8 eds_container"><div class="DnnModule DnnModule-EasyDNNnews DnnModule-441"><a name="441"></a>
+<div class="eds_containers_Galore eds_templateGroup_default eds_template_Default eds_style_custom_sokxyldqxal">
+	<h2 class="eds_bottomBorder"><span id="dnn_ctr441_dnnTITLE_titleLabel" class="eds_containerTitle">Program initiated to help resolve unsolved homicide cases</span>
+
+
+</h2>
+	<div id="dnn_ctr441_ContentPane"><!-- Start_Module_441 --><div id="dnn_ctr441_ModuleContent" class="DNNModuleContent ModEasyDNNnewsC">
+	
+<script type="text/javascript">
+	/*<![CDATA[*/
+	
+	eds1_8(function ($) {var $articleContentWrapper = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlViewArticle');$articleContentWrapper.on('click', 'a[rel^="ednSmbLight"]', function () {var $clicked = $(this),$smbItems = $('a[rel^="ednSmbLight"]'),i = 0,lightboxItems = [],lightboxOptions = {openAt: 0,cssClass: 'modern'};$smbItems.each(function () {if (this == $clicked[0])lightboxOptions.openAt = i;lightboxItems.push($(this).data('smbdata'));i++;});new SmbLight_1(lightboxItems,lightboxOptions);return false;})});
+	
+	
+	
+						eds1_8(function ($) {
+							$('.edn_printButton').on('click', function (){
+								var prtContent = document.getElementById('dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlViewArticle'),
+									spacelessTitle = 'Program initiated to help resolve unsolved homicide cases'.replace(/\s/g, '_'),
+									WinPrint = window.open(this.href, spacelessTitle, 'toolbar=no,location=no,status=no,menubar=no,scrollbars=yes,resizable=yes,width=450,height=250');
+
+								WinPrint.document.write("<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">");
+								WinPrint.document.write("<html><head><title>Program initiated to help resolve unsolved homicide cases</title><link rel=\"stylesheet\" type=\"text/css\" href=\"http://www.cashfortips.us/DesktopModules/EasyDNNnews/Templates/_default/Vision/Vision.css\"/></head><body>");
+								WinPrint.document.write("<div id=\"EDN_Vision\" class=\"news Vision_Style_custom_snmzacfnnnb eds_style_custom_snmzacfnnnb eds_subCollection_news eds_news_Vision eds_template_Details_Article_CashForTips eds_templateGroup_detailsArticleDefault eds_styleSwitchCriteria_module_441 eds_print\">")
+								WinPrint.document.write(prtContent.innerHTML);
+								WinPrint.document.write("</div></body></html>");
+								WinPrint.document.close();
+								WinPrint.focus();
+
+								setTimeout(function () {
+									WinPrint.print();
+								}, 500);
+
+								return false;
+							});
+						});
+	
+	
+	
+					function initContactForm(contactEmailFieldValue, formTitle)
+					{
+						eds1_8('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfContactFormID').val(contactEmailFieldValue);
+						eds1_8('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactInputForm').css('display','block');
+						eds1_8('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactFormMessageSent').css('display','none');
+						eds1_8('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormTitle').html(formTitle);
+					}
+
+	eds1_8(function ($) {
+		if (typeof edn_fluidvids != 'undefined')
+			edn_fluidvids.init({
+				selector: ['.edn_fluidVideo iframe'],
+				players: ['www.youtube.com', 'player.vimeo.com']
+			});
+		
+
+	});
+	/*]]>*/
+</script>
+
+
+
+<div id="EDN_Vision" class="news Vision_Style_custom_snmzacfnnnb eds_style_custom_snmzacfnnnb eds_subCollection_news eds_news_Vision eds_template_Details_Article_CashForTips eds_templateGroup_detailsArticleDefault eds_styleSwitchCriteria_module_441">
+	
+
+	
+
+	
+
+	
+
+	<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlViewArticle">
+		
+		
+		
+		
+		
+		<div class="EDN_article EDN_details">
+			<h1  class="articleTitle">Program initiated to help resolve unsolved homicide cases</h1>
+			
+			<ul class="EDN_meta-details">
+				<li class="EDN_publish-date"> 11 May 2016</li>
+			</ul>
+			<div class="EDN_clear"></div>
+			
+
+		
+		
+		
+			
+			<div class="EDN_mediaContainer">
+				<img alt="Program initiated to help resolve unsolved homicide cases" src="/Portals/0/EasyDNNNews/171/600600p441EDNmain13094391_492409914303224_5198314676775326300_n.jpg"/>
+				
+			</div>
+			
+			
+			<div class="EDN_article_content">
+
+		
+				<p>Crime Stoppers of Sangamon and Menard Counties has announced a new incentive which is designed to help resolve unsolved homicide cases by providing a significantly larger reward than is usually given. The Cold Case program will offer rewards of $5,000 to individuals who provide information leading to the arrest of suspects in unsolved homicide cases.</p>
+
+<p>There are more than four dozen unsolved homicides in Sangamon and Menard Counties, some of which go back a number of decades. Detectives have run out of new information and are at dead ends on a many of these cases. While it might not be possible to solve all of them, it is the hope of Crime Stoppers that providing a much larger reward will be sufficient incentive to attract critical new information.</p>
+
+<p>Every other week Crime Stoppers will provide specific information on one of the unsolved homicides. The program will run from now until September 21, 2016. Tipsters must provide information that leads to the arrest of the perpetrator or perpetrators. The program will only run for a limited period of time. Information received after September 21 will not be eligible for the enhanced reward, but would be considered for a reward of up to $1,000.</p>
+
+<p>This is the first time that Crime Stoppers of Sangamon and Menard Counties has offered an enhanced rewards program of this magnitude. With the support of local law enforcement agencies, we hope that individuals who possess valuable information will be enticed by a $5,000 reward to come forward and do the right thing to help solve these cases.</p>
+
+<p>Crime Stoppers wants your information not your name. Crime Stoppers is a nonprofit organization, funded entirely by fundraisers and donations from citizens and civic organizations. Crime Stoppers regularly pays cash rewards of up to $1,000 for information resulting in an arrest and you remain completely anonymous. If you have any information about a crime, please call Crime Stoppers at (217) 788-8427.</p>
+
+		
+		
+			
+			</div>
+			
+			<div class="EDN_clear"></div>
+			
+			
+			
+			<div class="edn_socialPrintWrapper">
+				<div class="EDN_social-media-plugin">
+					<div class="addthis_toolbox addthis_default_style "><a class="addthis_button_facebook_like" fb:like:layout="button_count"></a><a class="addthis_button_tweet"></a><a class="addthis_button_google_plusone" g:plusone:size="medium"></a><a class="addthis_button_linkedin_counter"></a><a class="addthis_counter addthis_pill_style"></a></div><script type="text/javascript" src="//s7.addthis.com/js/250/addthis_widget.js#pubid=xa-4e83374938ea2808"></script>
+				</div>
+				<span class="edn_printButton"><span>Print</span></span>
+				<div class="EDN_clear"></div>
+			</div>
+
+		
+
+						<script type="text/javascript">
+							eds1_8(document).ready(function($) 
+							{
+							$('#eds_sliderM441').chameleonSlider_2_1({
+								content_source: '/DesktopModules/EasyDNNNews/ChameleonGalleryService.ashx?portalid=0&portalhomepath=%2fPortals%2f0%2f&tabid=95&artmid=441&articleid=171',
+								flowplayer_src: '/DesktopModules/EasyDNNNews/GalleryControls/flowplayer5/flowplayer.swf',
+								container_dimensions: {
+											width: 620,
+											height: 500,
+											w_as_ratio: false
+										},
+								main_panel: {
+											display: true,
+											fill_panel:true,
+											stretch_small_image: false,
+											top_left_align: false,
+											dimensions: {
+												width: 620,
+												height: 400,
+												w_as_ratio: false,
+												h_as_ratio: false
+											},
+											position: {
+												vertical: 'top',
+												horizontal: 'left',
+												h_offset: 0,
+												v_offset: 0
+											},
+											transition: {
+												duration: 1000,
+												effects: [
+													{type: 'slide',force_horizontal: true,force_vertical: false,directions: ['left','right']},
+												]
+											}
+										},
+								pagination: {
+											display: false
+										},
+								buttons: {
+											email: {
+												display: false ,
+												position: {
+													vertical: 'top',
+													horizontal: 'right',
+													h_offset: 5,
+													v_offset: 10
+												},
+												email_subject: 'Email'
+											},
+											download: {
+												display: false,
+												position: {
+													vertical: 'top',
+													horizontal: 'right',
+													h_offset: 5,
+													v_offset: 10
+												}
+											}
+										},
+								thumbs: {
+											display: true,
+											auto_hide: false,
+											hide_speed: 250,
+											display_item_types: true,
+											width: 80,
+											height: 60,
+											captions: false,
+											pagination: {
+												direction: 'horizontal',
+												duration: 250,
+												easing: 'swing'
+											},
+											container: {
+												dimensions: {
+													width: 620,
+													height: 100,
+													w_as_ratio: false,
+													h_as_ratio: false
+												},
+												position: {
+													vertical: 'top',
+													horizontal: 'left',
+													h_offset: 0,
+													v_offset: 400,
+													h_as_ratio: false,
+													w_as_ratio: false
+												}
+											}
+										},
+								scrollable_boxes: {
+									item_info: {
+										display: false,
+										container: {
+											dimensions: {
+												height: 35,
+												width: 620,
+												w_as_ratio: false,
+												h_as_ratio: false
+											},
+											resize_to_content: false,
+											position: {
+												vertical: 'bottom',
+												horizontal: 'left',
+												h_offset: 0,
+												v_offset: 100,
+												h_as_ratio: false,
+												w_as_ratio: false
+											}
+										}
+									},
+									gallery_info: {
+										display: false,
+										container: {
+											dimensions: {
+												height: 35,
+												width: 620,
+												h_as_ratio: false,
+													w_as_ratio: false
+											},
+											resize_to_content: false,
+											position: {
+												vertical: 'top',
+												horizontal: 'left',
+												h_offset: 0,
+												v_offset: 0,
+												h_as_ratio: false,
+												w_as_ratio: false
+											}
+										}
+									}
+								},
+								arrows: {
+											display: true,
+											auto_hide: true,
+											hide_speed: 250,
+											prev: {
+												position: {
+													vertical: 'top',
+													horizontal: 'left',
+													h_offset: 0,
+													v_offset: 170
+												}
+											},
+											next: {
+												position: {
+													vertical: 'top',
+													horizontal: 'right',
+													h_offset: 0,
+													v_offset: 170
+												}
+											}
+										},
+									autoplay: {
+											enable: false,
+											interval: 5000,
+											pause_on_hover: true,
+											indicator: {
+												display: false
+											}
+										},
+				
+									autoplay_toggle: {
+											display: false
+										},
+										social_buttons: {
+											display: false,
+											direction: 'vertical',
+											load_after_effect: true,
+											position: {
+												vertical: 'top',
+												horizontal: 'right',
+												h_offset: 5,
+												v_offset: 10
+											},
+											buttons: {
+												facebook: {
+													display: false,
+													html: '<iframe src="//www.facebook.com/plugins/like.php?href={location_href_encoded}&amp;layout=button_count&amp;show_faces=true&amp;action=like&amp;font&amp;colorscheme=light&amp;height=20" scrolling="no" frameborder="0" style="border:none; overflow:hidden; height:20px; width: 100px;" allowTransparency="true"></iframe>'
+												},
+												google: {
+													display: false,
+													html: '<g:plusone size="medium" href="{location_href}" annotation="bubble"></g:plusone><script type="text/javascript">gapi.plusone.go();</'+'script>'
+												},
+												twitter: {
+													display: false,
+													html: '<a href="//twitter.com/share" class="twitter-share-button" data-url="{location_href}" data-count="horizontal">Tweet</a><script type="text/javascript" src="//platform.twitter.com/widgets.js"></' + 'script>'
+												}
+											},
+											hideable: true,
+											container: {
+												width: 100,
+												height: 100
+											}
+										},
+									categories: {
+											display: false,
+											auto_hide: false,
+											hide_speed: 250,
+											width: 100,
+											height: 47,
+											pagination: {
+												direction: 'horizontal',
+												duration: 250,
+												easing: 'swing'
+											},
+											container: {
+												dimensions: {
+													height: 47,
+													width: 620,
+													h_as_ratio: false,
+													w_as_ratio: false
+												},
+												position: {
+													vertical: 'top',
+													horizontal: 'left',
+													h_offset: 0,
+													v_offset: 400,
+													h_as_ratio: false,
+													w_as_ratio: false
+												}
+											}
+										},
+										title_boxes: {
+											current_item: {
+												display: false,
+												height: 35,
+												position: {
+													vertical: 'bottom',
+													horizontal: 'left',
+													h_offset: 0,
+													v_offset: 100
+												}
+											},
+											current_gallery: {
+												display: false,
+												height: 35,
+												position: {
+													vertical: 'top',
+													horizontal: 'left',
+													h_offset: 0,
+													v_offset: 0
+												}
+											}
+										},
+								redirect_on_click: false,
+								redirect_on_click_target: 'False',
+								lightbox_on_click: true,
+								module_id:441,
+								locale: '',
+								article_id: '171',
+								portal_id: 0,
+								lightbox_title: false,
+								lightbox_description: false,
+								smb_options: {},
+								smbLight_options: {openAt: 0,wrapperResizeDuration: 0,mobile: false,flowplayerSwf: '/DesktopModules/EasyDNNnews/js/flowplayer/flowplayer.swf',socialButtons: {facebook: true,gplus: true,twitter: true,inshare: true,pinterest: true},cssClass: 'modern'},
+								
+								fullscreen_provider: 'smbLight',
+								});
+							});
+						</script>
+<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_ctl05_mainChameleonWrap" class="article_gallery">
+	<div id="ChameleonGallery">
+		<div id="eds_sliderM441" class="chameleon_slider NewsOne gray">
+		</div>
+	</div>
+</div>
+
+		
+			
+			<div class="EDN_meta-tags">
+				<div><strong>Categories:</strong> <a href="http://www.cashfortips.us/Archives/Cold-Cases/category/cold-cases" class="Cold_cases EDNcategorycolor-default">Cold cases</a></div>
+				<div class="EDN_tags"><strong>Tags:</strong> </div>
+				<div class="EDN_rating"></div>
+				<div class="EDN_clear"></div>
+			</div>
+			
+			
+			
+
+		
+		
+		<input type="hidden" name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$hfRate" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfRate" value=" .000" />
+		<script type="text/javascript">
+			// <![CDATA[
+			eds1_8(function ($) {
+				var $rate_it = $("#EDN_Vision .EDN_article_rateit.M441");
+				$rate_it.bind('rated reset', function (e) {
+					var ri = $(this);
+					var value = ri.rateit('value');
+					var articleid = 171;
+					$rate_it.rateit('readonly', true);
+					ri.rateit('readonly', true);
+					$.cookie("EDNA-1171", "true");
+					document.getElementById("dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfRate").value= value;
+					$.ajax(
+					{
+						url: "/DesktopModules/EasyDNNNews/Rater.aspx",
+						type: "POST",
+						data: {artid: articleid, rating: value},
+						success: function (data)
+						{
+							ri.siblings('.current_rating').text(data);
+						}
+					});
+				})
+					.rateit('value', document.getElementById("dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfRate").value)
+					.rateit('readonly',$.cookie("EDNA-1171"))
+					.rateit('step',1);
+
+				$('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upPanelComments').on('click', '#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lbAddComment', function () {
+					var $lbAddComment = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lbAddComment'),
+						noErrors = true,
+
+						$authorNameInput = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbAddCommentName'),
+						$authorEmailInput = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbAddCommentEmail'),
+
+						authorName,
+						authorEmail,
+						comment = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbAddComment').val(),
+
+						$noAuthorName = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblAddCommentNameError'),
+						$noAuthorEmail = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblAddCommentEmailError'),
+						$authorEmailNotValid = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblAddCommentEmailValid'),
+						$noComment = $('#dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblAddCommentError'),
+
+						emailRegex = /^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+
+					if ($lbAddComment.data('disable'))
+						return false;
+
+					if ($authorNameInput.length > 0) {
+						authorName = $authorNameInput.val();
+
+						$noAuthorName.css('display', 'none');
+
+						if (authorName == '') {
+							$noAuthorName.css('display', 'block');
+							noErrors = false;
+						}
+					}
+
+					if ($authorEmailInput.length > 0) {
+						authorEmail = $authorEmailInput.val();
+
+						$noAuthorEmail.css('display', 'none');
+						$authorEmailNotValid.css('display', 'none');
+
+						if (authorEmail == '') {
+							$noAuthorEmail.css('display', 'block');
+							noErrors = false;
+						} else if (!emailRegex.test(authorEmail)) {
+							$authorEmailNotValid.css('display', 'block');
+							noErrors = false;
+						}
+					}
+
+					if (comment == '') {
+						$noComment.css('display', 'block');
+						noErrors = false;
+					} else
+						$noComment.css('display', 'none');
+
+					if (noErrors)
+						$lbAddComment.data('disable', true);
+					else
+						return false;
+				});
+			});
+			//*/ ]]>
+		</script>
+		<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upPanelComments">
+			
+				
+				
+				<input type="hidden" name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$hfReplayToComment" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfReplayToComment" />
+			
+		</div>
+		
+		
+		</div>
+
+	
+	</div>
+	
+</div>
+
+
+
+<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactForm" class="eds_modalWrapper eds_contactForm eds_resizable eds_contactFormModalWindow_441">
+		
+	<input type="hidden" name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$hfContactFormID" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_hfContactFormID" />
+	<div class="eds_modalContent eds_animated">
+		<h3>
+			<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormTitle"></span></h3>
+		<div>
+			<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upContactForm">
+			
+					<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactFormMessageSent" class="eds_formStatus" style="display: none">
+				
+						<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblMessageSent">Message sent.</span>
+					
+			</div>
+					<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactInputForm">
+				
+						<div class="eds_labelAndInput eds_labelWidth100">
+							<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormYourName">Name:</span>
+							<input name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$tbContactFormYourName" type="text" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbContactFormYourName" class="text" />
+							
+							
+						</div>
+						<div class="eds_labelAndInput eds_labelWidth100">
+							<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormYourEmail">Email:</span>
+							<input name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$tbContactFormYourEmail" type="text" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbContactFormYourEmail" class="text" />
+							
+							
+							
+						</div>
+						<div class="eds_labelAndInput eds_labelWidth100 eds_bigInput">
+							<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormSubject">Subject:</span>
+							<input name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$tbContactFormSubject" type="text" value="Program initiated to help resolve unsolved homicide cases" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbContactFormSubject" class="text" />
+							
+							
+						</div>
+						<div class="eds_labelAndInput eds_labelWidth100 eds_bigInput">
+							<span id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_lblContactFormMessage">Message:</span>
+							<textarea name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$tbContactFormMessage" rows="2" cols="20" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_tbContactFormMessage" class="eds_bigerInput">
+</textarea>
+							
+						</div>
+						<div class="edn_bottomButtonWrapper">
+							<input type="submit" name="dnn$ctr441$ViewEasyDNNNewsMain$ctl00$btnSendContactEmail" value="Send" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;dnn$ctr441$ViewEasyDNNNewsMain$ctl00$btnSendContactEmail&quot;, &quot;&quot;, true, &quot;vgContactForm&quot;, &quot;&quot;, false, false))" id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_btnSendContactEmail" class="submit" />
+						</div>
+					
+			</div>
+				
+		</div>
+			<div id="dnn_ctr441_ViewEasyDNNNewsMain_ctl00_uppContactForm" style="display:none;">
+			
+					<div class="eds_eventRegistrationLoading">
+					</div>
+				
+		</div>
+		</div>
+		<span class="eds_modalClose eds_closeWindowButtonOuter" data-target-id='dnn_ctr441_ViewEasyDNNNewsMain_ctl00_pnlContactForm'>x</span>
+	</div>
+
+	</div>
+
+
+
+
+
+
+
+</div><!-- End_Module_441 --></div>
+</div>
+
+</div><div class="DnnModule DnnModule-EasyDNNnews DnnModule-442"><a name="442"></a>
+<div class="eds_containers_Galore eds_templateGroup_default eds_template_Default eds_style_custom_sokxyldqxal">
+	<h2 class="eds_bottomBorder"><span id="dnn_ctr442_dnnTITLE_titleLabel" class="eds_containerTitle">Past</span>
+
+
+</h2>
+	<div id="dnn_ctr442_ContentPane"><!-- Start_Module_442 --><div id="dnn_ctr442_ModuleContent" class="DNNModuleContent ModEasyDNNnewsC">
+	
+<script type="text/javascript">
+	/*<![CDATA[*/
+	
+	
+	
+	
+	
+	
+	
+	
+
+	eds1_8(function ($) {
+		if (typeof edn_fluidvids != 'undefined')
+			edn_fluidvids.init({
+				selector: ['.edn_fluidVideo iframe'],
+				players: ['www.youtube.com', 'player.vimeo.com']
+			});
+		
+
+	});
+	/*]]>*/
+</script>
+
+
+
+<div id="EDN_Vision" class="news Vision_Style_custom_snmzacfnnnb eds_style_custom_snmzacfnnnb eds_subCollection_news eds_news_Vision eds_template_List_Article_CashForTips eds_templateGroup_listArticleDefault eds_styleSwitchCriteria_module_442">
+	
+
+	
+
+	<div id="dnn_ctr442_ViewEasyDNNNewsMain_ctl00_pnlListArticles">
+		
+		
+		<!--ArticleRepeat:Before:-->
+<div class="edn_442_article_list_wrapper"><!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/looking-for-information-in-cold-cases" target="_self">Looking for information in cold cases</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 17 October 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/looking-for-information-in-cold-cases" target="_self"><img alt="Looking for information in cold cases" src="/Portals/0/EasyDNNNews/1218/200200p442EDNthumbCrimeStoppers-Blank.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p>Crime Stoppers is seeking tips or any information which might be helpful in solving the below listed homicides which have occurred in Sangamon County in past years . In some instances, these tragic criminal acts occurred many years ago and although the cases are not forgotten, new information has not materialized for a long period of time. New information is needed in all of these cases and it is hoped that, over time, someone has decided to come forward with information which might help investigators.</p>
+
+<table border="0" width="100%">
+ <tbody>
+  <tr>
+   <td width="33%"><strong>Victim(s)</strong></td>
+   <td width="33%"><strong>Date</strong></td>
+   <td width="33%"><strong>Location</strong></td>
+  </tr>
+  <tr>
+   <td>Anthony Gant</td>
+   <td>08/07/2011</td>
+   <td>1904 S Wirt</td>
+  </tr>
+  <tr>
+   <td>Kaiser Bender</td>
+   <td>04/22/2010</td>
+   <td>1100 S Martin Luther King</td>
+  </tr>
+  <tr>
+   <td>Leonard J. Linder</td>
+   <td>03/07/2005</td>
+   <td>2170 S Taylor</td>
+  </tr>
+  <tr>
+   <td>Lakisha Criss / Barron Rice</td>
+   <td>05/25/2005</td>
+   <td>2116 E Lawrence</td>
+  </tr>
+  <tr>
+   <td>Robert MacAfee</td>
+   <td>02/12/1997</td>
+   <td>1115 N 12th</td>
+  </tr>
+  <tr>
+   <td>Alonzo Walker</td>
+   <td>08/22/1992</td>
+   <td>1300 E Capitol</td>
+  </tr>
+ </tbody>
+</table>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/looking-for-information-in-cold-cases" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-shooting-death" target="_self">Information sought in 2006 shooting death</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 21 September 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-shooting-death" target="_self"><img alt="Information sought in 2006 shooting death" src="/Portals/0/EasyDNNNews/1210/200200p442EDNthumb121023530444_BG1.JPG" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Victims:</strong> Santiago D. Roberts &amp; Victor A. Chairs<br />
+<strong>Date of Incident:</strong> March 14, 2006<br />
+<strong>Address of Incident:</strong> 918 W. Maple North, Springfield</p>
+
+<p>On Tuesday, March 14th, 2006 at approximately 0645 hours the Springfield Police Department was called to 918 W. Maple North regarding two people that were found inside the residence shot to death. The two were identified as the resident of the home Santiago D. Roberts M/B DOB 01/01/84 and his friend Victor A. Chairs M/B DOB 11/26/84. During the course of the double homicide investigation a suspect was identified and interviewed. Unfortunately, there is not enough information at this time to present the case to the court system in pursuance of criminal charges which would result in a conviction. The police are looking for any information persons may have about the homicide of Santiago Roberts and Victor Chairs. If anyone has any information about the homicide, it may be of a nature that it will contribute to the investigation and they are encouraged to call Crime Stoppers.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-shooting-death" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-needed-on-double-homicide-cold-case" target="_self">Information needed on double homicide cold case</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 10 September 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-needed-on-double-homicide-cold-case" target="_self"><img alt="Information needed on double homicide cold case" src="/Portals/0/EasyDNNNews/1207/200200p442EDNthumb1207BothPictures.png" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Victims:</strong> Christopher B. Nesch &amp; James L. Crews<br />
+<strong>Location of Incident:</strong> 2035 Grant Street Springfield, IL (Laketown)<br />
+<strong>Date of Incident:</strong> 12/08/12</p>
+
+<p>On December 8, 2012 at approximately 3:40 am, Deputies from the Sangamon County Sheriff&rsquo;s Office were dispatched to the 2000 block of Grant Street in Springfield in the Laketown area regarding multiple gun shots which were heard in the area. Upon arrival, deputies found victims Christopher Nesch and James Crews who had been shot multiple times. Both Christopher Nesch and James Crews had been sitting in a vehicle which was parked on the roadway. Both victims died as a result of their injuries, Nesch at the scene and Crews while undergoing emergency treatment. Investigators determined that a dark colored vehicle, similar in make and model to a Dodge Charger was observed in the area at the time of the shooting.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-needed-on-double-homicide-cold-case" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-cold-case-freddie-williams" target="_self">Information sought in 2006 cold case (Freddie Williams)</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 24 August 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-cold-case-freddie-williams" target="_self"><img alt="Information sought in 2006 cold case (Freddie Williams)" src="/Portals/0/EasyDNNNews/1202/200200p442EDNthumbFreddieLWilliams.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Victim:</strong> Freddie L. Williams<br />
+<strong>Location of Incident:</strong> 11th &amp; Reynolds<br />
+<strong>Date of Incident:</strong> June 8, 2006</p>
+
+<p>On Thursday, June 8, 2006 at approximately 5:01 a.m., Springfield Police Officers were dispatched to the area of 11th and Reynolds for a reported stabbing. Upon arrival, officers located the victim, Freddy L. Williams (M/B/10-23-47). Williams was conscious when officers arrived and he was bleeding from a stab wound to his chest. He said he had just returned home from dropping his girlfriend off at work. Williams said he was walking up to his residence when a black male jumped out of the bushes and stabbed him.</p>
+
+<p>He told officers the suspect fled without attempting to rob him. Williams was transported by ambulance to Memorial Medical Center and was pronounced deceased at 6:10 a.m.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2006-cold-case-freddie-williams" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2007-shooting-alfred-w-dixon" target="_self">Information sought in 2007 Shooting (Alfred W. Dixon)</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 10 August 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2007-shooting-alfred-w-dixon" target="_self"><img alt="Information sought in 2007 Shooting (Alfred W. Dixon)" src="/Portals/0/EasyDNNNews/199/200200p442EDNthumbAlfredWDixon.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Date of Incident:</strong> May 22, 2007<br/>
+<strong>Location of Incident:</strong> 5th & South Grand Ave, Springfield<br/>
+<strong>Victim:</strong> Alfred Dixon</p>
+
+<p>On the May 22, 2007 at 3:48 am the Sangamon County Central Dispatch System received a 9-1-1 call in reference to a black male that was lying in the roadway at the intersection of 5th and South Grand. The male was bleeding and was not breathing. Multiple motorists had stopped to give the male, later identified as Alfred W Dixon (DOB 06/15/1957), chest compressions while the Springfield Fire Department, America Ambulance, and the Springfield Police Department were en route. These life saving efforts were continued while Alfred was transported to St. Johns Hospital. At St. Johns, Emergency Room Personnel located two gunshot wounds and it was determined that the injuries from the wounds were life threatening. He was placed on life support however he was pronounced deceased on May 26, 2007.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-2007-shooting-alfred-w-dixon" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-two-shootings" target="_self">Information sought in two shootings</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 27 July 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-two-shootings" target="_self"><img alt="Information sought in two shootings" src="/Portals/0/EasyDNNNews/193/200200p442EDNthumbColdCase-7-27-16.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Date of Incident:</strong> August 1, 2003<br />
+<strong>Address of Incident:</strong> 1315 E. Cook<br />
+<strong>Victims:</strong> Shameka Wright &amp; Jared Womack</p>
+
+<p>On the evening of August 1st, 2003 the Springfield Police Dispatch received a 9-1-1 call from an unknown hysterical juvenile female caller who reported that her mom had been shot at 1315 E. Cook. A few minutes later a second call was received from an adult male requesting an ambulance because a girl had been shot. The dispatcher attempted to get a name of the caller but he said, &ldquo;The paramedics are here&rdquo; and then hung up. Firefighters and ambulance personnel responded to the scene and found a female victim identified as Shameka Wright (DOB 5/02/1980) lying on the couch in the living room bleeding from several wounds to her face and upper body.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-in-two-shootings" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-on-missing-person-cold-case" target="_self">Information sought on missing person cold case</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 14 July 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-on-missing-person-cold-case" target="_self"><img alt="Information sought on missing person cold case" src="/Portals/0/EasyDNNNews/189/200200p442EDNthumbMichelleBianco.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Date of Incident:</strong> April 5, 2008<br />
+<strong>Location:</strong> 1236 N. Oaklane Road<br />
+<strong>Victim:</strong> Michelle Bianco</p>
+
+<p>Michelle Bianco was last seen and heard from on April 5th, 2008 at her cousin&rsquo;s home at the 2100 block of South Grand Avenue East in Springfield. At the time Michelle had blond shoulder length hair and blue eyes. She was described as being a white female standing 5&rsquo;7&rdquo; tall and weighing 112 pounds. She was reported missing by her boyfriend who discovered her missing when he returned home from an out of town trip on April 6, 2008. No family or friends have spoken to her since she was last seen at her cousin&rsquo;s home.</p>
+
+<p>Police received information that on the evening of April 5, 2008 Michelle, also known as Shelly, was seen getting into a black Pontiac with a sunroof which was driven by a white male with a small build, black hair over his ears, and an unshaven face. The driver appeared to know Michelle and offered her a ride home which she willingly accepted. She has not been seen or heard from since. Due to the suspicious nature of her disappearance and the likelihood of foul play, Crime Stoppers is presenting this case to the public seeking information for investigators. If information is presented to Crime Stoppers which leads to an arrest of a person responsible for foul play in the disappearance and homicide of Michelle Bianco, Crime Stoppers will pay $5000 cash to the anonymous tipster.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/information-sought-on-missing-person-cold-case" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2013-death-of-norma-lipskis" target="_self">Seeking information about 2013 death of Norma Lipskis</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 6 July 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2013-death-of-norma-lipskis" target="_self"><img alt="Seeking information about 2013 death of Norma Lipskis" src="/Portals/0/EasyDNNNews/187/200200p442EDNthumb18712011119_838524702912414_2636952422761884507_n.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Victim:</strong> Norma Lipskis<br />
+<strong>Location of Incident:</strong> 6 [street address withheld] Dr. Rochester, IL<br />
+<strong>Date of Incident:</strong> July 25th, 2013</p>
+
+<p>On July 25th 2013 at approximately 9:38 pm, Rochester Police Department responded to 6 [street address withheld] Road in reference to a 70 year old female lying on the bathroom floor. The female, later identified as Norma Lipskis, was found by responding Officer&rsquo;s lying unconscious on the bathroom floor. After medical personnel had arrived at the house, it was determined Norma had passed away.</p>
+
+<p>On the morning of July 29th 2013, the Sangamon County Sheriff&#39;s Office was contacted by the Rochester Police Department and the Sangamon County Coroner&rsquo;s Office and was asked to assist with the investigation. After a review of the evidence, the death of Norma Lipskis was determined to be a Homicide.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2013-death-of-norma-lipskis" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2012-shooting-of-landis-bates" target="_self">Seeking information about 2012 shooting of Landis Bates</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 16 June 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2012-shooting-of-landis-bates" target="_self"><img alt="Seeking information about 2012 shooting of Landis Bates" src="/Portals/0/EasyDNNNews/183/200200p442EDNthumb183AR160619691.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p><strong>Victim:</strong>Landis Bates<br />
+<strong>Location of Incident:</strong> 1510 Melrose<br />
+<strong>Date of Incident:</strong> August 18, 2012</p>
+
+<p>On August 18, 2012 at 1:52 am the Springfield Police Department received a call reporting that a shooting had just occurred at the Sandtrap Tavern located at 1510 E Melrose. Officers arrived to find the victim Landis M. Bates, a male black DOB 08/25/89 lying at the northeast corner of Melrose and Foxbridge Road. Landis was transported to Memorial Medical Center where he died from a gunshot wound.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2012-shooting-of-landis-bates" target="_self">Read more</a></div>
+	</div>
+</div>
+<!--ArticleTemplate-->
+<div class="EDN_article">
+	
+	<h2><a class="articleTitle" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2010-death" target="_self">Seeking information about 2010 death</a></h2>
+	
+	<ul class="EDN_meta-details">
+		<li class="EDN_publish-date">
+		
+		 1 June 2016
+		
+		</li>
+	</ul>
+	
+	<div class="EDN_mediaContainer">
+		<a href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2010-death" target="_self"><img alt="Seeking information about 2010 death" src="/Portals/0/EasyDNNNews/177/200200p442EDNthumb177Jones.jpg" /></a>
+	</div>
+	
+  	
+	<div class="EDN_article_content">
+		<p>On 9/30/10 at 3:22 pm Officers were called to the 3800 block of South 2nd Street in Springfield for a one vehicle accident in which a car had run off the road into a corn field. Deputies arrived and found James L Jones (M/B 08/04/77) inside the vehicle unresponsive. He was transported to Memorial Medical Center where it was determined that he had been the victim of a fatal gunshot wound, he was pronounced deceased at the hospital.</p>
+		<div class="EDN_readMoreButtonWrapper"><a class="EDN_readmore EDN_readMoreButton" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2010-death" target="_self">Read more</a></div>
+	</div>
+</div>
+</div><!--ArticleRepeat:After:-->
+
+<div class="EDN_article_rss_wrapper">
+	<a href="http://www.cashfortips.us/Archives/Cold-Cases/rss/442" target="_blank"><span></span>RSS</a>
+</div>
+
+
+		<div class="article_pager"><a class="active page" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2012-shooting-of-landis-bates-13">1</a><a class="page" href="http://www.cashfortips.us/Archives/Cold-Cases/seeking-information-about-2012-shooting-of-landis-bates-14">2</a></div>
+	
+	</div>
+
+	
+
+	
+	
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</div><!-- End_Module_442 --></div>
+</div>
+
+</div></div>
+			<div id="dnn_sidebarPane8" class="col-sm-4 eds_container"><div class="DnnModule DnnModule-DNN_HTML DnnModule-443"><a name="443"></a><div id="dnn_ctr443_ContentPane"><!-- Start_Module_443 --><div id="dnn_ctr443_ModuleContent" class="DNNModuleContent ModDNNHTMLC">
+	<div id="dnn_ctr443_HtmlModule_lblContent" class="Normal">
+	<h3><span style="color:#990000;">If you see a crime in progress or need to report an emergency, please call 911</span></h3>
+
+<h3>Submit a Tip Online:</h3>
+
+<ul>
+ <li>Go to <a href="https://www.tipsubmit.com/WebTips.aspx?AgencyID=672" target="_blank">this site</a></li>
+ <li>Enter your details and click &quot;Submit Tip&quot;</li>
+</ul>
+
+<p>*To check on a submission go <a href="https://www.tipsubmit.com/WebTips.aspx?AgencyID=672">here</a> and enter your unique submission number</p>
+
+<h3>Submit a Tip by Phone:</h3>
+
+<ul>
+ <li>Call Crime Stoppers at 217-788-8427 (1-800-397-2288)</li>
+</ul>
+
+<h3>Submit a Tip by Text:</h3>
+
+<p>Instructions on how to send an anonymous text tip:</p>
+
+<ul>
+ <li>Select text &quot;Messaging&quot; or &quot;SMS&quot; (short messaging service) on your phone&rsquo;s main menu.</li>
+ <li>Create (compose) a new message, beginning with the keyword TIP672 (not case sensitive) in the body of the message.</li>
+ <li>Send the message to the short code of 274637 (Crimes)</li>
+ <li>Your initial submission will trigger an auto response from the secure transaction server.</li>
+ <li>You will receive brief notes and a unique code number to that response.</li>
+ <li>Text STOP to 274637 to cancel. Text HELP to 274637 for help. Msg&amp;Data Rates May Apply.<br />
+ <a href="http://www.tipsoft.com/index.asp?P=TandC">Terms and Conditions</a>, <a href="http://www.crimereports.com/home/privacy">Privacy Policy</a>, <a href="http://www.crimereports.com/home/terms">Terms of Use</a></li>
+</ul>
+
+</div>
+
+</div><!-- End_Module_443 --></div>
+</div></div>
+		</div>
+	</div>
+	<div id="dnn_contentPane8" class="container-fluid DNNEmptyPane"></div>
+	<div class="container-fluid">
+		<div class="row">
+			<div id="dnn_sidebarLeftPane8" class="col-sm-4 eds_container DNNEmptyPane"></div>
+			<div id="dnn_rightPane8" class="col-sm-8 eds_container DNNEmptyPane"></div>
+		</div>
+	</div>
+	<div class="eds_bottomBannerBg">
+		<div id="dnn_BottomBanner" class="container-fluid eds_container DNNEmptyPane"></div>
+	</div>
+	<div id="dnn_BottomPane1" class="container-fluid eds_container DNNEmptyPane"></div>
+	<div id="dnn_BottomPane2" class="eds_bottomPaneWide DNNEmptyPane"></div>
+	<div id="dnn_BottomPane3" class="container-fluid eds_container DNNEmptyPane"></div>
+	<!-- footer_StyleWizardTemplateSection -->
+	<div class="edsFooterBackground eds_footer2 clearfix">
+		<div class="container-fluid">
+			<div class="footerBox2Container eds_firstContainer" >
+				<div id="dnn_Footer1" class="footerBox DNNEmptyPane"></div>
+			</div>
+			<div class="footerBox2Container eds_secondContainer">
+				<div id="dnn_Footer2" class="footerBox eds_second DNNEmptyPane"></div>
+			</div>
+			<div class="eds_footerBoxSeparator"></div>
+			<div class="footerBox2Container eds_thirdContainer">
+				<div id="dnn_Footer3" class="footerBox DNNEmptyPane"></div>
+			</div>
+			<div class="footerBox2Container eds_lastContainer">
+				<div id="dnn_Footer4" class="footerBox eds_last DNNEmptyPane"></div>
+			</div>
+		</div>
+	</div>
+	<div class="edsCopyrightBg edsCopyrightBg2">
+		<div class="edsCopyright container-fluid clearfix">
+			<div>
+				<span id="dnn_dnnCopyright_lblCopyright" class="SkinObject">Copyright 2018 by Sangamon and Menard Crime Stoppers</span>
+
+				<a id="dnn_dnnTerms_hypTerms" class="SkinObject" rel="nofollow" href="http://www.cashfortips.us/Terms">Terms Of Use</a>
+				<a id="dnn_dnnPrivacy_hypPrivacy" class="SkinObject" rel="nofollow" href="http://www.cashfortips.us/Privacy">Privacy Statement</a>
+			</div>
+			<div id="dnn_Footer" class="eds_footerPane DNNEmptyPane"></div>
+		</div>
+	</div>
+<!-- footer_StyleWizardTemplateSectionEnd -->
+</div>
+<a data-options='{ "speed": 700,"easing": "easeOutQuint","updateURL": false }' href="#" class="eds_scrollTo eds_backToTop"><span>Back To Top</span></a>
+
+        <input name="ScrollTop" type="hidden" id="ScrollTop" />
+        <input name="__dnnVariable" type="hidden" id="__dnnVariable" autocomplete="off" value="`{`__scdoff`:`1`,`sf_siteRoot`:`/`,`sf_tabId`:`95`}" />
+        <input name="__RequestVerificationToken" type="hidden" value="XMtTK6KotUc5zswTNgLlBMy-kREPaDYQZzrDyCudN781E8uo8qd8IKOL0glbH4EWiveIQQ2" />
+    
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.UI._UpdateProgress, {"associatedUpdatePanelId":"dnn_ctr441_ViewEasyDNNNewsMain_ctl00_upContactForm","displayAfter":100,"dynamicLayout":true}, null, null, $get("dnn_ctr441_ViewEasyDNNNewsMain_ctl00_uppContactForm"));
+});
+//]]>
+</script>
+</form>
+    <!--CDF(Javascript|/js/dnncore.js)--><!--CDF(Javascript|/js/dnn.modalpopup.js)--><!--CDF(Css|/Resources/Shared/stylesheets/dnndefault/7.0.0/default.css)--><!--CDF(Css|/Portals/_default/Skins/Galore/skin.css)--><!--CDF(Css|/Portals/_default/Containers/Galore/container.css)--><!--CDF(Css|/Portals/_default/Containers/Galore/container.css)--><!--CDF(Css|/Portals/_default/Containers/Galore/container.css)--><!--CDF(Css|/Portals/0/portal.css)--><!--CDF(Css|/Resources/Search/SearchSkinObjectPreview.css)--><!--CDF(Javascript|/Resources/Search/SearchSkinObjectPreview.js)--><!--CDF(Javascript|/js/dnn.js)--><!--CDF(Javascript|/js/dnn.servicesframework.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/eds1.8.2.js)--><!--CDF(Css|/DesktopModules/EasyDNNNews/static/rateit/css/rateit.css)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/jquery.rateit.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/jquery.cookie.js)--><!--CDF(Css|/DesktopModules/EasyDNNNews/static/common/common.css)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/static/fluidvids_2_3_0/fluidvids_custom.min.js)--><!--CDF(Css|/DesktopModules/EasyDNNnews/Templates/_default/Vision/Vision.css)--><!--CDF(Css|/DesktopModules/EasyDNNnews/Templates/_default/Vision/StylesCSS/custom_snmzacfnnnb.css)--><!--CDF(Css|/DesktopModules/EasyDNNNews/static/smbLight/themes/modern/modern.css)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/static/imagesLoaded/imagesLoaded_3.1.4.min.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/static/smbLight/js/smbLight-1.3_1.8.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/static/hammerjs/hammer.2.0.4.min.js)--><!--CDF(Css|/DesktopModules/EasyDNNNews/ChameleonGalleryPresets/common/base.css)--><!--CDF(Css|/DesktopModules/EasyDNNNews/ChameleonGalleryPresets/themes/NewsOne/NewsOne.css)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/jquery.mousewheel.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/jquery.tinyscrollbar.js)--><!--CDF(Javascript|/DesktopModules/EasyDNNNews/js/jquery.chameleonSlider_2.1_1.8.min.js)--><!--CDF(Css|/DesktopModules/EasyDNNNews/static/rateit/css/rateit.css)--><!--CDF(Css|/DesktopModules/EasyDNNnews/Templates/_default/Vision/Vision.css)--><!--CDF(Css|/DesktopModules/EasyDNNnews/Templates/_default/Vision/StylesCSS/custom_snmzacfnnnb.css)--><!--CDF(Javascript|/Resources/Shared/Scripts/jquery/jquery.hoverIntent.min.js)--><!--CDF(Javascript|/Resources/Shared/Scripts/dnn.jquery.js)--><!--CDF(Javascript|/Resources/Shared/Scripts/jquery/jquery.hoverIntent.min.js)--><!--CDF(Javascript|/Resources/libraries/jQuery/01_09_01/jquery.js)--><!--CDF(Javascript|/Resources/libraries/jQuery-UI/01_11_03/jquery-ui.js)-->
+    
+</body>
+</html>
+

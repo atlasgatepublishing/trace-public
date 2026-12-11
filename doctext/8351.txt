@@ -1,0 +1,29 @@
+WARC/1.0
+WARC-Type: response
+WARC-Date: 2019-01-20T14:56:26Z
+WARC-Record-ID: <urn:uuid:09046f17-5c10-44e2-87b0-c0532965218a>
+Content-Length: 540
+Content-Type: application/http; msgtype=response
+WARC-Warcinfo-ID: <urn:uuid:149dc719-92b7-46f3-bb33-53b75f4a3cfa>
+WARC-Concurrent-To: <urn:uuid:8e118e1f-1999-4e47-9ae7-1f8c8ff38964>
+WARC-IP-Address: 74.121.180.5
+WARC-Target-URI: http://www.cashfortips.us/Newsroom/cold-case-reward-program-extended
+WARC-Payload-Digest: sha1:5CIRX6EPZ6ODHXJSLCH4HKGY647UJZZX
+WARC-Block-Digest: sha1:PFMRURBW6ZOISFL2OLOPKQSHGXJC3ZGL
+WARC-Identified-Payload-Type: text/html
+
+HTTP/1.1 307 Moved Temporarily
+Content-Type: text/html; charset=UTF-8
+Location: https://www.cashfortips.us/Newsroom/cold-case-reward-program-extended
+Server: 
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-ASPNET-VERSION: 
+X-POWERED-BY: 
+X-ASPNETMVC-VERSION: 
+Date: Sun, 20 Jan 2019 14:56:23 GMT
+Content-Length: 192
+
+<head><title>Document Moved</title></head>
+<body><h1>Object Moved</h1>This document may be found <a HREF="https://www.cashfortips.us/Newsroom/cold-case-reward-program-extended">here</a></body>
+
