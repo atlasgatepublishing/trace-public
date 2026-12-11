@@ -1,0 +1,13 @@
+Doe Network case page capture
+Case code: 6104DMIL
+Source URL: https://www.doenetwork.org/cases/6104dmil.html
+Capture method: Case page text as returned in browser search results for the quoted case code, session of 2026-12-10. A direct fetch of the case page returns only a frame shell, so the search result text of the page is the capture relied on.
+Session: 2026-12-10, America/Chicago
+
+Name or description: Bruce Nelson Campbell Sr.
+Classification: Missing
+Missing since or date found: April 15, 1959
+Location: Jacksonville, Morgan County, Illinois
+Age: 57 yrs
+
+Date of birth stated on the case page: January 25, 1902. No investigating agency or NamUs field appeared in the case page text returned.

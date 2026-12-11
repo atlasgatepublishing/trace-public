@@ -1,0 +1,13 @@
+Doe Network case page capture
+Case code: 3568DFIL
+Source URL: https://www.doenetwork.org/cases/3568dfil.html
+Capture method: Case page text as returned in browser search results for the quoted case code, session of 2026-12-10. A direct fetch of the case page returns only a frame shell, so the search result text of the page is the capture relied on.
+Session: 2026-12-10, America/Chicago
+
+Name or description: Tara Beth White
+Classification: Endangered Missing
+Missing since or date found: March 27, 1997
+Location: Galesburg, Knox County, Illinois
+Age: 40 yrs
+Investigating agency: Knox County Sheriff's Department
+NamUs case number: 28564

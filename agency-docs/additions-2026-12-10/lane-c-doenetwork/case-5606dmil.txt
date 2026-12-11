@@ -1,0 +1,13 @@
+Doe Network case page capture
+Case code: 5606DMIL
+Source URL: https://solvepedia.org/cases/MP14501
+Capture method: Second hand capture, graded Reported: Solvepedia case page citing Doe Network case ID 5606DMIL, returned in browser search results, session of 2026-12-10. That source states the Doe Network profile for this case does not currently display case specific information and appears to redirect to the organization homepage. No Doe Network case page text was returned by search.
+Session: 2026-12-10, America/Chicago
+
+Name or description: Robert Wayne Linder
+Missing since or date found: June 2, 1969
+Location: Chicago, Illinois
+Age: 24 yrs
+NamUs case number: MP14501
+
+Solvepedia text: Robert Wayne Linder, a 24 year old business student at DePaul University in Chicago, disappeared on June 2, 1969, after completing a final exam and withdrawing cash from a bank to pay a rent deposit on an apartment. NamUs case MP14501.

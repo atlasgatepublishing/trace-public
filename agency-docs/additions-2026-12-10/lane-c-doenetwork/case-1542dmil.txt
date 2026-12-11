@@ -1,0 +1,14 @@
+Doe Network case page capture
+Case code: 1542DMIL
+Source URL: https://www.doenetwork.org/cases/1542dmil.html
+Capture method: Case page text as returned in browser search results for the quoted case code, session of 2026-12-10. A direct fetch of the case page returns only a frame shell, so the search result text of the page is the capture relied on.
+Session: 2026-12-10, America/Chicago
+
+Name or description: Kenneth Sanders
+Classification: Missing
+Missing since or date found: December 1, 1996
+Location: Chicago, Illinois
+Age: 33 yrs
+Investigating agency: Chicago Police Department
+
+No NamUs field was present in the case page text in hand.

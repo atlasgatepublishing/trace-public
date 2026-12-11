@@ -1,0 +1,20 @@
+Page title: Evan Banyon-Lane, The Charley Project
+Source URL: https://charleyproject.org/case/evan-banyon-lane
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Evan Banyon-Lane
+Missing Since: 03/15/2021
+Missing From: Chicago, Illinois
+Classification: Endangered Missing
+Sex: Male
+Race: Black
+Age at disappearance: 15 years old
+Height: Unknown
+Weight: Unknown
+Hair: Black
+Eyes: Brown
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

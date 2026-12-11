@@ -1,0 +1,20 @@
+Page title: Joan Yarbrough Bernal, The Charley Project
+Source URL: https://charleyproject.org/case/joan-yarbrough-bernal
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Joan Yarbrough Bernal
+Missing Since: 12/09/1988
+Missing From: Joliet, Illinois
+Classification: Endangered Missing
+Sex: Female
+Race: White
+Age at disappearance: 34 years old
+Height: 5'0 - 5'3
+Weight: 130 - 140 pounds
+Hair: Brown
+Eyes: Blue
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

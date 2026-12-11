@@ -1,0 +1,20 @@
+Page title: Tracie A. Bell, The Charley Project
+Source URL: https://charleyproject.org/case/tracie-a-bell
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Tracie A. Bell
+Missing Since: 03/06/2018
+Missing From: Richton Park, Illinois
+Classification: Endangered Missing
+Sex: Female
+Race: Black
+Age at disappearance: 54 years old
+Height: 5'8
+Weight: 150 - 200 pounds
+Hair: Black
+Eyes: Brown
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

@@ -1,0 +1,22 @@
+Page title: Marcy Jo Andrews, The Charley Project
+Source URL: https://charleyproject.org/case/marcy-jo-andrews
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Marcy Jo Andrews
+Missing Since: 02/14/1984
+Missing From: Chicago, Illinois
+Classification: 
+Sex: 
+Race: 
+Age at disappearance: 
+Height: 
+Weight: 
+Hair: 
+Eyes: 
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Note: Structured header not present in fetched text. Date and place taken from the opening facts of the fetched page text.
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

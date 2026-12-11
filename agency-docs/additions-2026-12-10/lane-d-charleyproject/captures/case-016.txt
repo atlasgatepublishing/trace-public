@@ -1,0 +1,20 @@
+Page title: Garren Rudolf Beller, The Charley Project
+Source URL: https://charleyproject.org/case/garren-rudolf-beller
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Garren Rudolf Beller
+Missing Since: 11/19/2009
+Missing From: Chicago, Illinois
+Classification: Endangered Missing
+Sex: Male
+Race: White
+Age at disappearance: 38 years old
+Height: 5'6
+Weight: 160 - 200 pounds
+Hair: Brown
+Eyes: Brown/hazel
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

@@ -1,0 +1,22 @@
+Page title: Michael Steven Bowcott, The Charley Project
+Source URL: https://charleyproject.org/case/michael-bowcott
+Captured: 2026-12-10 22:50:47 CST (America/Chicago)
+Source: The Charley Project, charleyproject.org
+
+Structured listing facts as fetched from the case page:
+Name: Michael Steven Bowcott
+Missing Since: 06/17/2001
+Missing From: Peoria, Illinois
+Classification: Endangered Missing
+Sex: Male
+Race: White
+Age at disappearance: 47 years old
+Height: 5'6
+Weight: 100 pounds
+Hair: Graying black
+Eyes: Brown
+NamUs or NCIC number: Not found in the fetched text of this page. Method: the full fetched text was read and searched for NamUs and NCIC mentions. None appeared.
+
+Note: Case page URL as returned: https://charleyproject.org/case/michael-bowcott
+
+Capture limit: this file records the structured listing facts relied on for the CSV. Narrative case text was read in the browser fetch but is not reproduced here, beyond short factual fields, per the task terms.

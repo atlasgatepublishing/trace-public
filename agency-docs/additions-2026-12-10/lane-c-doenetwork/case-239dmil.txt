@@ -1,0 +1,13 @@
+Doe Network case page capture
+Case code: 239DMIL
+Source URL: https://www.doenetwork.org/cases/239dmil.html
+Capture method: Case page text as returned in browser search results for the quoted case code, session of 2026-12-10. A direct fetch of the case page returns only a frame shell, so the search result text of the page is the capture relied on.
+Session: 2026-12-10, America/Chicago
+
+Name or description: James Richard Howell
+Classification: Endangered Missing
+Missing since or date found: May 28, 1969
+Location: Sterling, Whiteside County, Illinois
+Age: 9 yrs
+Investigating agency: Whiteside County Sheriff's Office; Sterling Police Department
+NamUs case number: 6194

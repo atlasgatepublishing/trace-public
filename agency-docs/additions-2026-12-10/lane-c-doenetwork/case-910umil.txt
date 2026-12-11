@@ -1,0 +1,13 @@
+Doe Network case page capture
+Case code: 910UMIL
+Source URL: https://www.doenetwork.org/cases/910umil.html
+Capture method: Case page text as returned in browser search results for the quoted case code, session of 2026-12-10. A direct fetch of the case page returns only a frame shell, so the search result text of the page is the capture relied on.
+Session: 2026-12-10, America/Chicago
+
+Name or description: John Doe (unidentified male)
+Classification: Unidentified
+Missing since or date found: January 3, 2005 (case page; listing gives Jan. 6, 2005)
+Location: Summit, Cook County, Illinois
+Age: 50-65 yrs (estimated)
+Investigating agency: Cook County Medical Examiner's Office; Illinois State Police District 3
+NamUs case number: UP8588
