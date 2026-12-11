@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: SangamonLink, Sangamon County Historical Society, Research sources
+Source URL: https://sangamoncountyhistory.org/research-sources/
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+Sangamon Valley Collection, third floor, Lincoln Library, with access to newspaper microfilm. Microfilm of local newspapers also on the third floor, separate from the SVC proper. Abraham Lincoln Presidential Library, Sixth and Jefferson streets, editions of more than 100 Springfield newspapers on microfilm, and its Sangamon County newspaper collection includes publications from Auburn, Buffalo, Chatham, Divernon, Illiopolis, Mechanicsburg, New Berlin, Pawnee, Pleasant Plains, Riverton, Rochester and Williamsville. NewsBank available free to anyone with a Lincoln Library card, a searchable database of The State Journal Register and predecessors; people without that access can use GenealogyBank for a fee. Both Lincoln Library and ALPL have microfilm of local newspapers. Supports lane Section 1E.

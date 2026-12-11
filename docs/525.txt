@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Legacy.com, Norma Lipskis full obituary, published by The State Journal Register on Jul. 30, 2013
+Source URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+Norma J. Lipskis, 78, of Rochester, passed away Thursday, July 25, 2013, at her home. Born April 9, 1935 in Athens. Survived by son Mike Lawrence. Visitation Saturday, August 10, 2013, memorial service at Wilson Park Funeral Home, Rochester. Published by The State Journal Register on Jul. 30, 2013. Supports lane Section 2A, item 2.

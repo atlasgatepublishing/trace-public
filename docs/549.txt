@@ -1,0 +1,6 @@
+NOTE BASED (no capture made)
+Item: Illinois Newspaper Directory holdings table for the Rochester Times
+Recorded: December 9, 2026
+Reason no capture was made: The detailed record fetched in the lane returned the bibliographic block only, with no holdings table in the fetched text. The bibliographic block is captured at 01-inp-rochester-times-record.txt. No holding statement is taken from that record.
+Exact physical route, from the lane file Section 5: Lane Section 6 route: the same record opened in a live browser, or the WorldCat record for OCLC 56434022 opened at a library desk, either of which renders the holdings the text fetch dropped. Carried into pull P4 as a desk question at ALPL and Lincoln Library.
+No screenshot is claimed for this item. No file purporting to be the item itself exists in this evidence folder.

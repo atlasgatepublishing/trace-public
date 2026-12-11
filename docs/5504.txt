@@ -1,0 +1,13 @@
+CAPTURE 02. Text fetch capture, not a screenshot.
+Capture date: December 9, 2026, America Chicago (page crawled December 10, 2026, 02:44 UTC).
+Platform or source: Crime Stoppers of Sangamon and Menard Counties, cashfortips.us.
+URL: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
+Method: browser.open text fetch by Lane AX. Full page text was returned, 25 lines.
+
+Relevant text as returned:
+Victim: Norma Lipskis. Location of Incident: 6 Willimantic Dr. Rochester, IL. Date of Incident: July 25th, 2013.
+On July 25th 2013 at approximately 9:38 pm, Rochester Police Department responded to 6 Willimantic Road in reference to a 70 year old female lying on the bathroom floor. The female, later identified as Norma Lipskis, was found by responding Officers lying unconscious on the bathroom floor. After medical personnel had arrived at the house, it was determined Norma had passed away.
+On the morning of July 29th 2013, the Sangamon County Sheriff's Office was contacted by the Rochester Police Department and the Sangamon County Coroner's Office and was asked to assist with the investigation. After a review of the evidence, the death of Norma Lipskis was determined to be a Homicide.
+Crime Stoppers is offering $5000 for information which leads to the arrest of the person or persons responsible.
+The notice names no suspect, no person of interest, and no officer by name.
+Workups relying on this capture: the clearing findings, Workup 3 (Sommer response time frame), Workup 12 (Prez A. Dent fall claim, by comparison).

@@ -1,0 +1,36 @@
+Capture date: 2026-12-09 (America/Chicago)
+Platform: Facebook
+Source: American Dread post, August 23, 2026
+URL: https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/
+Method: Facebook connector (facebook-cli) post read and post comments read, metadata export. Comment text is not reproduced in this file per connector guidance; comment wording is as quoted in the lane file that this capture backs, and comment links and dates below verify the thread exists as described.
+
+Post ID: 122167268558990867
+Owner: American Dread
+Post created (user local): 2026-08-23T00:20:22.000-05:00
+Connector comment count on post: 22
+Visibility: public
+Retrieved at (user local): 2026-12-09T20:48:36.090-06:00
+
+Top level comments returned by connector: 20
+Comment metadata (id, date user local, reply count, comment URL):
+- 1390025499985204 | 2026-08-25T12:35:26.000-05:00 | replies: 2 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1390025499985204
+- 28178687948434149 | 2026-08-24T17:23:37.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=28178687948434149
+- 925816796631529 | 2026-08-24T13:50:32.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=925816796631529
+- 1381720564108066 | 2026-08-24T11:32:40.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1381720564108066
+- 1048042868093774 | 2026-08-24T10:38:46.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1048042868093774
+- 1031424502840047 | 2026-08-24T07:52:35.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1031424502840047
+- 2842789032759814 | 2026-08-24T00:28:57.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=2842789032759814
+- 1598406718612411 | 2026-08-23T20:15:43.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1598406718612411
+- 1070456332019756 | 2026-08-23T19:12:29.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1070456332019756
+- 2013698315945976 | 2026-08-23T17:19:16.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=2013698315945976
+- 2441037173310155 | 2026-08-23T16:20:15.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=2441037173310155
+- 2566300450482291 | 2026-08-23T16:05:51.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=2566300450482291
+- 1589562546155044 | 2026-08-23T11:47:50.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1589562546155044
+- 1470831954882434 | 2026-08-23T10:30:40.000-05:00 | replies: 4 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1470831954882434
+- 2287159118794289 | 2026-08-23T10:03:14.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=2287159118794289
+- 935445472282816 | 2026-08-23T09:38:55.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=935445472282816
+- 1583753263430380 | 2026-08-23T09:26:56.000-05:00 | replies: 1 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1583753263430380
+- 1100392665650558 | 2026-08-23T08:49:42.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1100392665650558
+- 1084016187434594 | 2026-08-23T08:09:01.000-05:00 | replies: 2 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1084016187434594
+- 1253106893554699 | 2026-08-23T07:45:20.000-05:00 | replies: 0 | https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/?comment_id=1253106893554699
+Comments retrieved at (user local): 2026-12-09T20:48:40.786-06:00

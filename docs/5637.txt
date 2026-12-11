@@ -1,0 +1,34 @@
+Lane BJ evidence item 01
+Verbatim production passages from Notorious Escapades episode 102, December 6, 2026
+Extracted December 9, 2026 from the investigation copy of the machine transcript.
+Source file, cited instead of recopied in full: round-6-public-voice/lane-at-podcast-trail/work/transcript-ep102/transcript.txt
+Identical copy: round-6-public-voice/lane-at-podcast-trail/evidence/episode-102-transcript-whisper-small.txt
+Transcription: Whisper small model, per Lane AT. One word at the chief passage is garbled in the machine transcript and is carried as printed, flagged in the lane file.
+Speaker throughout: Casey Rae, host. No guest in this episode.
+
+Passage 1, transcript position 148.420 to 171.980 seconds (about 2:28 to 2:52):
+"I plan on doing a second part to that episode in February where I go more in detail about the stuff in the FOIA documents because I think that that would kind of help people understand things a little bit better because it's such a bizarre case"
+
+Passage 2, transcript position 177.880 to 207.500 seconds (about 2:58 to 3:28):
+"reached out to the sheriff my contacts reached out to the sheriff were like hey can you look into this like because tips are being called in right and every time I think we're getting close to getting that case figured out it just like I feel like we just go back a million steps because good legitimate tips have been called in"
+
+Passage 3, transcript position 237.940 to 267.740 seconds (about 3:58 to 4:28):
+"was talking to the chief again recently we had about a 30 minute conversation and he talks to me like I'm a journalist which is kind of weird because I don't consider myself a journalist but he's like you know I think people reach out to you because they feel more comfortable than talking to us you know but I just feel everything back you know and obviously the police know a lot more than I do"
+Note: the word printed as "feel" in "I just feel everything back" is garbled in the machine transcript. Lane AT reads it in context as almost certainly "feed."
+
+Passage 4, transcript position 267.740 to 296.660 seconds (about 4:28 to 4:57):
+"just take with information I was able to get you know which anybody could apply for a FOIA you know they're gonna charge you per page but you can always you know pull that and get the information and there was a lot of information there was like over like 200 pages and also I have to mentally be in the right place to look at that stuff again because seeing"
+
+Passage 5, transcript position 296.660 to 326.590 seconds (about 4:57 to 5:27):
+"seeing those pictures if someone dead like that it just I don't know it it's very hard and then reading all the stuff and like there's very few cases that you just they kind of keep you up at night enormous is one of them because it's like I feel like most people have an idea the persons involved"
+
+Passage 6, transcript position 326.590 to 356.550 seconds (about 5:27 to 5:57):
+"I'm gonna say persons but it's it's proving it and and like the chief said on that episode and when I talk to him he's like you know sure there's some circumstantial evidence but you have to be able to prove that in court"
+
+Passage 7, transcript position 392.660 to 424.300 seconds (about 6:33 to 7:04):
+"so I definitely do plan on covering that again also another thing I was frustrated with you know you know Harris who was the last investigator I've had the chief give him my information twice because I would love for him to come on and just talk about that but I don't know what the issue is with him not getting back"
+
+Passage 8, transcript position 435.450 to 477.410 seconds (about 7:15 to 7:57):
+"you know and that town has never had like a murder and it's just very unfortunate so I definitely plan in February or March because I have to go through everything again and obviously there's some stuff I can't say a lot of stuff is redacted so like there was polygraphs I don't know who was polygraphed I can kind of have a general idea who was talked to like who sat down with the detectives because they don't say their name but you kind of based on questions you know who they talk to"
+
+End of evidence item 01.

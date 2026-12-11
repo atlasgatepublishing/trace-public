@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: WCIA
+URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/
+HTTP status (curl): 200
+Saved file: wcia-cold-case-murder-reopened-2016.html (35699 bytes)
+Method: curl saved page copy (HTML source as returned)

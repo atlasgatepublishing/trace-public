@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: NewsBank, The State Journal Register Archives front end
+Source URL: https://sj-r.newsbank.com/search?pub%5B0%5D=SJRB&page=123
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+About the Archive line returned in search: The State Journal Register archive contains articles from 1831 to the present. This is the title level and front end statement only. The article level Lipskis search requires library authentication: see note based file NB-01 in the index (NewsBank article level). Supports lane Sections 1E and 2B.

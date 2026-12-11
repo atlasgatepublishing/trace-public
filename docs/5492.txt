@@ -1,0 +1,7 @@
+Capture date: 2026-12-09 (America/Chicago)
+Platform: Crime Stoppers, cashfortips.us
+URL: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
+Method: Public web fetch (browser.open text fetch, page crawled within minutes of capture) on 2026-12-09. This note records what the fetched page contained. The companion HTML saved copy in this folder, where present, is the curl saved page copy.
+
+Verified on the fetched page:
+Notice headed Seeking information about 2013 death of Norma Lipskis, with victim, location and date fields and the full notice text, and no reader comment text on the page as fetched.

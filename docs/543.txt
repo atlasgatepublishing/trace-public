@@ -1,0 +1,6 @@
+NOTE BASED (no capture made)
+Item: NewsBank article level search on Lipskis, State Journal Register
+Recorded: December 9, 2026
+Reason no capture was made: Requires library authentication. The lane file Section 2B states the article level search requires the library authenticated product, Lincoln Library card access or the Abraham Lincoln Presidential Library subscription, and cannot be run by text fetch. The definitive NewsBank search has never been run in this investigation.
+Exact physical route, from the lane file Section 5: Pull P1. Lincoln Library card login to NewsBank, or in person at Lincoln Library, 326 S. 7th St., Springfield, or at ALPL, which holds its own NewsBank subscription through June 30, 2027. Run separately: Lipskis. Norma Lipskis. Willimantic. Rochester homicide, date limited. Two date ranges: July 25, 2013 to August 31, 2013, and August 1, 2014 to August 31, 2014. Capture every result screen, including a zero results screen. Fallback: GenealogyBank, same title, same terms and dates.
+No screenshot is claimed for this item. No file purporting to be the item itself exists in this evidence folder.

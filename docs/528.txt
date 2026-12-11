@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Lincoln Library, Indexes and Pathfinders (NewsDex and Microfilm Resources)
+Source URL: https://www.lincolnlibrary.info/learn/sangamon-valley-collection/indexes-pathfinders
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+The Lincoln Library Newspaper Index (NewsDex) includes the Illinois Times 1981 to 2017, the State Journal Register 1981 to 2019, and the Springfield Business Journal. Microfilm Resources: listing of all records and reference numbers for microfilm collections accessible in the Sangamon Valley Collection. Vertical File Index also listed. Supports lane Sections 1E, 2B and pull P2. NewsDex entries on Lipskis themselves: see note based file NB-02.

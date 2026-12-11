@@ -1,0 +1,11 @@
+Capture date: 2026-12-09
+Source: The Rochester Station Business Suites, building's own site
+URL: https://therochesterstation.com/
+Method: browser.open text fetch in this lane, 2026-12-10 03:06 UTC crawl
+Key text as returned:
+"Welcome to The Rochester Station Business Suites
+The Rochester Station Is a Large 25,000 sq foot office building located at 201 S walnut Rochester Illinois 62563."
+"Suite 100 - Lighthouse Family Restaurant - 217-498-2000
+We're Lighthouse Family Restaurant, and we've been the premier restaurant here in Rochester, IL, since 2012. We are a family owned and operated business..."
+Full tenant list and management (Suite 304, Dan Wallace, Legacy Real Estate Professionals) as on page.
+This is the building's own republication of the Lighthouse's own description. It states since 2012. It does not name Petticoat Junction, Norma Lipskis, or a suite history.

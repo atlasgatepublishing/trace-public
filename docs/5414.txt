@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: State Journal Register
+URL: https://www.sj-r.com/story/news/local/2026/10/15/sangamon-county-board-member-grills-sheriffs-office-over-accident/92249425007/
+HTTP status (curl): 402
+Saved file: sjr-henton-2026-10-15-board.html (254 bytes)
+Method: curl saved page copy (HTML source as returned)

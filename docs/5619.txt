@@ -1,0 +1,46 @@
+Lane BC evidence captures and flags
+Captured December 9, 2026 (Central), by Lane BC, Round 8.
+Method: page text fetched in this lane for items 01 and 02 and saved as the HTML files beside this note. Items below could not be saved as full page screen captures by this subagent, which has no live browser. Each is flagged NOTE BASED with the reason and the exact route that closes it. Do not quote any note based item as captured wording beyond what the cited earlier lane, which did read it, recorded.
+
+01 Crime Stoppers of Sangamon and Menard Counties, Seeking information about 2013 death of Norma Lipskis
+URL: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
+Saved as: 01-crimestoppers-lipskis-notice.html (the page itself, HTML)
+Fetched text verified in this lane, December 9, 2026. Key wording, verbatim:
+"On July 25th 2013 at approximately 9:38 pm, Rochester Police Department responded to 6 Willimantic Road in reference to a 70 year old female lying on the bathroom floor. The female, later identified as Norma Lipskis, was found by responding Officer's lying unconscious on the bathroom floor. After medical personnel had arrived at the house, it was determined Norma had passed away."
+No caller, no call, no 911, no finder other than responding officers is named in the notice.
+
+02 WCIA, Cold case of murder reopened, published June 29, 2016, updated June 30, 2016
+URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/
+Saved as: 02-wcia-2016-06-29-amp.html (the page itself, HTML)
+Fetched text verified in this lane, December 9, 2026. Full body, verbatim:
+"SANGAMON COUNTY: Authorities are investigating a cold case of murder. It happened July 25, 2013, about 9:40 pm, on Willimantic Drive, in Rochester. 70-year old Norma Lipskis was found dead on her bathroom floor. Her cause of death was determined to be from head injuries sustained from blunt force trauma. Authorities were never able to determine what weapon was used in the murder. Anyone with information is asked to call Crime Stoppers. It's offering a $5,000 reward for information. You can remain anonymous."
+No caller, no call, no finder is named. Found is passive: was found dead.
+
+03 Podcast transcript and claims extraction
+Saved as: 03-podcast-ep55-transcript-copy.md and 04-podcast-ep55-claims-extraction-copy.md (copies of the Lane A files already in the workspace, which rest on the saved audio file podcast-episode-55-norma-lipskis.m4a in lane-a-lipskis-case/)
+The transcript is a local Whisper machine transcription. Its own method note warns spellings follow the audio as heard. Passages at 04:21 and 05:11 are quoted in the lane file with that limit stated.
+
+04 Lane A case fact sheet
+Saved as: 05-lane-a-case-fact-sheet-copy.md (copy of the workspace file)
+
+NOTE BASED ITEMS
+
+N1. State Journal Register, August 4, 2014, Police pursuing leads in Rochester.
+URL as carried in Lane A: https://www.sj-r.com/story/news/crime/2014/08/04/police-pursuing-leads-in-rochester/36740671007/
+Status: NOTE BASED. Full text not obtained in any round. Text fetch fails beyond headline and opening lines (Lane A Section 11, Lane K Section 9, Lane AD). This lane ran a fresh web search on December 9, 2026 and again obtained no article body, only the obituary results and social summaries. What is relied on is only what Lane A and Lane K recorded from the headline and opening lines: the Sheriff's Office said it had developed people of interest, and she was found dead in her Rochester home the previous July. No wording in the obtained portion addresses who found her or who called. Whether the unread body does is unknown. Route to close: NewsBank or microfilm at Lincoln Library (Round 8 seed AQ C1, lead registry), or a live browser visit.
+
+N2. Springfield Unsolved, Prez A. Dent, Facebook reels, July 21, 2026, and the full YouTube video they promote.
+Status: NOTE BASED for the video, CAPTURED BY EARLIER LANE for the reel captions. Lane K read both reel captions in full through the Facebook connector on December 9, 2026 and recorded them (Lane K Section 5A). This subagent has no live browser and no Facebook connector session, so it made no new capture. The narration summary relied on is the platform search summary recorded in Lane A Section 7 and Lane K Section 5A: police responding around 9:30 p.m. after a call about a woman down, pronounced dead at the scene. The full YouTube video was not obtained or transcribed in any round (Lane K Section 9, item 3). Route to close: open and transcribe the YouTube video (Round 8 seed 56, AQ D11).
+
+N3. Springfield Leaks, Facebook post, February 6, 2025, and Midwest Crime Ledger, Facebook post, October 24 to 25, 2026.
+Status: NOTE BASED in this lane, CAPTURED BY EARLIER LANE. Lane K read both posts in full through the Facebook connector (Lane K Sections 5B and 5C). Springfield Leaks reproduces the Crime Stoppers notice word for word and adds no call fact. Midwest Crime Ledger restates the 9:38 p.m. response and the bathroom floor and adds no caller. This lane made no new capture for the reason in N2.
+
+N4. Obituary, State Journal Register, July 30, 2013, carried on Legacy.com.
+URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824
+Status: NOTE BASED in this lane, read in full in Lane A and re-read in Lane S (evidence item 03-legacy-full-obituary.CAPTURE.txt in lane-s-weekend-and-household). Relied on here only for the survivor list: son Mike Lawrence, grandson Chris Lawrence, granddaughter Liz Lawrence, stepson Dean Lipskis. The obituary says nothing about the discovery or any call.
+
+N5. Contemporaneous July and August 2013 news coverage, and any anniversary item, 2017 to 2024.
+Status: NOT FOUND, not note based. No such item was located on the open web in Lane A, Lane K, Lane AD, or this lane. The route that could produce one is the Lincoln Library trip (NewsBank, NewsDex, microfilm, Rochester Times), Round 8 seeds AQ C1 to C7. If a 2013 brief exists in print, it is the one unsearched class of source that could name a caller contemporaneously.
+
+N6. Dispatch audio, CAD entry, and the Rochester incident report for July 25, 2013.
+Status: NOT OBTAINED. Not public web records. Lane AP documented that the 2013 audio is past every retention period located unless a copy was pulled into a case file, and that the CAD entry's survival is unproven either way. Lane M's dispatch and Rochester drafts are written and unsent, awaiting Terry's approval. Nothing was sent by this lane.

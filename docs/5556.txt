@@ -1,0 +1,4 @@
+URL: https://www.loopnet.com/property/201-s-walnut-st-rochester-il-62563/17167-23160430029/
+Fetched: 2026-12-09 (browser.open)
+Extract: 201 S Walnut St, Rochester, IL 62563, APN/Parcel ID: 23-16.0-430-029, Legal: LOTS 5 & 7 SW B&O RR EX ROAD ROW SUB OF NE PT SE 1/4 16-15-4, Land Use Commercialnec, Lot Size 1.06 AC, Tax Year 2025. Source states data gathered from Sangamon County tax records, public records providers and LoopNet historical data.
+Label: Reported (aggregator republishing county tax data)

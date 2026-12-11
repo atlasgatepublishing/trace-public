@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: Sangamon Sun
+URL: https://sangamonsun.com/6-willimantic-road-rochester-purchased-by-amanda-broyles
+HTTP status (curl): 200
+Saved file: sangamonsun-6-willimantic-sale-jun25-2021.html (65347 bytes)
+Method: curl saved page copy (HTML source as returned)

@@ -1,0 +1,13 @@
+CAPTURE NOTE, Lane BF, December 9, 2026
+Method: full page text fetch (browser.open), not a screenshot. Flagged note based under the Screenshot Proof Rule.
+Source: https://sangamonsun.com/6-willimantic-road-rochester-purchased-by-amanda-broyles
+Page crawled 2026-12-10 02:57 UTC for this lane.
+
+TEXT AS FETCHED:
+6 Willimantic Road, Rochester purchased by Amanda Broyles, Sangamon Sun.
+The home at 6 Willimantic Road, Rochester was sold on June 25, 2021 by Ashley R. Flemming and Richard A. Baker for $150,000. The buyer was Amanda Broyles.
+The property tax paid for this property in 2019 was $3,570.18.
+This home last sold for $140,000 on May 20, 2016.
+This property is one of six sales in Rochester in June 2021.
+Source stated on page: BlockShopper.com, from Sangamon County Recorder data.
+Note: the May 20, 2016 line is the earliest post death sale of the house in any source obtained across all rounds. The sellers in that 2016 sale are not named in this item.

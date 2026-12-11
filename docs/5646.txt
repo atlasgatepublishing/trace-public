@@ -1,0 +1,10 @@
+Capture date: 2026-12-09
+Source: Web search results in this lane for Lighthouse Family Restaurant, Rochester, IL
+Queries: "Lighthouse Family Restaurant Rochester Illinois 201 S Walnut since 2012" and "\"Lighthouse Family Restaurant\" Rochester Illinois Facebook opened 2012"
+Findings as returned:
+- Facebook place page for Lighthouse Family Restaurant: Address 201 S Walnut St, Rochester, IL; Phone +1 217-498-2000; Description: "We're Lighthouse Family Restaurant, and we've been the premier restaurant here in Rochester, IL, since 2012. We are a family owned and operated business..."
+- Yellow Pages (m.yellowpages.com) carries the identical From Business text: "we've been the premier restaurant here in Rochester, IL, since 2012."
+- Illinois Times restaurant directory: "Lighthouse Family Restaurant 201 S. Walnut, Rochester 498-2000" (no date in snippet; directory page crawled in this lane)
+- Restaurantji: "Lighthouse Family Restaurant, 201 South Walnut Street Ste 100, Rochester, IL 62563, (217) 498-2000"
+- SelbyMenu listing: same address, Suite 100, same phone.
+All since 2012 statements trace to the same business supplied description. No independent news article, grand opening notice, or dated 2012 review was returned.

@@ -1,0 +1,14 @@
+Source: https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=22459943
+Capture date: December 9, 2026
+Captured by: Lane AO evidence capture pass, Atlas Gate Publishing
+
+Illinois Newspaper Directory, Detailed Record, holdings table as fetched
+Title: Rochester Weekly Item, OCLC 22459943 (per lane report)
+Where we found this title:
+- Beardstown Houston Memorial Public Library, Digital facsimiles, Holdings <1896:9:24>
+- Lincoln Library, Springfield Public Library Digital Archives, Digital facsimiles, Holdings <1884:3:13>
+- Abraham Lincoln Presidential Library, Microfilm service copy, Holdings <1884:3:13> <1896:9:24> <1898:8:25>, Note: Issue for Mar. 13, 1884 filmed on reel: M-101; all other issues filmed on reel: M-83.
+- Lincoln Library, Microfilm service copy, Holdings <1884:3:13>
+- Abraham Lincoln Presidential Library, Microfilm master copy, Holdings <1884:3:13> <1896:9:24> <1898:8:25>
+No Illinois State Library row appears in this holdings table as fetched.
+Note: the text fetch returned the holdings table without the bibliographic header block in this capture.

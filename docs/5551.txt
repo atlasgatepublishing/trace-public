@@ -1,0 +1,20 @@
+Source: https://witnessslips.ilga.gov/Documents/Reports/ReportsSubmitted/5790RSGAEmail12582RSGAAttachAnnual-Report-2021.pdf
+Document: Macomb Police Department, Pride in Policing, 2021 Annual Report (City of Macomb, Illinois).
+Personnel sections read in full in the document itself on December 9, 2026 (CST), pages 5 to 8 of the report.
+
+Department Roster (report page 5), entry relied on:
+"Matt Marass  Officer  8 Years of Service"
+
+Retirements and Departures (report page 8), full section:
+"Curt Barker was hired in 1994 and retired from the department in May of 2021.
+David Burnham was hired in 1997 and retired from the department in January of 2021.
+Ken Neavear was hired in 1995 and retired from the department in May of 2021.
+Chris Butcher was hired in 2001 and retired from the department in October of 2021.
+Mathew Marass was hired in 2013 and left the department in February of 2021.
+Carolina Carillo was hired in 2017 and left the department in August of 2021.
+Kerrie Bishop was hired in 2021 and left the department in October of 2021."
+
+New Hires (report page 7): Cody Parker, Kerrie Bishop, Jordan Hawes and Renata Sturlic were all hired by the Macomb Police Department in 2021.
+Promotions (report page 8): There were no promotions during the year of 2021.
+
+Note on the download: the task asked for the PDF itself to be saved into evidence. Direct PDF download from witnessslips.ilga.gov failed from this machine on repeated attempts (server closed the connection, curl exit 52), the same failure as the ilga.gov PDF in the HR0676 item. The full report text was read through the page fetch of the official PDF at the source URL above (1,370 lines returned). This file preserves the personnel section verbatim. The PDF itself remains to be pulled on a connection the ilga.gov servers accept.

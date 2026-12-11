@@ -1,0 +1,17 @@
+Source: https://archive.org/details/historicalencycloisc01bate and https://archive.org/metadata/historicalencycloisc01bate
+Capture date: December 9, 2026
+Captured by: Lane AO evidence capture pass, Atlas Gate Publishing
+
+Archive.org item page and metadata record
+Identifier: historicalencycloisc01bate
+Title: Historical encyclopedia of Illinois
+Volume: 1
+Creator: Bateman, Newton, 1822-1897; Selby, Paul, 1825-1913
+Publisher: Chicago : Munsell Pub. Co.
+Date in metadata: 1914, with copyright evidence stating stated date is 1912
+Language: eng
+Possible copyright status: NOT_IN_COPYRIGHT
+Contributor: New York Public Library
+Mediatype: texts
+Description: 2 v. (1520 p.) : 28 cm; Paged continuously
+Identifier-access: http://www.archive.org/details/historicalencycloisc01bate

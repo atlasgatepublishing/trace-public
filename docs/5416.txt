@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: news.sandhu.ltd Sangamon Local Digest
+URL: https://news.sandhu.ltd/stories/sheriffs-office-releases-dashcam-of-deputy-striking-pedestrian
+HTTP status (curl): 200
+Saved file: sandhu-digest-henton-dashcam.html (8257 bytes)
+Method: curl saved page copy (HTML source as returned)

@@ -1,0 +1,11 @@
+CAPTURE 06. Search result text capture, not a screenshot and not a full page fetch.
+Capture date: December 9, 2026, America Chicago.
+Platform or source: Legacy.com, obituary published by the State Journal Register on July 30, 2013.
+URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824
+Method: browser.search by Lane AX, which returned the obituary text and guest book entries in the search result itself. Lane AU opened and read the full page by text fetch on December 9, 2026, and its file is the fuller read. This capture records what Lane AX itself saw, and the guest book workup, Workup 14, rests on the Lane AU and Lane AS full reads as well as this capture, so it is flagged accordingly in the evidence inventory.
+
+Relevant text as returned:
+Norma J. Lipskis, 78, of Rochester, passed away on Thursday, July 25, 2013, at her home. Born April 9, 1935, in Athens, daughter of Corydon and Nona Dowell Fisher. Preceded in death by her two husbands, Blaine Provance and Eugene Lipskis. Owner and operator of the Petticoat Junction Restaurant in the Rochester Station for many years. Survived by her son, Mike Lawrence; grandson, Chris Lawrence; granddaughter, Liz Lawrence; and stepson, Dean Lipskis. Visitation Saturday, August 10, 2013, Wilson Park Funeral Home, Rochester.
+Guest book, 11 entries, including: Deborah and Wayne Heitmann, July 31, 2013, Aunt Norma wording; Malou McQuillan, July 30, 2013; Conne Wagner, July 30, 2013, Rochester Priority Care wording; Tracey Gragg, July 30, 2013, husband Micheal wording; Mel and Pat Creviston, July 30, 2013, met Norma in 1988, pie lesson, and, in the fuller result, we just talked to Norma 2 weeks ago; Amy McBride, July 30, 2013, worked at Petticoat Junction in high school for Norma and Gene; Susan Irwin, July 30, 2013, neighbors by the airport before the move to Rochester, St Luke's; Robert and Carol Welch, July 30, 2013; Mary and Ron Carter, July 30, 2013, met at St Luke's church in Springfield; Bill Jackson, July 30, 2013, St Luke's membership wording, as recorded in Lane AU item AU 10.
+No guest book entry mentions the homicide, the investigation, the house, or any circumstance of the death.
+Workups relying on this capture: Workup 5 (Erin and Liz Lawrence), Workup 6 (Mike Lawrence identity), Workup 14 (guest book claimants).
