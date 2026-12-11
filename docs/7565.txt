@@ -1,0 +1,80 @@
+===== CC-MAIN-2026-47 castbox.fm/channel/id5712429
+{"message": "No Captures found for: castbox.fm/channel/id5712429"}
+===== CC-MAIN-2026-47 reason.fm/podcast/notorious-escapades/
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2026-47 podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh
+{"message": "No Captures found for: podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh"}
+===== CC-MAIN-2025-47 castbox.fm/channel/id5712429
+{"message": "No Captures found for: castbox.fm/channel/id5712429"}
+===== CC-MAIN-2025-47 reason.fm/podcast/notorious-escapades/
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2025-47 podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2025-08 castbox.fm/channel/id5712429
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2025-08 reason.fm/podcast/notorious-escapades/
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2025-08 podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2024-51 castbox.fm/channel/id5712429
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2024-51 reason.fm/podcast/notorious-escapades/
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.31.11</center>
+</body>
+</html>
+
+===== CC-MAIN-2024-51 podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh
+{"message": "No Captures found for: podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh"}

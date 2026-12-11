@@ -1,0 +1,11 @@
+CAPTURE HEADER
+Lane CK, Round 12. Capture date: December 9, 2026 (CST).
+Source: Rochester Public Library District (Rochester, Illinois), History Pin page.
+URL: https://www.rochesterlibrary.org/history-pin/
+Method: full page text fetch in this lane. Text fetch, not a screenshot.
+
+PAGE TEXT AS FETCHED (condensed to the operative parts, verbatim)
+"What is History Pin? Explore our History Pin map below! History Pin is a user-created digital archive of historical photos, videos, and other content. Through History Pin, users can 'pin' historical pictures to Google Maps, build a collection of historical content, and even do side-by-side comparisons of historical photos and their present-day locations! The Library is currently adding pins of Rochester history to our History Pin collection, and is seeking patron help. If you have old photos of Rochester which you would like to be added to our collection, you can bring them in to the Library to be scanned and pinned..."
+[How-to instructions for viewing pins, Street View comparisons, and commenting follow on the page.]
+
+LANE NOTE: This is the library's only online photo collection route. The pins themselves sit inside an embedded HistoryPin map that does not render to a text fetch, so no individual pin could be read or searched by name in this lane. A web search pairing historypin with Rochester, Illinois and the library returned this page and no pin naming Lipskis, Petticoat Junction, or Rochester Station. The pin level search is a live session route, recorded in the lane report's blocked routes.
