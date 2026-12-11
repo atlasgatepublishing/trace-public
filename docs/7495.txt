@@ -1,0 +1,9 @@
+CAPTURE: Lane CH, Round 12
+URL: https://letac.org/event/1070/modern-high-risk-traffic-stops
+Source: Law Enforcement Training Advisory Commission (LETAC), MTU 10, course page "Modern High Risk Traffic Stops"
+Capture date: December 9, 2026 (fetch crawl December 10, 2026, 03:52 UTC)
+Method: browser.open page text fetch. Full page read in this lane.
+
+What the page carries, summarized: Date Wednesday, September 23, 2026, 8:30 a.m. to 4:30 p.m.; location Rochester Fire Department, 700 E. Main, Rochester, IL 62563; Instructor: Spearpoint Tactics LLC, Deputy Matt Marass and Sgt. Andrew Henton; registrations closed at capture. A second LETAC page returned in search (event 1090, February 24, 2027) lists Spearpoint Tactics LLC, Matt Marass and Team, for the same course at the same location.
+
+Lane note: Not in Lane CB corpus C-001 to C-110. Corpus C-110 covers only the Secretary of State entity record for Spearpoint Tactics, LLC (registered agent Matthew Marass). The LETAC pages add a public, dated instructor pairing of Marass and Henton under the Spearpoint name. No connection to the Lipskis case is stated on either page, and none is implied by this lane. Label: Documented (public course listing).

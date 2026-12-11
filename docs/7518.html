@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="same-origin">
+    <title>Login to Continue | Listen Notes</title>
+    <link rel="icon" href="/static/v4/img/logo/favicon-32x32.png">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #fff;
+            color: #171717;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+            letter-spacing: 0;
+        }
+        main { max-width: 608px; margin: 80px auto; padding: 0 24px; }
+        .logo { display: block; width: 224px; max-width: 100%; height: auto; margin-bottom: 48px; }
+        h1 { margin: 0 0 20px; font-size: 32px; line-height: 1.25; overflow-wrap: anywhere; }
+        p { margin: 0 0 20px; color: #525252; }
+        .login {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 60px;
+            margin-top: 32px;
+            padding: 12px 24px;
+            border-radius: 6px;
+            background: #b82f00;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .login:hover { background: #962700; }
+        .login:focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; }
+        @media (max-width: 480px) {
+            main { margin-top: 40px; }
+            .logo { margin-bottom: 36px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <img class="logo" src="/static/v4/img/logo/home-horizontal-logo-desktop.png" width="1502" height="183" alt="Listen Notes">
+        <h1>Login to continue</h1>
+        <p>We are experiencing heavy load from malicious bots scraping our website content, so we ask you to log in to continue visiting the page.</p>
+        <p>Thanks for your understanding.</p>
+        <a class="login" id="login-link" href="/login/">Login</a>
+    </main>
+    <script>
+        // Only navigation on click; never initialize login or fetch private context here.
+        try {
+            const next = new URLSearchParams(window.location.search).get('next');
+            if (next) {
+                const destination = new URL(next, window.location.origin);
+                if (destination.origin === window.location.origin
+                    && ['http:', 'https:'].includes(destination.protocol)
+                    && !destination.username && !destination.password
+                    && !/^\/login-lite\/?$/.test(destination.pathname)) {
+                    const login = new URL('/login/', window.location.origin);
+                    // The existing production login page requires an absolute next URL.
+                    login.searchParams.set('next', destination.href);
+                    document.getElementById('login-link').href = login.pathname + login.search;
+                }
+            }
+        } catch (_) {
+            // Malformed destinations fall back to the ordinary login page.
+        }
+    </script>
+</body>
+</html>
