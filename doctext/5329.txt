@@ -1,0 +1,229 @@
+# Lane AK: Appellate and Federal Footprint
+
+Investigation: the tipster / Andrew J. Henton / Norma J. Lipskis
+Round: 5, public exhaustion
+Lane: AK, appellate and federal footprint
+Date of lane work: December 9, 2026 (Central)
+Sources: Public sources only. Nothing sent anywhere. No FOIA sent or drafted in this lane.
+Scope rule applied: A hit counts only where the record ties to Sangamon County, Rochester, Illinois, the Sangamon County Sheriff's Office (SCSO), or the Tactical Response Unit (TRU). Other Hentons are listed as false positives and are not counted.
+
+Labels used: documented, reported, alleged in a source, not found.
+
+## Summary verdict
+
+Documented: One appellate footprint exists for Andrew J. Henton as a testifying witness, and it is the administrative review chain that began as Illinois Labor Relations Board case S-CA-16-133. He is named as a testifying TRU deputy in the Administrative Law Judge's Recommended Decision and Order. He is not named at all in the later Illinois Appellate Court order that affirmed the Board.
+
+Not found: No Illinois appellate opinion, no federal opinion, and no federal civil rights case found in the routes searched names Andrew Henton, Deputy Henton, Officer Henton, or A. Henton as a party, affiant, or testifying officer, other than the labor case above.
+NOTE BASED (summary negatives): The summary not found statements in this section rest in part on captures and in part on notes. Captured Dec 9, 2026: the three full text documents at AK-1 to AK-3 and the CourtListener zero results pages listed in the Evidence Inventory. Note based: all other search routes, for the reasons flagged at Sections 4 and 5.
+
+Not found: No case found in the routes searched cites the Lipskis investigation, Norma Lipskis, or evidence from that investigation. The Lipskis name appears in public sources only as a Crime Stoppers cold case notice and in news and podcast coverage, not as a court case.
+
+Documented, with a limit: One federal case arising from the Village of Rochester, Illinois, was found, Henry's on Main, LLC v. Village of Rochester, No. 24-cv-3040 (C.D. Ill. 2024). It is not a police case, it does not name Rochester Police Department, and a full text search of the opinion found no mention of Henton.
+
+No record found in this lane connects Andrew Henton to the Lipskis investigation. No record found in this lane places him on any Brady or Giglio list. This lane does not state or imply that any named person committed or was involved in the Lipskis homicide.
+
+## 1. Confirmed hits
+
+### AK-1. Documented: Henton testified in the labor case that became the only appellate hit
+
+Citation: Travis Koester, Charging Party, and County of Sangamon and Sheriff of Sangamon County, Respondents, Case No. S-CA-16-133, Administrative Law Judge's Recommended Decision and Order, Illinois Labor Relations Board, State Panel. Hearings held May 22, September 13, and October 2, 2017, in Springfield, Illinois. Recommended decision dated April 19, 2018, as cited at paragraph 34 of the appellate order below.
+Source file: https://ilrb.illinois.gov/content/dam/soi/en/web/ilrb/decisions/decisionorders/documents/s-ca-16-133rdo.pdf
+What it shows, documented:
+
+1. The decision lists the TRU members who testified at hearing, in addition to Koester, Miller, and Hayes, and the list includes, in this order and wording, "Deputy Andrew Henton (Henton)".
+2. A text search of the full decision text retrieved for this lane returned that single listing for the name Henton. The decision does not, in the text retrieved, attribute a separate summarized passage of testimony to Henton individually, and it does not describe him testifying about any criminal case, any search warrant, or the Lipskis case.
+3. The case itself is an unfair labor practice case. Koester, a deputy and TRU member since November 2009, alleged his March 22, 2016 removal from the TRU retaliated for grievances he filed in 2014 and 2016 about promotions. It is not a criminal case and not a civil rights case against Henton.
+
+What it shows about him: Only that, as a deputy and TRU member, he was one of the TRU witnesses at a 2017 labor hearing about another deputy's removal from the TRU. Nothing in this record is about his own conduct in a criminal investigation.
+
+Capture status, Dec 9, 2026 evidence pass: CAPTURED. The actual ILRB PDF is saved in evidence/ as ILRB_S-CA-16-133_RDO_2018-04-19.pdf. See Evidence Inventory.
+
+### AK-2. Documented: The appellate order in the same chain does not name Henton
+
+Citation: Koester v. Illinois Labor Relations Board, State Panel; Sangamon County; and Sangamon County Sheriff's Office, 2020 IL App (4th) 180754-U, No. 4-18-0754, Appellate Court of Illinois, Fourth District, filed March 10, 2020. Justice Harris delivered the judgment; Justices Knecht and DeArmond concurred. Filed under Illinois Supreme Court Rule 23, may not be cited as precedent except in the limited circumstances allowed under Rule 23(e)(1).
+Source file: http://www.illinoiscourts.gov/R23_Orders/AppellateCourt/2020/4thDistrict/4180754_R23.pdf
+What it shows, documented:
+
+1. Holding, paragraph 1: "The Illinois Labor Relations Board did not err by rejecting petitioner's unfair labor practice claim." The court affirmed.
+2. The order, at paragraph 13, says hearings were held May 22, September 14, and October 2, 2017, and that evidence included testimony from Koester, Hayes, Williams, Chief Deputy Joseph Roesch, and 15 TRU members, including Miller and Dalby. Note: the ALJ decision gives the middle hearing date as September 13, 2017; the appellate order gives September 14, 2017. The discrepancy is in the two documents as retrieved and is noted here, not resolved by this lane.
+3. A text search of the full appellate order retrieved for this lane returned no occurrence of the name Henton. The order summarizes TRU testimony in group terms and names only some witnesses. Henton's individual testimony, if summarized anywhere, is not named or singled out in the appellate order.
+4. Board history stated in the order: ALJ recommended decision April 19, 2018 (35 PERI paragraph 70, ALJ); Board decision October 17, 2018, rejecting the ALJ recommendation and dismissing the complaint (35 PERI paragraph 70, ILRB State Panel, October 17, 2018).
+
+Capture status, Dec 9, 2026 evidence pass: CAPTURED. The actual appellate order PDF is saved in evidence/ as IL-App-4th_4-18-0754_Koester-v-ILRB_2020-IL-App-4th-180754-U_2020-03-10.pdf, and a text extraction in this pass returned no occurrence of the name Henton, matching the finding above. See Evidence Inventory.
+
+Significance for this lane: This is the complete appellate footprint found for Henton as a witness. The appellate paper exists because a labor case he testified in was reviewed, not because any court reviewed his police work, a warrant, an arrest, or testimony in a criminal trial.
+
+### AK-3. Documented: The one Rochester, Illinois, federal case found does not involve Henton or the police
+
+Citation: Henry's on Main, LLC v. Village of Rochester and Joseph Suerdieck, Case No. 24-cv-3040, United States District Court for the Central District of Illinois, Springfield Division, Opinion by United States District Judge Colleen R. Lawless, 2024, ruling on defendants' motion to dismiss, Doc. 13.
+Sources consulted: Studicata summary, "HENRY'S ON MAIN, LLC v. VILLAGE OF ROCHESTER (2024)"; full opinion text as reproduced at HallApproved, https://hallapproved.com/il/cases/federal/district/2024/10178453/
+What it shows, documented:
+
+1. Plaintiff applied in April 2023 for a Rochester Class R-G liquor license for 320 E Main St, Rochester, IL 62563. Village President Joseph Suerdieck, as Liquor Commissioner, denied it. The Illinois Liquor Control Commission unanimously reversed the denial.
+2. The three count complaint alleged First Amendment retaliation and right to petition claims and a Fourteenth Amendment equal protection, class of one, claim, arising from statements by plaintiff's principal Mark Clemens at a Village Board meeting. The court denied the motion to dismiss.
+3. A text search of the opinion text retrieved for this lane returned no occurrence of the name Henton. No police officer, no Rochester Police Department defendant, and no policing conduct is at issue in the opinion as retrieved.
+4. Reported, from Village records in search results: Rochester Village Board special meeting minutes, December 23, 2024, record Resolution 24-32 ratifying a settlement agreement in Henry's on Main, LLC vs. Village of Rochester, et al., Central District of Illinois Case Number 2024-cv-3040. This lane did not retrieve the settlement terms.
+   NOTE BASED: This item 4 finding has no capture behind it. Reason: in the Dec 9, 2026 evidence pass, the Rochester Village Board special meeting minutes PDF at rochester.illinois.gov could not be downloaded by curl on either its http or https address (no data returned on either attempt), so no file for it is in evidence/. The opinion findings at items 1 to 3 above are CAPTURED: the opinion text page the lane read is saved in evidence/ as CD-Ill_24-cv-3040_Henrys-on-Main-v-Village-of-Rochester_2024_HallApproved.html, and a text search of that saved file in this pass returned no occurrence of the name Henton. A govinfo.gov PDF address guessed for this case returned an error page, not the opinion, and was discarded and not substituted.
+
+Significance: It answers the "federal cases arising from Rochester" part of the assignment in the negative for policing. The only Rochester, Illinois, federal case located is a liquor license retaliation case against the Village and its President, with no Henton connection.
+
+### AK-4. Documented, out of appellate and federal scope, noted to prevent double counting: the 2026 traffic case
+
+Background spine, documented in the assignment and confirmed in news reports searched in this lane: Sangamon County case 2026TR012793, Andrew J. Henton cited September 24, 2026, for failure to yield to a pedestrian in a crosswalk at Ninth and Monroe, Springfield, not guilty plea entered October 15, 2026, pretrial set January 11, 2027.
+Status for this lane: This is a Sangamon County circuit court traffic case, not an appellate case and not a federal case. No appellate opinion and no federal filing about it was found. It is listed here only so a later reader does not mistake news coverage of it for an appellate or federal hit.
+
+NOTE BASED: AK-4 has no capture behind it in this lane. Reason: it rests on news reports and the assignment spine, no news article file and no circuit clerk docket capture is in evidence/, and the Sangamon County Circuit Clerk portal route is listed as blocked at Section 5, item 5.
+
+## 2. Lipskis in court records
+
+### AK-5. Not found: Lipskis as a case, a citation, or evidence in any appellate or federal record
+
+Routes and queries are listed in Section 4. Results:
+
+1. Documented, non court: Sangamon County Crime Stoppers, cashfortips.us, "Seeking information about 2013 death of Norma Lipskis." Victim Norma Lipskis, location 6 [street address withheld] Dr., Rochester, IL, date of incident July 25, 2013. Text states Rochester Police Department responded July 25, 2013 at about 9:38 p.m., the woman was found unconscious on a bathroom floor and was determined to have passed away, and on the morning of July 29, 2013 the Sangamon County Sheriff's Office was asked by Rochester Police Department and the Sangamon County Coroner's Office to assist, after which the death was determined to be a homicide. The same page, in the cold case program text, states there is not enough information at this time to present the case to the court system in pursuance of criminal charges which would result in a conviction. That statement, on its face, is consistent with no prosecution and therefore no trial or appellate record.
+2. Not found: No opinion, order, docket summary, or case summary naming Norma Lipskis, Norma J. Lipskis, or Lipskis as a party, victim, witness, or evidentiary subject was returned by any query in this lane.
+3. Not found: No case citing the Lipskis investigation, its evidence, a search warrant in it, or a suspect in it was returned by any query in this lane.
+4. Reported, non court: A podcast episode listing, Notorious Escapades, episode 55, "Norma Lipskis," published February 2, 2025, described as a sitting with Chief Tim Sommers, spelled Sommers in the listing, described as first on scene for Norma's case. That is a media source, not a court record, and it was not treated as an appellate or federal hit in this lane.
+
+Capture status and NOTE BASED flags for AK-5, Dec 9, 2026 evidence pass: Item 1 is CAPTURED, the Crime Stoppers cold cases page is saved in evidence/ as Sangamon-CrimeStoppers_Cold-Cases_Norma-Lipskis_2026-12-09.html. Items 2 and 3 are CAPTURED IN PART and NOTE BASED IN PART. Captured: CourtListener opinions search for the quoted query "Norma Lipskis" returned 0 Results, saved as SEARCH_CourtListener_Norma-Lipskis_2026-12-09.html, and CourtListener opinions and RECAP searches for the quoted query "Andrew Henton" each returned 0 Results, saved in evidence/. Note based for the rest: the remaining routes behind items 2 and 3 (general web searches, Google Scholar case law, PACER, and the site limited searches at Section 4B) have no saved capture in evidence/, for the reasons given at Section 4 and Section 5 and in the Evidence Inventory. Item 4 is NOTE BASED: no capture of the podcast listing was saved in this pass.
+
+## 3. False positives, examined and not counted
+
+NOTE BASED: Every item in this Section 3 is note based as to capture. Reason: no opinion, docket, minutes, roster, or social media file for any false positive item was saved in evidence/ in the Dec 9, 2026 evidence pass. The exclusions rest on the search result summaries and pages the lane read, as cited per item. Item 8 is additionally note based because the Rochester Village Board minutes PDFs at rochester.illinois.gov could not be downloaded by curl in this pass (no data returned). Item 10 is note based on the lane's own statement that the screenshot itself was not retrieved or authenticated in this lane.
+
+Each item below was returned by a name search and was excluded because the record does not tie to Andrew J. Henton of Sangamon County, Rochester, Illinois, SCSO, or TRU.
+
+1. Documented false positive: United States v. Moore, 115 F.3d 1348 (7th Cir. 1997), Justia. The Henton in the opinion is Patricia Henton, a teller at Sangamo Credit Union in Springfield, Illinois, who gave directions to the defendant and later identified him. A bank employee witness in 1992 robberies, not a law enforcement officer, not Andrew Henton.
+2. Documented false positive: United States v. David L. Henton, 374 F.3d 467 (7th Cir. 2004), Justia. Defendant David L. Henton, Chicago police encounter in June 2002, felon in possession and Armed Career Criminal Act sentencing based on 1991 and 1993 Illinois drug convictions. A criminal defendant, not the deputy.
+3. Documented false positive: People v. Banks, Illinois Supreme Court, Docket No. 103933 (2010), Justia. Testimony cited is by Lieutenant Jason Henton, who in 1994 worked at Big Muddy Correctional Center. A corrections officer with a different first name and a different agency and era.
+4. Documented false positive: Gardner v. Pereboom, 197 Kan. 188 (1966), Kansas Supreme Court, Justia and CaseLaw. Officer Henton testified about speed, reaction time, and braking distance in a Wichita, Kansas, traffic case. Kansas, 1966, no Illinois tie.
+5. Documented false positive: People v. Henton, 699 N.W.2d 701 (2005), Michigan, Leagle, SC 127951, COA 258111, leave to appeal denied. Michigan case, no Illinois tie. Related Michigan material also returned: People v. Henton, No. 364898, 2024 WL 1132083 (Mich. Ct. App. Mar. 14, 2024), and Mark Edward Henton v. Donald Curley, Case No. 2:24-cv-13291, Eastern District of Michigan, habeas corpus opinion filed July 6, 2026, denying relief from Michigan third degree criminal sexual conduct convictions in Oakland County. A different Henton, a Michigan prisoner, not the deputy.
+6. Documented false positive: Cheatham County, Tennessee, Circuit Court criminal docket, July 7, 2023. An Andrew Henton appears at No. 11CC1-2020-CR-18948, probation violation, with charges listed including aggravated burglary, driving while license revoked, leaving the scene, and theft. Tennessee docket, no Sangamon, Rochester, SCSO, or TRU tie, and the posture, a criminal defendant at large on a warrant, is inconsistent with the documented SCSO lieutenant. Not counted, and not attributed to the deputy.
+7. Documented false positive: Sangamon County Jail roster material returned for Justin F. Henton, booked November 12, 2026, contempt of court, civil judgment. Different first and middle name. Not Andrew J. Henton and not a court opinion.
+8. Documented false positive: Rochester Village Board minutes naming a Henton with no first name. June 14, 2021 minutes list, in a Public Works report, "Henton and Foster attended a Maguire Iron webinar," and a code enforcement note that "Officer Henton and I investigated" a barking dog and feces smell complaint and found nothing to substantiate it. October 12, 2021 minutes list a Public Works Superintendent report by David Henton and, in the Police Chief report, that "Chief Sommer and Sergeant Henton completed criminal law update and traffic law update training." Documented context that prevents counting these: the same Rochester minutes name David Henton as a Village public works employee, and the assignment spine places Andrew Henton at SCSO from September 6, 2016, after Rochester Police Department service ending August 2016. No first name is given for the 2021 Officer or Sergeant Henton, so the record as retrieved does not tie those entries to Andrew J. Henton. Labeled not found as to Andrew Henton, and flagged as an ambiguity a records request, which this lane does not make, would be needed to resolve.
+9. Documented false positives, name only, no tie: Earl Henton in Fancher v. State, Indiana Court of Appeals (2009); Katrina Henton in Hudgins v. State, Indiana Court of Appeals (2020); Kelvy Henton in Chavers v. Georgia, Supreme Court of Georgia (2019); Henton Ellis in People of Michigan v. Bowman (2019); Jack Henton of Pacific Telephone in a 1969 California case; a Michigan foster parent identified only as A. Henton in In re Miller/Henton Minors, Michigan Court of Appeals, No. 378627 (July 14, 2026). None ties to Illinois law enforcement.
+10. Alleged in a source, not a court record, not counted: A Facebook post dated October 1, 2026, by Teah L. Baskin, as summarized in search results, shows a phone screenshot of a page headed "Brady List" with the Illinois flag, the name "Henton, Andrew James," and "Rochester Police Department, 1 Community Drive, Rochester, IL 62563." That is a social media image of an unidentified website, not an official court, prosecutor, or agency record, and this lane found no official record in any appellate or federal source placing Andrew Henton on a Brady or Giglio list. Consistent with the assignment spine: no official record found. The screenshot itself was not retrieved or authenticated in this lane.
+
+## 4. Negatives, with exact routes and queries used
+
+All searches were run December 9, 2026, with the browser search tool, in English. Search results are a public web index, not the full text of CourtListener, RECAP, PACER, or Google Scholar. Direct interface limits are listed in Section 5.
+
+NOTE BASED: The searches in Sections 4A and 4B are note based as to capture, with one partial exception. Reason: browser search result pages from this lane were not saved as files, and no screenshot of them exists in evidence/. The partial exception is CourtListener, captured directly in the Dec 9, 2026 evidence pass: opinions and RECAP searches for the quoted query "Andrew Henton" and an opinions search for the quoted query "Norma Lipskis" are saved in evidence/, each showing 0 Results. A Google Scholar capture attempt in that pass returned only a verification page, not search results, and that file was deleted rather than kept as a capture. The three full text documents at Section 4C are all CAPTURED and are listed in the Evidence Inventory.
+
+### A. General web search, browser.search
+
+Queries run, with result character:
+
+1. "Andrew Henton" Sangamon County deputy sheriff. Returned: 2026 pedestrian crash news only, plus the ILRB decision at result 7, S-CA-16-133. No appellate criminal or federal civil case.
+2. "Deputy Henton" Sangamon County Illinois court. Returned: 2026 crash news only as to Henton. No case.
+3. "Officer Henton" Rochester Illinois police. Returned: Rochester Village Board minutes discussed at Section 3, item 8; the Facebook Brady List screenshot post discussed at Section 3, item 10; otherwise Kansas and other state false positives.
+4. Henton Lipskis homicide Rochester Illinois. Returned: no relevant result linking the two names. Results were unrelated homicide news and social posts.
+5. "Henton" "Sangamon County" sheriff testified. Returned: 2026 crash news only. No testimony case.
+6. "Andrew Henton" court case Illinois appellate. Returned: S-CA-16-133 as the only case hit, plus 2026 crash news, plus the Tennessee Andrew Henton false positive.
+7. "Henton" Illinois Appellate Court Sangamon deputy. Returned: no appellate case naming Henton. Results were Rochester minutes, the SCSO 2017 Annual Report listing A. Henton among deputies and Dep. Andrew Henton among TRU operators, and 2026 crash news.
+8. "Andrew Henton" federal court lawsuit 1983. Returned: no federal case naming him. Results were unrelated Section 1983 and Oyez material and 2026 crash news.
+9. Rochester Police Department Illinois civil rights lawsuit federal court. Returned: Rochester, New York, cases only, including Valentin, Hall et al., Sadwick, Baez, and the Daniel Prude coverage, all Western District of New York. No Rochester, Illinois, police civil rights case.
+10. "Henton" TRU Tactical Response Unit Sangamon testimony. Returned: S-CA-16-133 as the case hit; also Spearpoint Tactics team page confirming, as reported on that commercial site, that Andrew Henton is a Sangamon County Sheriff's Office Lieutenant assigned to Patrol Division and Commander of the Tactical Response Unit, and the SCSO 2017 Annual Report listing Dep. Andrew Henton as a TRU operator.
+11. "Henton" scholar.google.com Sangamon Illinois deputy sheriff. Returned: no Google Scholar case law hit. Results were the SCSO 2017 Annual Report, S-CA-16-133, and 2026 crash news.
+12. "Lipskis" Justia OR CourtListener OR "Google Scholar". Returned: no case. Results were medical and academic Lipskis citations for other people, for example Lipskis DJ on radiotelemetry, and unrelated Lipsky material.
+13. "A. Henton" Sangamon County deputy. Returned: SCSO 2017 Annual Report listing "A. Henton" among deputies, and 2026 crash news. No case.
+14. "Henton v" Sangamon County Illinois. Returned: no case with Henton as a party in Sangamon County. Results were 1970s Federal Judicial Center civil records for Henton v. Wade and Henton v. Vergantino, with no Illinois deputy tie, and unrelated Illinois Pollution Control Board material.
+15. "Village of Rochester" Illinois federal court lawsuit police Henton. Returned: Henry's on Main, LLC v. Village of Rochester, discussed at AK-3, as the Rochester, Illinois, federal case; no police or Henton case.
+16. "Henry's on Main" Village of Rochester Illinois 2024 federal court. Returned: the opinion, summaries, and the December 23, 2024 Village settlement resolution. No Henton.
+17. "People v" Sangamon County "Henton" testified deputy. Returned: no Illinois People v. case naming him. Results were the Michigan People v. Henton false positive and 2026 crash news.
+18. "Henton" affidavit search warrant Sangamon County Illinois. Returned: no warrant, affidavit, or suppression case naming him. Results were jail roster material for Justin F. Henton and 2026 crash news.
+19. CourtListener RECAP "Andrew Henton" Illinois. Returned: no CourtListener or RECAP document naming him. Results were S-CA-16-133 and 2026 crash news.
+20. Koester Sangamon County Sheriff Illinois Appellate Court labor relations TRU. Returned: Koester v. Illinois Labor Relations Board (2020), Studicata summary, affirming the Board, Board decision October 17, 2018, dismissing the complaint.
+21. "S-CA-16-133" Koester appellate. Returned: the official illinoiscourts.gov Rule 23 order, 2020 IL App (4th) 180754-U, plus the ILRB decision and Board minutes.
+22. "2026TR012793" Henton. Returned: no result for that Sangamon County traffic case number. Results were unrelated Henton cases in Michigan and the United Kingdom.
+23. "Lipskis" Rochester Illinois homicide 2013, and "Norma Lipskis" court. Returned: Crime Stoppers cold case pages and podcast listings only. No court record.
+
+### B. Site limited searches, browser.search
+
+1. site:courtlistener.com Henton Sangamon. Returned: no CourtListener opinion or RECAP filing naming Henton. Results were Illinois reporter volumes and Sangamon County family and juvenile orders from 2026 with no Henton, plus federal filings citing Abbott v. Sangamon County, 705 F.3d 706 (7th Cir. 2013), which is a Sangamon County case that predates Henton's SCSO service and does not name him in any result returned.
+2. site:illinoiscourts.gov Henton. Returned: no results found. Note the limit in Section 5: the Koester Rule 23 order lives on illinoiscourts.gov and contains no Henton name, so a site search for Henton correctly returns nothing for it, which is itself the finding at AK-2.
+3. site:law.justia.com Henton Illinois Sangamon. Returned: no Justia case naming Andrew Henton. Results were the Patricia Henton, David L. Henton, and Jason Henton false positives at Section 3, items 1, 2, and 3, and other state Hentons.
+
+### C. Full text documents opened and searched, browser.open plus browser.find
+
+1. ILRB Recommended Decision and Order, S-CA-16-133, PDF, 1,034 lines as retrieved. Find for "Henton": one match, the witness list at the TRU findings, "Deputy Andrew Henton (Henton)".
+2. Koester v. Illinois Labor Relations Board, 2020 IL App (4th) 180754-U, PDF, 1,110 lines as retrieved. Find for "Henton": no matches.
+3. Henry's on Main, LLC v. Village of Rochester, No. 24-cv-3040, opinion text as reproduced at HallApproved, 304 lines as retrieved. Find for "Henton": no matches.
+
+## 5. Blocked routes, with exact steps a browser agent would need
+
+This lane had text search and text fetch only, no live browser control. The following routes could not be searched inside their own interfaces in this lane, so their internal indexes were reached only through the public web index above. They are listed as blocked, not as searched and empty.
+
+1. CourtListener opinion search and RECAP search. Blocked route. Exact steps for a live browser agent: go to courtlistener.com, open Search, set type to Opinions, run each query in quotes, "Andrew Henton", "Deputy Henton", "Henton" with court filter Illinois Appellate and Seventh Circuit and Central District of Illinois; then set type to RECAP Filings and RECAP Cases and repeat; open any hit and confirm a Sangamon, Rochester, SCSO, or TRU tie before counting it; save the docket number, case name, court, and filing date for every hit and a screenshot of the zero results page for every query.
+2. Google Scholar case law. Blocked route. Exact steps: go to scholar.google.com, select Case law, select Illinois courts and Federal courts, run "Andrew Henton", "Deputy Henton", "Henton Sangamon", and "Lipskis"; open any hit and confirm the tie before counting it; record the citation and the zero results screen for each query.
+3. PACER and PACER Case Locator, Central District of Illinois. Blocked route, and PACER is fee based and account based. Exact steps: sign in to PACER, open Case Locator, party name search for Henton, Andrew, and for Village of Rochester and Rochester Police Department, district limited to Illinois Central, date range 2013 to present; then open the Central District of Illinois CM/ECF party search and repeat; record any case number found or the no records result. This lane made no PACER account use and paid no fee.
+4. Illinois Appellate Court, Fourth District, opinions archive on illinoiscourts.gov, and the Illinois Official Reports full text search. Partially reached through the public web index and through the one official PDF opened at AK-2. Blocked as a full internal search. Exact steps: open illinoiscourts.gov opinions, Appellate Court, Fourth District, search the opinion text index for Henton and for Lipskis for 2013 to present, including Rule 23 orders; record any docket, for example a 4-xx-xxxx number, or the zero results screen.
+5. Sangamon County Circuit Clerk public case search, for any appeal notice or for case 2026TR012793 and any 2024 traffic citation referenced in news reports as a failure to reduce speed citation. Blocked route, portal only. Exact steps: open the Sangamon County Circuit Clerk case search portal used in earlier lanes of this investigation, search by name Henton, Andrew J., and by case number 2026TR012793, capture full screenshots of the docket and the parties and events tabs, per the investigation screenshot proof rule. A circuit clerk docket is not appellate or federal paper, so this step is for completeness of the underlying case only.
+
+## 6. What this lane does not establish
+
+1. Absence here is absence in the public web index and in the three full text documents opened, as of December 9, 2026. Unpublished trial level testimony, sealed filings, grand jury material, and opinions that no public index has captured would not appear in these routes. Criminal trials in which an officer testified but the appeal never mentioned him, or where no appeal was taken, leave no appellate paper for this lane to find.
+2. This lane found no appellate or federal record that criticizes Henton's credibility, suppresses evidence he gathered, or reverses a case because of his testimony. That is a not found result for the routes above, not a certification that no trial court ever made such a ruling in an unappealed or unindexed case.
+3. This lane found no appellate or federal record connecting Henton to the Lipskis investigation, and no record naming a suspect in that investigation.
+
+## Evidence Inventory
+
+Added in the Dec 9, 2026 evidence capture pass. All files are in the evidence/ folder inside this lane folder. Capture date for every file below: December 9, 2026 (Central). File hashes are SHA-256, recorded so a later reader can confirm a file has not changed since capture.
+
+1. ILRB_S-CA-16-133_RDO_2018-04-19.pdf
+   Document: Illinois Labor Relations Board, State Panel, Case No. S-CA-16-133, Administrative Law Judge's Recommended Decision and Order (AK-1).
+   Source URL: https://ilrb.illinois.gov/content/dam/soi/en/web/ilrb/decisions/decisionorders/documents/s-ca-16-133rdo.pdf
+   Size and type: 356,956 bytes, PDF. SHA-256: c8bda8a444d94518a71d55a62cc778e8c5974cf922892e9868e56ca436e454bf
+   Verification in this pass: text extraction shows Case No. S-CA-16-133 and the witness listing naming Deputy Andrew Henton, as described at AK-1.
+
+2. IL-App-4th_4-18-0754_Koester-v-ILRB_2020-IL-App-4th-180754-U_2020-03-10.pdf
+   Document: Koester v. Illinois Labor Relations Board, 2020 IL App (4th) 180754-U, No. 4-18-0754, filed March 10, 2020 (AK-2).
+   Source URL: http://www.illinoiscourts.gov/R23_Orders/AppellateCourt/2020/4thDistrict/4180754_R23.pdf
+   Size and type: 96,272 bytes, PDF. SHA-256: a852b1d7b9a6cb74af7df3837d08cb8cbf228e9e94bf8000c26736b4a4550e2e
+   Verification in this pass: text extraction returned no occurrence of the name Henton, matching AK-2.
+
+3. CD-Ill_24-cv-3040_Henrys-on-Main-v-Village-of-Rochester_2024_HallApproved.html
+   Document: Henry's on Main, LLC v. Village of Rochester, No. 24-cv-3040 (C.D. Ill. 2024), opinion text as reproduced at HallApproved, the page the lane read for AK-3. This is an HTML capture of that reproduction page, not a court issued PDF. No court issued PDF of this opinion was obtained in this pass: a govinfo.gov address tried for this case returned an error page and was discarded, not substituted.
+   Source URL: https://hallapproved.com/il/cases/federal/district/2024/10178453/
+   Size and type: 49,643 bytes, HTML. SHA-256: 516c381dd37b9d057355232e50c7d4ae43daa5f1bb25d3181945c28ef5b528c0
+   Verification in this pass: the saved file shows Case No. 24-cv-3040 and a text search returned no occurrence of the name Henton, matching AK-3.
+
+4. SEARCH_CourtListener_Andrew-Henton_2026-12-09.html
+   Capture: CourtListener opinions search, quoted query "Andrew Henton", page shows 0 Results.
+   Source URL: https://www.courtlistener.com/?q=%22Andrew+Henton%22&type=o
+   Size and type: HTML snapshot. SHA-256: e15873a7787f1a507b3e4a06d7d7ec0bb7262106f8f8aaf3341655e5315b8fb3
+   Note: this direct CourtListener capture was obtained in the evidence pass, after the lane work at Section 5 was written. It covers this one query only and does not change any finding.
+
+5. SEARCH_CourtListener-RECAP_Andrew-Henton_2026-12-09.html
+   Capture: CourtListener RECAP search, quoted query "Andrew Henton", page shows 0 Results.
+   Source URL: https://www.courtlistener.com/?q=%22Andrew+Henton%22&type=r
+   Size and type: HTML snapshot. SHA-256: 9ea1a34eb29361a9765d94a09fdf9906b8826e52da08e1559dafe36fdfd197ca
+
+6. SEARCH_CourtListener_Norma-Lipskis_2026-12-09.html
+   Capture: CourtListener opinions search, quoted query "Norma Lipskis", page shows 0 Results.
+   Source URL: https://www.courtlistener.com/?q=%22Norma+Lipskis%22&type=o
+   Size and type: HTML snapshot. SHA-256: 1592cb6059850b8d8dce0fe59fbe759f76d61a6f39ca4c354cb0d32cb1ab658b
+
+7. SEARCH_CourtListener_Lipskis-unquoted_2026-12-09.html
+   Capture: CourtListener opinions search, unquoted query Lipskis, page shows 2,600 Results.
+   Source URL: https://www.courtlistener.com/?q=Lipskis&type=o
+   Size and type: HTML snapshot. SHA-256: a885013118ecae7ec8a1f52b50a97ec0309bdb8780812f1dba06fb565afd67fd
+   Limit stated plainly: this broad unquoted capture does not by itself prove or disprove any finding in this lane, and no finding above rests on it. It is kept only as a record of what that exact query returned. The Lipskis negative at AK-5 rests on the quoted "Norma Lipskis" capture at item 6 and on the note based routes flagged at AK-5.
+
+8. Sangamon-CrimeStoppers_Cold-Cases_Norma-Lipskis_2026-12-09.html
+   Capture: Sangamon County Crime Stoppers cold cases page at cashfortips.us, which carries the "Seeking information about 2013 death of Norma Lipskis" notice described at AK-5, item 1.
+   Source URL: https://www.cashfortips.us/Archives/Cold-Cases/category/cold-cases
+   Size and type: HTML snapshot. SHA-256: 44a7c636a2b0a82dc229fb50cc4e1ef26a0c3037ea5db967e89e65091f4ce166
+
+Not captured in this pass, and flagged note based in the sections above: the Rochester Village Board minutes PDFs (June 14, 2021, October 12, 2021, and December 23, 2024) at rochester.illinois.gov, which returned no data to curl on the addresses tried; any Google Scholar case law result page, which returned only a verification page; PACER, which was not used; the Sangamon County Circuit Clerk portal, which was not captured; the false positive opinions and dockets at Section 3; the SCSO 2017 Annual Report; and the news reports at AK-4.
+
+## Sources list
+
+1. Illinois Labor Relations Board, S-CA-16-133, Recommended Decision and Order, PDF at ilrb.illinois.gov, URL at AK-1.
+2. Appellate Court of Illinois, Fourth District, Koester v. Illinois Labor Relations Board, 2020 IL App (4th) 180754-U, March 10, 2020, PDF at illinoiscourts.gov, URL at AK-2.
+3. Studicata summaries for Koester v. Illinois Labor Relations Board (2020) and Henry's on Main, LLC v. Village of Rochester (2024), used as finding aids, with the Henry's opinion text checked at HallApproved, URL at AK-3.
+4. Sangamon County Crime Stoppers, cashfortips.us, "Seeking information about 2013 death of Norma Lipskis," and the cold cases program page.
+5. Rochester Village Board minutes, June 14, 2021, and October 12, 2021, at rochester.illinois.gov, and special board minutes, December 23, 2024.
+6. Sangamon County Sheriff's Office 2017 Annual Report, at sangamoncounty-sheriff.com, listing A. Henton among deputies and Dep. Andrew Henton among TRU operators.
+7. Justia opinions used only to exclude false positives: United States v. Moore, 115 F.3d 1348 (7th Cir. 1997); United States v. Henton, 374 F.3d 467 (7th Cir. 2004); People v. Banks, Ill. Sup. Ct. No. 103933 (2010); Gardner v. Pereboom, 197 Kan. 188 (1966).
+8. News reports of the September 24, 2026 pedestrian crash and the October 15, 2026 not guilty plea, State Journal-Register, WCIA, WAND via Capitol City Now, and Illinois Times, used only to confirm the traffic case posture at AK-4.

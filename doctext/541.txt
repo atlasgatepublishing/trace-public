@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Lincoln Library, Sangamon Valley Collection Development Policy
+Source URL: https://www.lincolnlibrary.info/policies/sangamon-valley-collection-development-policy
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+Policy page returned in search: the SVC, located on the third floor of Lincoln Library, provides in depth resources for Springfield, Sangamon County and the ten adjacent counties. Approved by Lincoln Library Board February 26, 2025, per the lane file. Supports lane Section 6, source 7.

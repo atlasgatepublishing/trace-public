@@ -1,0 +1,12 @@
+Source: https://www.library.illinois.edu/inp/results_full_public_wp.php?oclc=56434022
+Capture date: December 9, 2026
+Captured by: Lane AO evidence capture pass, Atlas Gate Publishing
+
+Illinois Newspaper Directory, Detailed Record
+Title: Rochester times (Rochester, Ill.)
+OCLC Number: 56434022
+Published In: Rochester, IL, (Sangamon County)
+Language: English
+Years Published: 1993 - 9999
+
+CAPTURE LIMIT: This fetch returned the bibliographic block only. No holdings table rendered. Holdings for this title are NOTE BASED in the lane report, reason: holdings table does not render to text fetch, live session required (lane report Section 6, item 2).

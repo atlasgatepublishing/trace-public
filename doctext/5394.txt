@@ -1,0 +1,7 @@
+Capture date: 2026-12-09 (America/Chicago)
+Platform: Housecreep
+URL: https://www.housecreep.com/ee/6-willimantic-rochester-il-62563-us
+Method: Public web fetch (browser.open text fetch, page crawled within minutes of capture) on 2026-12-09. This note records what the fetched page contained. The companion HTML saved copy in this folder, where present, is the curl saved page copy.
+
+Verified on the fetched page:
+Page heading for 6 [street address withheld], Rochester, IL, US, User-Submitted Reports (1), one report dated July 25th, 2013 reproducing the Crime Stoppers notice text, with external links to the cashfortips.us Lipskis notice and to the August 4, 2014 State Journal Register item.

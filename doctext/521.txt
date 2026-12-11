@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: South County Publications, Advertise (publisher's own site)
+Source URL: https://www.southcountypublications.net/advertise/
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+To advertise, contact 217-438-6155 or email southco@royell.org. Site navigation lists Rochester Times among the publications. Supports lane Section 6, source 4, for publisher phone and email used in pull P6.

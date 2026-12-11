@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Chronicling America derived data, Rochester local newspapers list (RoadsideThoughts, stating its data is taken from the Chronicling America website)
+Source URL: https://roadsidethoughts.com/il/rochester-xx-sangamon-localpapers.htm
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+The Rochester Times (from 1993). Years of publication 1993 to current. Locate a copy thru the Library of Congress: Holdings for LCCN SN2004061980. Locate a copy thru WorldCat: OCLC 56434022. Also listed: The Herald, LCCN SN2004061830, OCLC 57218650. Supports lane Section 1B Chronicling America derived lines. The Chronicling America title page itself was not separately fetched, as the lane file states.

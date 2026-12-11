@@ -1,0 +1,200 @@
+System Name: Sangamon County ETSB
+Case # 23-M-364
+Date Filed: 08/18/23
+
+                                       Illinois State Police (ISP) Review of Plan Modification
+
+
+
+            Requirement                Information Included                                      Staff Comment
+
+                                                                    Chris Mueller
+                                                                    2000 Shale Street
+Contact and 9-1-1 System                                            Springfield, IL 62712
+                                            Yes ☒ No ☐              217-747-5145 (O)
+information
+
+                                                                    Chris.Mueller@sangamonil.gov
+
+Verification                                 Yes ☒ No ☐
+
+Letter of Intent                            Yes ☒ No ☐
+
+                                                                   Sangamon County ETSB is requesting to modify its 9-1-1 system by
+                                                                   transitioning to the statewide Next Generation 9-1-1 ESInet provided
+Plan Narrative (if incorporating an                                by AT&T. The Sangamon County Primary PSAP on Shale St. (A) and
+NG9-1-1 solution, narrative must            Yes ☒ No ☐             the Sangamon County Unmanned PSAP on 9th St. (B) transitioned to
+include the following:                                             the AT&T ESInet on 07/27/23.
+
+                                                                   Sangamon County ETSB does not accept text to 9-1-1 at this time.
+    Name of certified 9-1-1 system                                 AT&T
+                                        Yes ☒ No ☐ N/A ☐
+    provider
+    Explanation of the national                                    The 9-1-1 System will comply with all State and Federal requirements
+    standards, protocols and/or                                    and is compliant with the National Emergency Number Association
+                                        Yes ☒ No ☐ N/A ☐
+    operating measures that will be                                (NENA) Standards including the NENA i3 Standard for Next
+    followed                                                       Generation – NENA-STA-010.3a-2021.
+                                                                   AT&T’s ESInet solution is a combination of their IP network and Next
+    Explanation of measures taken to                               Gen Core Services (NGCS) components that includes industry leading
+    create a robust, reliable and                                  SLAs, management services and tools to help ensure that they
+    diverse/redundant network and       Yes ☒ No ☐ N/A ☐           provide the best possible service. The design is based on building
+    whether other 9-1-1 Authorities                                redundant systems to avoid any single point of failure in the ESInet
+    will be sharing the equipment                                  and the overall NG9-1-1 Network Architecture. The NG9-1-1 system
+                                                                   will provide flexibility in the routing of calls. The ESInet being deployed
+System Name: Sangamon County ETSB
+Case # 23-M-364
+Date Filed: 08/18/23
+
+                                                           has all PSAPs connected and can route calls based on not only
+                                                           location, but also by availability. In a Next Generation solution, a call
+                                                           will be answered through intelligent routing. Additionally, there will be
+                                                           more available positions to answer calls because all connected and
+                                                           tested PSAPs will be technically able to answer the call and will be
+                                                           able to dispatch or transfer the call to another PSAP. AT&T’s ESInet
+                                                           provides six geographically diverse and fully redundant facilities to
+                                                           increase resiliency and survivability in natural and man-made disaster
+                                                           scenarios, with scalable capacity capable of supporting more than
+                                                           twice the 9-1-1 busy hour call for the entire United States. AT&T has
+                                                           documented business continuity and restoration plans, including
+                                                           complex disaster and evacuation contingencies. The 24x7 operations
+                                                           center employs an Incident Handling process modeled on FEMA’s
+                                                           Incident Command System, with notifications built into the process.
+                                                           The AT&T ESInet solution will interconnect to legacy selective routers
+                                                           as defined per NENA standards. AT&T provides redundant, public
+                                                           safety grade points of presence in each LATA for OSP ingress
+                                                           locations for Legacy Network Gateways.
+
+                                                           AT&T will interconnect to Legacy Selective Routers to transfer and/or
+                                                           receive calls with Automatic Number Identification and Automatic
+                                                           Location Identification information to the State’s NGCS via legacy
+   Explanation of how the existing 9-                      means through the Legacy Selective Router Gateway.
+   1-1 traditional legacy wireline,                        Interconnections will also allow legacy PSAPs served by legacy
+   wireless and VoIP network, along                        selective routers to serve as the abandonment route for PSAPs served
+                                        Yes ☒ No ☐ N/A ☐
+   with the databases, will interface                      by the AT&T ESInet solution.
+   and/or be transitioned into the
+   NG9-1-1 system                                          Connectivity extends beyond the internal ESInet transport to external
+                                                           network and Originating Service Provider (OSP) interfaces. The
+                                                           ESInet supports both TDM and IP OSP ingress at geographically
+                                                           distributed Points of Interconnection (POI’s). The ESInet supports
+                                                           standards-based protocol interfaces to external ESInets for call hand-
+                                                           off and call transfers. With pre-established connectivity capabilities,
+                                                           PSAPs on the ESInet have the ability to transfer calls to PSAPs on
+                                                           other ESInets or PSAPs that have not yet transitioned off legacy
+                                                           selective routers.
+                                                           Interconnection agreements will include the roles and responsibilities
+   Explanation of how split
+                                        Yes ☒ No ☐ N/A ☐   of the Parties related to the exchange of 9-1-1 traffic including but not
+   exchanges will be handled
+                                                           limited to, split rate centers, tandem to tandem and IP connections.
+System Name: Sangamon County ETSB
+Case # 23-M-364
+Date Filed: 08/18/23
+
+   Explanation of how the databases                          AT&T will coordinate getting the OSP’s records into the AT&T ESInet
+   will be maintained and how                                database. Validation errors are corrected by the 9-1-1 Authority within
+   address errors will be corrected       Yes ☒ No ☐ N/A ☐   their own GIS database. Updates are submitted and processed on an
+   and updated on a continuing                               on-going basis.
+   basis
+                                                             GIS data is submitted to the AT&T ESInet via a web-based spatial
+   Explanation of who will be                                interface portal. The portal provides secure GIS file transfer. 9-1-1
+   responsible for updating and                              Authorities can maintain their local database schema and configure
+   maintaining the data, at a             Yes ☒ No ☐ N/A ☐   database changes using attribute field mapping tools. The Spatial
+   minimum on a daily basis Monday                           Interface validation engine logs errors and refers errors back to the
+   through Friday                                            originating 9-1-1 Authority in comprehensive reports that are retrieved
+                                                             in the 9-1-1 Enterprise Geospatial Database Management System.
+                                                             AT&T’s ESInet cyber security policies, standards, and guidelines are
+                                                             consistent with industry best practices as defined by International
+                                                             Organization for Standardization and Control Objectives for
+                                                             Information and related Technology. The AT&T ESInet is a highly
+                                                             secure, privately managed IP network providing IP based call routing
+                                                             services for next generation 9-1-1 call delivery. All inbound and
+                                                             outbound traffic interactions are with pre-authorized entities, utilize
+   Explanation of security measures                          agreed upon protocols and traverse controlled access points. Call
+   placed on the IP 9-1-1 network                            processing and real-time data delivery are protected through both
+   and equipment to safeguard it                             physical and logical controls.
+   from
+   malicious attacks or threats to the                       Sensitive data resides in trusted data centers that employ logical and
+   system operation and what level        Yes ☒ No ☐ N/A ☐   physical access controls. All hardware and software elements
+   of confidentiality will be placed on                      deployed in a production environment go through stringent release
+   the                                                       management processes that incorporate thorough penetration scan
+   system in order to keep                                   testing. Corporate and development environments are separate from
+   unauthorized individuals from                             production and are not used in development or system test
+   accessing it                                              environments. Inter-zone traffic is restricted to only that of authorized
+                                                             personnel and the necessary protocols destinations used to support
+                                                             the management and applications of the ESInet with all other traffic
+                                                             implicitly denied by way of redundant and diverse Session Border
+                                                             Controllers and stateful firewalls.
+
+                                                             All buildings and Data Center access are monitored by 24x7 security
+                                                             and access control systems.
+System Name: Sangamon County ETSB
+Case # 23-M-364
+Date Filed: 08/18/23
+
+Financial Information
+
+   Annual recurring 9-1-1 network                                  $0.00
+                                            Yes ☐ No ☒
+   costs prior to modification
+   Projected annual recurring 9-1-1                                $0.00
+                                            Yes ☐ No ☒
+   network costs after modification
+                                                                   $0.00
+   Installation cost of the project         Yes ☐ No ☒
+
+                                                                   $0.00
+   Anticipated annual revenues              Yes ☐ No ☒
+
+Five Year Strategic Plan                    Yes ☐ No ☒
+
+Communities Served                          Yes ☒ No ☐
+
+Participating Agencies                      Yes ☒ No ☐
+
+Adjacent Agencies                           Yes ☒ No ☐
+
+Carrier Listing                             Yes ☒ No ☐
+
+                                      If changes necessitate new
+Attachments
+                                               versions
+
+   Ordinances                               Yes ☐ No ☒
+
+   Intergovernmental agreement(s)           Yes ☐ No ☒
+
+
+   Contracts                                Yes ☐ No ☒
+System Name: Sangamon County ETSB
+Case # 23-M-364
+Date Filed: 08/18/23
+
+                                                                           The Sangamon County CHE is geo-diverse. They have infrastructure
+                                                                           at the Primary PSAP on Shale (A) and at their Unmanned Backup on
+     Back-up PSAP agreement                       Yes ☐ No ☒               9th Street (B).
+                                                                           There is no change in the current backup arrangement. Macon County
+                                                                           will continue to be Sangamon County’s backup.
+
+     Network Diagram                              Yes ☒ No ☐
+
+     Call-Handling and Aid outside
+     jurisdictional boundaries                    Yes ☐ No ☒
+     agreements
+                                                                           AT&T will jointly plan the interconnecting network with the OSP.
+                                                                           Circuits will be ordered and implemented between the OSP and the
+ Test Plan                                        Yes ☒ No ☐               ESInet POI. AT&T will cooperatively test and turn up all trunking
+                                                                           arrangements with the OSP. Traffic migrations from the legacy to new
+                                                                           AT&T infrastructure will follow.
+
+Conclusions:
+
+Sangamon County ETSB is requesting a networking change to transition to the statewide AT&T Next Generation 9-1-1 network to provide Next
+Generation 9-1-1 service and transitioned to the AT&T ESInet on 07/27/23 for the Sangamon County PSAPs on Shale and 9th St. (A and B). The
+ISP has completed its review of the modified plan and has determined that it meets the requirements for a modified plan filing under 83 Ill. Admin.
+Code Part 1325.205.
+
+Reviewed by: Catherine Dailey
+Date: 08/24/23
+
