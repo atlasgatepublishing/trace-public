@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: WICS reference entry
+Source URL: https://en.wikipedia.org/wiki/ABC_20
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+WICS (channel 20) is a television station licensed to Springfield, Illinois, affiliated with ABC. WICD (channel 15) in Champaign operates as a semi satellite of WICS, simulcasting network and syndicated programming, with local newscasts produced by WICS simulcast on both. Supports lane Section 3A.

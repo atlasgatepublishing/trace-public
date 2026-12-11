@@ -1,0 +1,32 @@
+{
+  "command": "facebook-cli profile info --profile-id 61561256707836",
+  "result": "FAILED",
+  "error": "HTTP 403 Forbidden: Profile Not Accessible (PROFILE_NOT_ACCESSIBLE). The CLI response states this command is currently unavailable, it is not an authentication problem, and reconnecting will not help.",
+  "guidance": "facebook-cli guidance run once for this failure category in this round; result: No guidance available.",
+  "retries": "Retried once in this round per the task (the Round 12 attempt was the first). Not retried again after the 403 in this round.",
+  "post_list_reached": false,
+  "finding": "No profile details and no post list were returned by profile info, by timeline fetch, or by group search. Whether this profile or Page carries an episode 55 post, an episode 102 post, or any case post is untested at CLI depth after three routes. Walled; see the device pass entry in LANE-REPORT.md.",
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:52:20-06:00",
+    "source": "profile info, profile_id 61561256707836 (mention target recorded in Round 12 Lane CF evidence)",
+    "note": "Structured extract of the facebook-cli JSON response, following the Round 6 Lane AZ and Round 12 Lane CF capture style. Long post captions are summarized, not reproduced verbatim. No author_name or author_id field was returned for any comment in any thread in this round."
+  },
+  "widened_routes": [
+    {
+      "command": "facebook-cli timeline fetch --profile-id 61561256707836 --limit 20",
+      "retrieved_at_user_local": "2026-12-10T11:53:44-06:00",
+      "result": "FAILED: HTTP 403 Forbidden, Profile Not Accessible. Same wall, second route."
+    },
+    {
+      "command": "facebook-cli groups search --keywords 'Notorious Escapades' --limit 5",
+      "retrieved_at_user_local": "2026-12-10T11:53:46-06:00",
+      "result": "0 groups returned. No group by that name, confirming Round 12."
+    },
+    {
+      "command": "facebook-cli groups posts --group-id 13344770373 --query 'Notorious Escapades' --limit 20 (Podcasters group listing)",
+      "retrieved_at_user_local": "2026-12-10T11:53:52-06:00",
+      "result": "Returned the November 2, 2026 welcome post tagging this same profile ID, confirming the ID and that the profile exists as a mention target. No post by the profile itself was returned."
+    }
+  ]
+}
