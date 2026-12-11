@@ -1,0 +1,12 @@
+TEXT CAPTURE (not a screenshot)
+Source: Legacy.com, Norma LIPSKIS Obituary (2013), Rochester, IL, The State Journal-Register
+Source URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=32233755
+Captured: December 9, 2026
+Method: browser text fetch. The version this fetch returned is the short July 29, 2013 notice, saved below. A fuller obituary text (born April 9, 1935, in Athens; visitation and memorial service on Saturday, August 10, 2013, at Wilson Park Funeral Home in Rochester) was returned in search results in this same capture pass and is documented in Round 1 and Lane R. The August 10, 2013 memorial date is the fact Lane Y relies on.
+
+Norma J. Lipskis
+ROCHESTER, IL: Norma J. Lipskis, 78, passed away Thursday, July 25, 2013, at her home. Final arrangements will be published later in the SJ-R. Wilson Park Funeral Home in Rochester is serving the Lipskis Family.
+Funeral services provided by: Wilson Park Funeral Home, Rochester, 200 East Main Street, Rochester, IL 62563.
+Published: 2013-07-29 (per the page details returned with the fetch).
+
+Finding supported: she was identified, claimed by her family, and her memorial service was held August 10, 2013, which is the background in Section 5 for why no NamUs category fits an identified, claimed homicide victim. That background is an expectation only, not a search result.

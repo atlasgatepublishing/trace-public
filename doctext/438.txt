@@ -1,0 +1,20 @@
+TEXT CAPTURE (not a screenshot)
+Source: Illinois Department of Corrections, FAQs
+URL: https://idoc.illinois.gov/aboutus/faq.html
+Capture date: December 9, 2026
+Method: browser text fetch, page crawled 2026-12-10 02:46 UTC per fetch tool
+Scope of this capture: Questions 14, 20, and 28 only, the questions the lane relies on. The full page carries 36 questions.
+
+Question 14. How can I obtain public archived information about past IDOC individuals in custody?
+Currently, an individual in custody search on our website will only return information the Department may disclose to the public on IDOC individuals in custody who are currently incarcerated or on parole. If an individual in custody has completed his or her sentence, the individual's information will not be displayed. Their information is still available; however, you must request it through our archived records search.
+The ability to conduct a thorough search of archived records depends on the information received from a requester. Including the following information is helpful: the full name of the person, the date of birth, and the year the individual in custody was received at the Illinois Department of Corrections.
+Additional information about where the individual in custody served their time, the county where the conviction was handed down and other dates relevant to their incarceration will enhance search efforts.
+Requestors must complete the form on the Contact Us page, and should select Record Search under the General Subject section of the form.
+
+Question 20. How can I obtain public information about a current individual in custody or parolee?
+Access the Individual in Custody Search link.
+The information which the Department may disclose to the public on any current or former IDOC individual in custody, includes his or her name, IDOC number, parent institution, current location or status, vital statistics, admission and release dates, and sentencing information. All other information is confidential and may be released only pursuant to a valid subpoena or court order.
+
+Question 28. Where can I get information regarding individuals required to register with Illinois State Police (ISP)?
+You can access the IDOC's Parolee Sex Registrant Search link. The data pertains to only those individuals in custody under parole supervision or mandatory supervised release from the Illinois Department of Corrections who are required to register as Sex Offenders per Illinois statute. Less than 2000 of the 18,000+ sex registrants in Illinois are under the supervision of the Illinois Department of Corrections. The address information is updated by the Parole Division of IDOC and may differ from that displayed on the Illinois State Police Sex Offender Registry web site at https://isp.illinois.gov/Sor/Disclaimer.
+For additional information or assistance on sex offender registration contact the Attorney General's Illinois Sex Offender Registry Team, 888-414-7678 (Voice/TTY) or the Illinois State Police Sex Offender Registry Unit.

@@ -1,0 +1,1891 @@
+U.S. Department of Justice
+Federal Bureau of Investigation
+FD-676 (Rev. 7-23-04)
+OMB No. 1110-0011 (expires 07/31/2007)
+
+
+
+
+           CRIME ANALYSIS REPORT
+               • Homicides and Attempted Homicides
+                        (Solved and Unsolved)
+               • Missing Persons
+               • Unidentified Bodies
+               • Sexual Assaults/Offenses and Attempts
+                        (Solved and Unsolved)
+
+
+           National Center for the Analysis of Violent Crime
+
+                                     (800) 634 - 4097
+Public Reporting Burden for the collection of information is estimated to average one hour per response, including the
+time for reviewing instructions, searching existing data sources, gathering and maintaining the data needed, and
+completing and reviewing the collection of information. Send comments regarding this burden estimate or any other
+aspect of this collection of information, including suggestions for reducing this burden to: ViCAP, FBI Academy,
+Quantico, VA 22135; and to the Office of Management and Budget, Paperwork Reduction Project; OMB#1110-0011,
+Washington, D.C., 20503. The respondent does not have to complete the form if it does not contain a valid OMB Control
+Number.
+      National Center For The Analysis Of Violent Crime (NCAVC)
+
+The NCAVC is a law enforcement-oriented behavioral science and data-processing center, designed
+to provide assistance, free of charge, to federal, state, local and foreign law enforcement agencies
+investigating unusual, bizarre, and/or repetitive violent crimes. It is comprised of the Behavioral
+Analysis Units (BAU) and the Violent Criminal Apprehension Program (ViCAP).
+
+                                        VICAP
+                         (703) 632 - 4254 or (800) 634 - 4097
+Established in 1985, ViCAP is a nationwide data information center that collects, collates, and
+analyzes crimes of violence. Data submitted to ViCAP is compared against the database in an
+attempt to identify similar cases. If similar case information is identified, the agencies involved are
+notified of the similarities and given contact information on the similar cases.
+ViCAP’s Mission is to facilitate cooperation, communication, and coordination between law
+enforcement agencies and provide support in their efforts to investigate, identify, track, apprehend,
+and prosecute violent serial offenders.
+
+ViCAP is a confidential system and is exempt under the provisions of the Privacy Act.
+Services provided to law enforcement agencies by ViCAP include:
+      •    Crime Analysis/Case Matching               •     NCIC Off-line Search Requests
+      •    Mapping                                    •     NLETS Database Searches
+      •    Matrix Design                              •     Public Source Database Searches
+      •    Multi-Agency Meeting Coordination          •     Task Force Support
+      •    National ViCAP Database Searches           •     Timeline Development
+
+
+
+                                    Submission Criteria
+
+The ViCAP Crime Analysis Report Form has been designed to collect information regarding the
+following types of crimes whether or not the offender has been arrested or identified (cases where
+the offender has been arrested or identified should be submitted so unsolved cases in the
+ViCAP System can be compared to known offenders):
+
+  • Homicides and Attempted Homicides - Solved or Unsolved
+    Especially those that involve an abduction; are apparently random, motiveless, or sexually
+    oriented; or are known or suspected to be part of a series.
+  • Missing Persons
+    Where the circumstances indicate a strong possibility of foul play and the victim is still
+    missing.
+  • Unidentified Bodies
+    Where the manner of death is known or suspected to be homicide.
+  • Sexual Assaults/Offenses and Attempts - Solved or Unsolved
+    Especially those that are committed by a stranger; or are known or suspected to be part of a
+    series.
+                                    INSTRUCTIONS
+• Print legibly; use black or blue ink.
+
+• Unless stated otherwise, check as many boxes as apply for each item.
+
+• If in doubt about how to respond to a given item, be guided by your experience and good
+  judgment. Proof beyond a reasonable doubt is not required, but do not guess either.
+
+• If there are details of the case that you believe are important but which are not covered by the
+  questions provided in the ViCAP Crime Analysis Report, please describe them in the Narrative
+  (Item 109).
+
+• If you wish to supplement or correct information previously reported to FBI-ViCAP, please
+  submit a new ViCAP Crime Analysis Report but complete only Items 1-9, 13a, and the items you
+  wish to supplement or correct. You do not need to resubmit unchanged items.
+
+• If you have questions regarding this report or its completion, call FBI-ViCAP at (703) 632-4254
+  or (800) 634-4097.
+
+• If you are interested in obtaining an offender profile or behavioral assessment on this violent
+  crime, please contact the NCAVC Coordinator in the FBI Field Office nearest you. This
+  individual will assist you with your request for a profile or behavioral assessment. Please do not
+  submit your profiling request or materials directly to ViCAP.
+
+• If your incident has MULTIPLE VICTIMS, a separate ViCAP Report must be completed for
+  each victim. Offender information need not be duplicated.
+
+• If your incident has MULTIPLE OFFENDERS, submit only one complete ViCAP Report per
+  victim; photocopy and attach additional offender/suspect pages as needed (Items 34-56, plus 91-
+  103 if there was sexual activity).
+
+• Before submitting the ViCAP Report, please make a copy for your records.
+
+• Including crime scene photographs with the ViCAP Report will assist the ViCAP Staff in the
+  analysis of your case.
+
+• Mail ViCAP Reports to:
+
+                                   ViCAP
+                                   FBI Academy
+                                   Quantico, VA 22135
+
+Additional information on ViCAP is available at www.leo.gov .
+
+
+NOTE: You must be a member of LEO (Law Enforcement Online) to access the site. If you have any questions as to how
+to become a member, contact LEO at 202-324-8833.
+                            TABLE OF CONTENTS
+
+ADMINISTRATION                 ..........................................                             1
+
+VICTIM INFORMATION                    ......................................                          2
+
+OFFENDER/SUSPECT INFORMATION                                 ........................                 6
+
+OFFENDER TIMELINE INFORMATION . . . . . . . . . . . . . . . . . . . . . . . . .                       10
+
+OFFENDER’S APPROACH TO VICTIM                             .........................                   11
+
+DATES AND EXACT GEOGRAPHIC LOCATIONS                                     ................             13
+
+SPECIFIC EVENT SITES                  ......................................                          14
+
+CRIME SCENE INFORMATION                         ...............................                       15
+
+CLOTHING AND PROPERTY OF VICTIM                               .......................                 19
+
+TYPES OF TRAUMA INFLICTED ON VICTIM                                 ...................               20
+
+WEAPON INFORMATION                       ....................................                         23
+
+SEXUAL ACTIVITY . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   24
+
+OFFENDER’S SEXUAL INTERACTION                             .........................                   25
+
+VEHICLE INFORMATION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         30
+
+ADDITIONAL CASE INFORMATION                             ...........................                   31
+
+NARRATIVE & HOLD BACK INFORMATION                                    ...................              32
+
+ADDENDUM                         .........................................                            A
+                                             ADMINISTRATION
+                                    Date Report Completed: _________ /_________ /________
+                                                             month       day      year
+
+1.     In addition to your case being viewed by FBI-ViCAP, do you authorize your data to be viewed by users nationwide?
+
+                          Yes                            No
+     * If you enter data in the Hold back question (Item 110), the entire case will automatically be withheld from national viewing.
+
+2.     State System Case Number (if applicable)
+
+3.     Investigating Agency
+       Address
+
+       City                                                          County
+
+       State/Province                                     Zip                              Country
+
+4.     Investigating Agency’s ORI Number
+
+5.     Investigating Agency’s Case Number
+
+6.     Investigator’s Title/Rank and Name
+
+       Telephone Number/Extension
+
+       E-Mail Address
+
+7.     Title/Rank and Name of Person Completing This Form (if different from Item 6)
+
+       Agency
+       Address
+       City                                                          County
+       State/Province                                     Zip                              Country
+       Telephone Number/Extension
+
+8.     ViCAP Report Type (check one):
+                  Original Submission of This Case
+                  Supplement to or Correction of Previously Submitted Information
+
+9.     Investigating Agency’s Case Status (check one):
+
+                                   OPEN                                                              CLOSED
+
+              Active Investigation                                             By Arrest
+              Inactive / Suspended Investigation                               By Exceptional Means
+                                                                               Unfounded
+                                                                               Other (specify)
+
+        Case Status Date                 /           /                   Case Closure Date                   /            /
+                              month          day         Year                                     month          day          year
+
+                                                                           1
+                                     VICTIM INFORMATION
+NOTE: If there are multiple victims, a separate ViCAP Report must be completed for each victim. Offender information need not be duplicated.
+
+10.       This is victim ___________ of __________ victim(s) in this incident.
+                              #             total
+11a.      Case Type (check one):
+                     Murder - Victim Deceased and Identified
+                     Attempted Murder - Victim Alive and Identified
+                     Missing Person - (see item 11b)
+                     Unidentified Body - (see item 11b)
+                     Sexual Assault/Offense
+                           Attempted Sexual Assault                               Obscene Communications
+                           Criminal Harassment (stalking)                         Sexual Assault
+                           Criminal Sexual Contact (fondling)                     Voyeurism (peeping)
+                           Exhibitionism (exposing)                               Other (specify)
+                     Other (specify)
+
+11b.      NCIC Number
+
+12.       Based on your experience and the results of this investigation to date, indicate the probable crime types and/or
+          motives (check all that apply):
+                     Argument/Conflict                                           Gang-Related
+                     Arson                                                       Home Invasion
+                     Bias/Hate                                                   Kidnapping (18 years or older)
+                     Burglary                                                    Murder-Suicide
+                     Carjacking                                                  Police Officer Involved
+                     Child Abduction (17 years or younger)                       Revenge
+                     Contract                                                    Robbery
+                     Crime Concealment                                           Sexual Motivation
+                     Domestic                                                    Thrill/Amusement
+                     Drive-by Shooting                                           Witness Elimination
+                     Drug-Related                                                Other (specify)
+                     Financial Gain                                              Unknown
+
+13a.      Name                                      ,                              ,                              ,
+                                 Last                             First                         Middle                     Suffix (Jr., III)
+
+13b.      Aliases including maiden name, prior married names, and variations of given names (Maggie, Bill, etc. )
+                                                    ,                              ,                              ,
+
+                                                    ,                              ,                              ,
+
+                                                    ,                              ,                              ,
+                                 Last                             First                         Middle                     Suffix (Jr., III)
+
+13c.      Nicknames/Street Names (Rosebud, Bubba, etc.)
+
+
+
+
+                                                                           2
+14.    Street                               Street Name                                                 Apt. No.
+
+       City                                                              County
+
+       State/Province                                                          Zip
+
+        District                                     Division                                         Beat
+
+        Latitude:          Degrees                           Minutes                       Seconds
+        Longitude:         Degrees                           Minutes                       Seconds
+
+15.    Social Security Number(s)
+
+16a.   FBI Number
+
+16b.   State ID Number(s)
+
+16c.   City/County ID Number(s)
+
+17.    Gender
+
+                Male                                               Female
+                Other (describe)     ____________________________________________________________________________
+                Unknown
+
+18.    Race/Appearance (check all that apply):
+
+                American Indian/Alaskan Native (specify Nation)
+                Asian/Oriental
+                Black
+                Hispanic
+                Native Hawaiian or Other Pacific Islander
+                White
+                Other (specify)
+                Unknown
+
+19.    Date(s) of Birth              /         /                 ,              /                 /
+                           month         day              year         month             day                 year
+
+20a.   Age (or best estimate) at time of incident                        to
+
+20b.   Apparent Physical Age                         (if different from item 20a)
+
+21.    Height (or best estimate)                   feet                   inches to                     feet        Inches
+
+22.    Weight (or best estimate)                      pounds to                          Pounds
+
+23a.   Hair Color (check all that apply):
+
+                   Black                                                             Red/Auburn
+                   Blond                                                             White
+                   Brown                                                             Other (describe)
+                   Gray/Silver                                                       Unknown
+
+
+
+
+                                                                          3
+23b.    Hair Length (check all that apply):
+
+                  Bald/Shaved                                                Shoulder Length
+                  Balding/Receding                                           Longer than Shoulder Length
+                  Shorter than Collar Length                                 Other (describe)
+                  Collar Length                                              Unknown
+
+24.     Eye Color (check all that apply):
+                  Black                                                      Green
+                  Blue                                                       Hazel
+                  Brown                                                      Other (describe)
+                  Gray                                                       Unknown
+
+25.     Facial Hair (check all that apply):
+                  None                                                       Unshaven/Stubble
+                  Beard                                                      Other (describe)
+                  Goatee                                                     Unknown
+                  Mustache
+
+26.     Characteristics of Teeth (check all that apply and indicate tooth number, if known):
+
+                  Dental Records/X-Rays Available
+                  No Dental Work                                             Gaps
+                  Braces                                                     Gold/Silver
+                  Bridge                                                     Missing (some or all)
+                  Broken/Chipped                                             Overbite/Protrusion
+                  Buck Teeth                                                 Restorations (caps, etc.)
+                  Crooked                                                    Stained
+                  Decayed                                                    Underbite
+                  Dentures/Partial Plate                                     Other (describe)
+                  Fillings                                                   Unknown
+
+27.     Description of clothing, jewelry, glasses, and other items worn by or in possession of victim:
+
+
+
+
+28a.    Does the victim have any noticeable scars, marks (body piercings, pockmarks, etc.), or tattoos?
+         NOTE: If victim has other scars, marks, or tattoos, attach additional pages (Item 28a) as needed.
+
+                  Yes (fill in the table below)                No                                Unknown
+
+                                                                 SCAR
+       LOCATION
+                             LEFT       CENTER       RIGHT        OR        TATTOO                       DESCRIPTION
+        ON BODY
+                                                                 MARK
+
+
+
+
+                                                                     4
+28b.   Does the victim have any outstanding feature(s) not reported above (physical deformity, mental impairment, etc.)?
+
+                 Yes (describe)
+                 No                               Unknown
+
+29.    Victim’s Current Legal/Illegal Occupation(s)
+
+
+
+
+30a.   Victim’s General Lifestyle(s)/Characteristic(s) (check all that apply):
+
+                 Alcohol Abuser                                                    Mentally Disabled
+                 Bisexual                                                          Mentally Ill (describe)
+                 Child (17 years or younger)
+                 Child Molester/Pedophile                                          Physically Disabled
+                 Criminal Activity (describe)                                      Pimp
+                                                                                   Promiscuous
+                 Drug User/Seller                                                  Prostitute
+                 Elderly                                                           Recluse/Introvert
+                 Gambler                                                           Registered Sex Offender
+                 Gang Member                                                       Retired
+                 Habitual Offender                                                 Runaway
+                 Heterosexual                                                      Student
+                 Hitchhiker                                                        Transient/Drifter
+                 Homeless/Street Person                                            Transvestite
+                 Homosexual                                                        Other (describe)
+                 Illegal Alien
+                 Internet User                                                     Unknown
+                 Loner
+
+30b.   Was the victim’s lifestyle(s)/characteristic(s) a contributing factor in this crime?
+
+                 Yes                                No                             Unknown
+
+31.    Was the victim a member of, or associated with, any gang, group, or organization?
+
+                 Yes (specify)
+                 No                               Unknown
+
+32.    Victim’s Marital Status:
+                 Single                         Separated                   Unknown
+                 Married                        Widowed
+                 Divorced                       Other (specify)
+
+
+33.    Victim Was Living With (check all that apply):
+                 Alone                                                         Relative(s)
+                 Child(ren)                                                    Roommate(s)
+                 Friend(s)                                                     Spouse/Common-Law
+                 Girlfriend/Boyfriend                                          Other (specify)
+                 Parent(s)/Guardian(s)                                         Unknown
+
+                                                                       5
+                   OFFENDER/SUSPECT INFORMATION
+NOTE: If there are multiple offenders/suspects, submit only one complete ViCAP Report per victim; photocopy and attach additional
+     offender/suspect pages as needed (Items 34-56, plus 91-103 if there was sexual activity).
+
+34.        The following information pertains to the (check one):
+
+               Offender (individual determined to be responsible for this crime whether identified and in custody or not)
+               Suspect (individual considered possibly responsible for this crime)
+
+NOTE: From this point forward, this individual will be referred to as offender regardless of whether he/she is an offender or a suspect.
+
+35.        This is offender ___________ of ___________ offender(s) in this incident.
+                                 #            total
+36.        Status of This Offender:
+
+                  Unknown - Not Seen
+                  Unknown – Seen
+                  Identified, Not in Custody
+                  Identified, Status Unknown
+                  In Custody - For This Offense . . . . . . . . . . . . . . . . . . . . . . . . . . .Date of Arrest:                 ______ / ______ /       ______
+                                                                                                                                      month     day             year
+                  In Custody - For Another Offense (specify) ________________ .. Date of Arrest:                                     ______ / ______ / ______
+                                                                                                                                      month     day       year
+                  Deceased . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..Date of Death:    ______ / ______ / ______
+                                                                                                                                      month     day       year
+                  Discharged/Paroled from Custody - For This Offense . . . . . . . . . Date of Release:                              ______ / ______ / ______
+                                                                                                                                     month      day      year
+37a.       Name                                                 ,                                     ,                                    ,
+                                       Last                                     First                                  Middle                   Suffix (Jr., III)
+
+37b.       Aliases including maiden name, prior married names, and variations of given names (Maggie, Bill, etc.)
+                                                                ,                                    ,                                     ,
+
+                                                                ,                                    ,                                     ,
+
+                                                                ,                                    ,                                     ,
+                                       Last                                     First                                      Middle                Suffix (Jr., III)
+
+37c.       Nicknames/Street Names (Rosebud, Bubba, etc.)
+
+
+
+38.        Street Number                                        Street Name                                                                    Apt. No.
+
+           City                                                                             County
+
+           State/Province                                                Zip                                      Country
+
+           District                                                 Division                                                        Beat
+
+            Latitude:       Degrees            Minutes                Seconds             Longitude:            Degrees             Minutes             Seconds
+
+
+
+
+                                                                                              6
+39.    Social Security Number
+       Other SSNs Used
+
+40a.   FBI Number
+
+40b.   State ID Number(s)
+
+40c.   City/County ID Number(s)
+
+40d.   Dept. of Corrections Number(s)
+
+41.    Gender (check one):
+                Male                                   Female
+                Other (describe)
+                Unknown
+
+42.    Race/Appearance (check all that apply):
+
+                American Indian/Alaskan Native (specify Nation)
+                Asian/Oriental
+                Black
+                Hispanic
+                Native Hawaiian or Other Pacific Islander
+                White
+                Other (specify)
+                Unknown
+
+43.    Date of Birth               /               /
+                       month           day             year
+
+       Other DOBs Used                 /               /                ,             /            /           ,           /          /
+                             month           day              year          month          day          year       month       day        year
+
+44a.   Age (or best estimate) at time of incident                             to
+
+44b.   Apparent Physical Age                               (if different from Item 44a)
+
+45.    Height (or best estimate)                       feet                        inches to                   feet              inches
+
+46.    Weight (or best estimate)                            pounds to                          pounds
+
+47a.   Hair Color (check all that apply):
+                Black                                                                     Red/Auburn
+                Blond                                                                     White
+                Brown                                                                     Other (describe)
+                Gray/Silver                                                               Unknown
+
+47b.   Hair Length (check all that apply):
+                Bald/Shaved                                                               Shoulder Length
+                Balding / Receding                                                        Longer than Shoulder Length
+                Shorter than Collar Length                                                Other (describe)
+                Collar Length                                                             Unknown
+
+
+                                                                               7
+48.      Eye Color (check all that apply):
+
+                   Black                                                       Green
+                   Blue                                                        Hazel
+                   Brown                                                       Other (describe)
+                   Gray                                                        Unknown
+
+49.      Facial Hair (check all that apply):
+                   None                                                        Unshaven/Stubble
+                   Beard                                                       Other (describe)
+                   Goatee                                                      Unknown
+                   Mustache
+
+50a.     Does the offender have any noticeable scars, marks (body piercings, pockmarks, etc.), or tattoos?
+
+           Note: If the offender has other scars, marks, or tattoos, attach additional pages (Item 50a) as needed.
+
+               Yes (fill in the table below)                     No                               Unknown
+
+                                                                  SCAR
+       LOCATION
+                              LEFT       CENTER       RIGHT        OR        TATTOO                     DESCRIPTION
+        ON BODY
+                                                                  MARK
+
+
+
+
+50b.     Does the offender have any outstanding feature(s) not reported above (physical deformity, unusual hairstyle,
+         speech impediment, accent, odors, etc.)?
+
+                   Yes (describe)
+                   No                                           Unknown
+
+50c.    Description of clothing, jewelry, glasses, and other items worn by or in the possession of the offender.
+
+
+
+
+51.      Offender’s Legal/Illegal Occupation(s). Include dates, if known.
+
+
+
+
+                                                                       8
+52.   Offender’s General Lifestyle(s)/Characteristic(s) (check all that apply):
+
+               Alcohol Abuser                               Hitchhiker                            Prostitute
+               Bisexual                                     Homeless/Street Person                Recluse/Introvert
+               Child                                        Homosexual                            Registered Sex Offender
+               Child Molester/Pedophile                     Illegal Alien                         Retired
+               Criminal Activity (describe)                 Internet User                         Runaway
+                                                            Loner                                 Student
+               Drug User/Seller                             Mentally Disabled                     Transient/Drifter
+               Elderly                                      Mentally Ill (describe)               Transvestite
+               Gambler                                                                            Other (describe)
+               Gang Member                                  Physically Disabled
+               Habitual Offender                            Pimp                                  Unknown
+               Heterosexual                                 Promiscuous
+
+53.   Was the offender a member of, or associated with, any gang, group, or organization?
+
+               Yes (specify)
+               No
+               Unknown
+
+54.   What was the offender’s relationship to the victim(s)? (check all that apply):
+
+               Acquaintance                                             Landlord
+               Boyfriend/Girlfriend                                     Medical Provider (specify)
+               Business Partner
+               Care Provider/Baby Sitter                                Neighbor
+               Child                                                    Parent/Guardian
+               Classmate                                                Relative (specify)
+               Clergyman
+               Co-Worker                                                Roommate
+               Customer/Client                                          Spouse
+               Date                                                     Stranger
+               Employee                                                 Student
+               Employer                                                 Teacher/Educator
+               Ex-Boyfriend/Ex-Girlfriend                               Tenant
+               Ex-Spouse                                                Other (specify)
+               Friend
+               Gang Member                                              Unknown
+                  Fellow
+                  Rival
+
+55.   Has your investigation uncovered or identified any names, addresses, clothing, photographs, etc., that may be related to
+      other offenses or sexual activities in which the offender was involved?
+
+               Yes (describe below and add additional pages if necessary)                      No
+
+
+
+
+                                                                    9
+             OFFENDER TIMELINE INFORMATION
+56.     If you have an identified offender, please complete the table below. This information is requested in order to possibly
+        associate/eliminate the offender in connection with other crimes. Attach additional sheets if necessary.
+
+                   A timeline has been completed for this offender (please send a copy of the timeline to FBI-ViCAP)
+
+
+                                                                                                   E      R      V      I         I
+        DATES                                       LOCATIONS
+                                                                                                   M      E      I      N         N
+                                                                                                   P      S      S
+      (mm/dd/yyyy)                                                                                 L      I      I      C         M
+                                                                                                   O      D      T      U         I
+                                                                                                   Y      E      E      S         L
+                                                                                                   E      D      D      T         I
+                                                                                                   D                    O         T
+       From - To          Street Address - City/County - State/Province - Zip - Country                                 D         A
+                                                                                                                        Y         R
+                                                                                                                                  Y
+
+
+ 1
+
+ 2
+
+ 3
+
+ 4
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+                                                                                                  Branch of Military ___________
+
+
+
+                                                                     10
+             OFFENDER’S APPROACH TO VICTIM
+57.   What was the offender's initial approach to the victim? (check all that apply):
+
+               Unknown Approach
+
+               By Deception or Con:
+
+                      Administered Drugs (GHB, Rohypnol ( specify)
+                      Asked For/Offered Assistance
+                      Asked Victim to Model/Pose for Photos
+                      Befriended Victim
+                      Caused/Staged Traffic Accident
+                      Engaged Victim in Conversation
+                      Feigned an Injury (arm in cast)
+                      Alledged Drug Transaction
+                      Implied Family Emergency or Illness
+                      Internet Communication
+                      Offered Job, Money, Treats, or Toys
+                      Offered Ride/Transportation
+                      Placed or Responded to Advertising
+                      Posed as Authority Figure/Police Officer
+                      Posed as Business Person/Customer
+                      Solicited for Sex
+                      Telephone Contact
+                      Third Person Used to Lure Victim
+                      Wanted to Show Something
+                      Other Deception/Con (describe)
+
+               By Surprise:
+
+                      Awakened Victim
+                      Forceful Sudden Entry
+                      Lay in Wait - In Building
+                      Lay in Wait - In Vehicle
+                      Lay in Wait - Out of Doors
+                      Threatened with Weapon
+                      Other Surprise (describe)
+
+               By Blitz – Direct and Immediate Physical Assault:
+
+                      Choked Victim
+                      Hit Victim with Hand, Fist, or Clubbing Weapon
+                      Physically Overpowered Victim
+                      Shot Victim
+                      Stabbed/Cut Victim
+                      Other Blitz/Assault (describe)
+
+               Other Approach (describe)
+
+
+
+
+                                                                   11
+58.    If relevant to the crime, describe the victim's activity at the time of the initial contact between the victim and the
+       offender or when the victim was last seen alive prior to the offense (check all that apply):
+
+                 Babysitting
+                 Driving/Riding In Vehicle
+                 Going to/from Bar/Club/Restaurant
+                 Going to/from Residence
+                 Going to/from School
+                 Going to/from Store
+                 Going to/from Work
+                 Hitchhiking
+                 Hunting/Camping/Hiking/Fishing
+                 Involved in a Drug Transaction
+                 Making a Delivery
+                 On a Date
+                 On Vacation
+                 Outdoor Exercising (jogging, biking, etc.)
+                 Playing Outside
+                 Prostituting
+                 Selling Home, Vehicle, etc.
+                 Sleeping
+                 Using Alcohol/Drugs
+                 Other (describe)
+                 Unknown
+
+59.    Prior to, or at the time of this incident, was there an event or activity in the area (carnival, yard sale, convention, etc.)?
+
+                 Yes (describe)
+                 No
+                 Unknown
+
+60a.   Has the victim had an experience that would suggest he/she was a targeted victim?
+
+                 Yes                          No (go to Item 61)                            Unknown
+
+60b.        If yes, indicate the experience(s) below (check all that apply):
+
+                         Calls, Notes, or E-Mails
+                         Feeling That Victim Was Watched or Followed
+                         Prowlers or Peeping Incidents
+                         Residential or Vehicle Break-Ins
+                         Theft of Personal Items (clothing)
+                         Other (describe)
+
+
+
+
+                                                                        12
+      DATES AND EXACT GEOGRAPHIC LOCATIONS
+61.        Indicate in the table below the dates, times, and exact geographic locations of: the victim’s last known location prior
+            to the offense, the initial contact location between the victim and the offender, the murder and/or the assault location, the
+           victim release and/or the recovery location of the victim or the victim’s body, and the death location.
+
+                                                                                                   VICTIM
+                               VICTIM’S              INITIAL          MURDER AND/OR            RELEASE AND/ OR              DEATH
+                             LAST KNOWN             CONTACT              ASSAULT                 RECOVERY                  LOCATION
+                              LOCATION              LOCATION            LOCATION                  LOCATION
+
+DATE (mm/dd/yyyy)
+(or date range)
+
+MILITARY TIME
+(00:00)
+(or time range)
+LOCATION NAME
+(Pat’s Pub, Joe’s Service
+Station, etc.)
+
+
+TELEPHONE NUMBER
+
+
+STREET NUMBER
+STREET NAME
+APT. NO.
+
+
+CITY
+
+
+
+COUNTY
+
+
+
+STATE/PROVINCE
+
+
+
+ZIP CODE
+
+
+
+COUNTRY
+
+
+DISTRICT
+
+
+DIVISION
+
+
+BEAT
+
+
+LATITUDE
+                            deg    min   sec      deg   min   sec       deg    min   sec         deg   min   sec          deg   min   sec
+
+LONGITUDE
+                             deg   min   sec      deg   min   sec       deg    min   sec         deg   min   sec          deg   min   sec
+
+
+
+
+                                                                          13
+                                     SPECIFIC EVENT SITES
+ Listed below are specific event sites which may relate to four locations - 1) the victim's last known location prior to the offense,
+ 2) the initial contact location between the victim and the offender, 3) the murder and/or the assault location, and 4) the victim
+release and/or the victim or victim’s body recovery location. Describe each location by writing in the corresponding numbers of the
+specific sites (if necessary, use more than one site number to fully describe each location).
+
+62.     Victim’s Last Known Location           _____    _____    _____      _____     (If Other, describe)
+63.     Initial Contact Location               _____    _____    _____      _____     (If Other, describe)
+
+64.     Murder and/or Assault Location         _____    _____    _____      _____     (If Other, describe)
+
+        Victim Release and/or Recovery
+65.     Location                               _____    _____    _____      _____     (If Other, describe)
+
+  UNKNOWN                                         TRANSPORTATION                                  OUTDOOR LOCATIONS
+       0. Unknown                                      27. Victim’s Vehicle                            49. Alley
+                                                       28. Offender’s Vehicle                          50. Bridge/Overpass
+  LIVING QUARTERS                                      29. Aircraft/Airport                            51. Camping Area
+       1. Victim’s Residence                           30. Boat/Ship                                   52. Cave/Mine/Quarry
+       2. Offender’s Residence                         31. Bus/Bus Stop/Bus Station                    53. Cemetery
+       3. Dormitory                                    32. Subway/Subway Station                       54. Commercial Area
+       4. Multi-Family Dwelling (apt., etc.)           33. Taxi                                        55. Construction Area
+       5. Rest/Nursing Home                            34. Train/Railroad Property                     56. Desert
+       6. Single-Family Dwelling                       35. Truck/Truck Stop                            57. Driveway/Yard
+       7. Transient/Temporary Quarters                 36. Other Transportation                        58. Dump/Landfill
+       8. Other Living Quarters                                                                        59. Embankment
+                                                  PUBLIC AREAS / BUILDINGS                             60. Field/Orchard/Farm
+  BUSINESSES                                           37. Athletic Field/Arena                        61. Mountains/Hills
+       9. Victim’s Workplace                           38. Church                                      62. Parking Lot/Garage
+       10. Offender’s Workplace                        39. Circus/Fair/Carnival                        63. Playground/Park
+       11. Bank/ATM                                    40. Government Building                         64. Residential Area
+       12. Bar/Tavern/Nightclub                        41. Hospital/Medical Facility                   65. Rest Stop/Area
+       13. Casino                                      42. Military Installation                       66. Road-Gravel/Dirt
+       14. Convenience Store                           43. Office Building                             67. Road-Highway/Interstate
+       15. Daycare Facility                            44. Public Restroom                             68. Road-Paved/Public
+       16. Fast Food Restaurant                        45. School/College Campus                       69. Sidewalk
+       17. Gas Station                                 46. Shed/Outbuilding/Barn                       70. Trail/Jogging Path
+       18. Grocery Store/Market                        47. Vacant Building                             71. Vacant Lot
+       19. Hair/Nail/Tan Salon                         48. Other Public Area/Building                  72. Vice Area
+       20. Liquor Store                                                                                73. Wooded Area/Forest
+       21. Motel/Hotel                                                                                 74. Other Outdoor Location
+       22. Pawn Shop
+       23. Restaurant                                                                             WATER LOCATIONS
+       24. Shopping Mall/Center/Retail Store                                                           75. Beach/Shoreline/Riverbank
+       25. Video Store                                                                                 76. Canal/Inland Waterway
+       26. Other Business                                                                              77. Ditch/Culvert
+                                                                                                       78. Dock/Boat Ramp
+                                                                                                       79. Lake/Pond
+                                                                                                       80. Marsh/Swamp/Bayou
+                                                                                                       81. Ocean/Bay
+                                                                                                       82. River
+                                                                                                       83. Storm Drain/Sewer System
+                                                                                                       84. Stream/Creek
+                                                                                                       85. Swimming Pool
+                                                                                                       86. Other Water Location
+                                                                       14
+                         CRIME SCENE INFORMATION
+66.   Is there any indication that the offender was familiar with the following crime scene locations?
+
+
+                 LOCATION                                    YES (explain)                           NO           UNKNOWN
+
+       Victim’s Last Known
+       Initial Contact
+       Murder and/or Assault
+       Victim Release and/or Recovery
+
+67.   If any of the crime scenes were inside a building, indicate how the offender gained entry (check all that apply):
+
+               Forced Entry
+               Let In by Victim
+               Lived There/Let Self In
+               No Sign of Forced Entry
+               Public Access
+               Through Unsecured Door/Window
+               Other (describe)
+               Unknown
+
+68.   Did the offender record events during the crime (audio/video/photographs)?
+
+               Yes (describe)
+               No
+               Unknown
+
+69.   Was there writing or drawing at any of the crime scenes or on the victim’s body?
+
+               Yes (fill in the table below)                   No                               Unknown
+
+
+                                             DESCRIPTION OF                                         WRITING
+        LOCATION
+                                           WRITING OR DRAWING                                        TOOL
+
+
+
+
+70.   Is there any indication that a deliberate, unusual, or symbolic act or thing was performed at any of the crime scenes
+      (unique objects placed at scene, foreign substance on body, etc.)?
+
+               Yes (describe)
+               No
+               Unknown
+
+
+
+
+                                                                    15
+71a.   Were any of the crime scenes altered by the offender in any way or did the offender take other precautions to avoid
+       identification or apprehension?
+
+                Yes                              No (go to Item 72)                            Unknown
+
+71b.        If yes, indicate how (check all that apply and describe):
+
+                   Administered Drug to Victim
+                   Altered Lighting
+                   Burned Scene/Victim’s Body
+                   Cleaned Scene
+                   Cleaned Self
+                   Cleaned Victim
+                   Destroyed/Removed Evidence
+                   Disabled Phone/Security Device(s)
+                   Disabled Victim’s Vehicle
+                   Forced Victim to Bathe or Douche
+                   Gave False Name (specify)
+                   Increased or Decreased Temperature Setting
+                   Moved Victim - From Murder and/or Assault Area to Release and/or Recovery Area
+
+
+                   Planted Evidence
+                   Prepared Escape Route Prior to the Assault
+                   Ransacked Scene
+                   Staged Scene
+                   Told Victim Not to Look at Offender
+                   Told Victim Not to Report Incident to Police
+                   Used a Condom
+                   Used a Lookout
+                   Used a Police Scanner Radio
+                   Vandalized Scene
+                   Wore a Disguise/Mask
+                   Wore Gloves
+                   Other
+
+72.    The offender released the victim/disposed of the victim’s body in the following manner (check one):
+
+                 Openly Placed to Ensure Discovery
+                 Concealed, Hidden, or Placed to Prevent Discovery
+                 With an Apparent Lack of Concern as to Whether or Not the Victim Was Discovered
+                 Unknown
+
+
+
+
+                                                                      16
+73.   Was the victim’s body intentionally placed in an unnatural or unusual position ( posed or staged)?
+                Yes (describe)
+                No
+                Unknown
+
+74.   Victim Recovery (check all that apply):
+
+                 As Skeletal Remains
+                 Buried
+                 Covered
+                          Completely (describe)
+                          Partially (describe)
+                          Face Only (describe)
+                In a Bag (garbage, plastic, laundry, etc.)
+                 In a Bathtub
+                 In a Building ( residence, office, etc.)
+                 In a Container (suitcase, refrigerator, etc.)/Box/Dumpster
+                 In a Vehicle
+                 In Water
+                          Weighted Down (describe)
+                          Not Weighted Down
+                 Wrapped (describe)
+                 None of the Above
+
+75.   Is there any indication that the offender returned to the victim release/recovery site after the offense?
+
+                Yes (explain)
+                No
+                Unknown
+
+
+
+
+                                                                     17
+ 76.        At any time was the victim bound?
+
+                       Yes (fill in the table below)                   No                        Unknown
+
+                                                                                                BINDINGS               BINDINGS
+                                             PARTS OF THE BODY BOUND
+                                                                                               SELECTION              RECOVERY
+            ARTICLE
+                                     Hands,   Feet, Hands    Arms       Other     Unknown Brought   Found Unknown Left on   Left at   Taken
+             USED                    Wrists, Ankles, Bound   Bound    (describe)          to Scene at Scene       Victim     Scene    From
+            TO BIND                    or      or      to      to                            by       by                    (not on   Scene
+                                     Arms     Legs    Feet   Torso   ____________         Offender Offender                 victim)
+
+
+Chain
+
+Clothing (describe):
+
+Coathanger/Wire (non-electrical)
+
+Electrical/Phone Cord
+
+Flexcuffs/Plastic Ties
+
+Handcuffs
+
+Linens (describe):
+
+Rope/Cordage (describe):
+
+Tape (describe):
+
+Other (describe):
+
+Unknown
+
+
+ 77.        At any time was the victim bound to another object?
+
+                            Yes (describe)
+                            No
+                            Unknown
+
+ 78.        At any time was a gag placed in or on the victim's mouth or throat?
+
+                            Yes (describe)
+                            No
+                            Unknown
+
+ 79.        At any time was a blindfold/hood placed on or over the victim's eyes?
+
+                            Yes (describe)
+                            No
+                            Unknown
+
+
+
+
+                                                                            18
+          CLOTHING AND PROPERTY OF VICTIM
+80.    Clothing on Victim (post-assault):
+                     Fully Dressed
+                     Partially Dressed
+                              Nude from Waist Up or Breasts/Chest Exposed
+                              Nude from Waist Down or Genital Area Exposed
+                              Nude With Sock(s) and/or Shoe(s)
+                              Dressed Without Sock(s) and/or Shoe(s)
+                              Other (describe)
+                     Completely Nude
+                     Unknown
+81.    Was the victim redressed?
+                     Yes (describe)
+                     No                                       Unknown
+82.    Had any of the victim's clothing been intentionally ripped or cut by the offender?
+                     Yes, ripped (describe)
+                     Yes, cut (describe)
+                     No                                       Unknown
+83a.   Did the offender take items from the victim and/or any of the crime scenes?
+                     Yes                                      No (go to Item 84)                Unknown
+83b.   If yes, indicate what items were taken (check all that apply and describe, to include serial numbers, etc.):
+                        Backpack/Fannypack/Briefcase
+                        Camera/Camcorder
+                        Cellphone/Pager/PDA
+                        Checkbook/Checks
+                        Cigarettes/Case/Lighter
+                        Clothing
+                        Computer/Laptop
+                        Credit/Debit/ATM Card
+                        Driver's License/ID
+                        Drugs
+                        Electronic Equipment (stereo, digital music player etc.)
+                        Electronic Media (CD, VHS, etc.)
+                        Food/Drink
+                        Jewelry
+                        Keys/Keychain
+                        Money
+                        Personal Papers/Journal/Datebook
+                        Photograph
+                        Purse/Wallet
+                        Telephone/Answering Machine
+                        Vehicle (see Item 104 - do not describe here)
+                        Weapon
+                        Other
+
+
+                                                                   19
+          TYPES OF TRAUMA INFLICTED ON VICTIM
+84a.        Indicate the types (or attempted types) of trauma inflicted on the victim (check all that apply). Where appropriate,
+            indicate the number of wounds.
+                                          None                                               Unknown
+
+                                      TRAUMA                                            TRAUMA                    NUMBER
+                                       TYPE                                            ON VICTIM                 OF WOUNDS
+       Airway Occlusion
+
+       Asphyxiation
+       Blunt Force Injury(s)
+       EXTENT:        Minimal     Moderate     Excessive      Brutal    Unknown
+       Burns (fire)
+
+       Crushing Injury
+
+       Cutting or Incised Wound(s)
+
+       Drowning
+
+       Drug Injection/ Overdose
+
+       Explosive Trauma
+
+       Exposure
+       Gunshot Wound(s)
+       RANGE:      Distant      Intermediate   Close       Contact     Unknown
+       Hanging
+
+       Malnutrition/Dehydration
+
+       Poisoning
+
+       Smoke Inhalation
+
+       Smothering/Suffocation
+
+       Stab Wound(s)
+
+       Strangulation (ligature)
+
+       Strangulation (manual)
+
+       Strangulation (undetermined)
+
+       Other (specify):
+
+       Undetermined
+
+
+84b.        For deceased victims only – using the list of trauma types in Item 84a, indicate the medical examiner’s/coroner’s
+            officially listed primary cause of death, if known:
+
+
+
+
+                                                                                  20
+  85.    Major Trauma Locations (check all that apply):
+
+                        None                                                 Foot/Feet
+                        Abdomen                                              Genitalia
+                        Anus                                                 Groin
+                        Arm(s)                                               Hand(s)
+                        Back                                                 Head
+                        Breast(s)                                            Leg(s)
+                        Buttock(s)                                           Neck/Throat
+                        Chest                                                Shoulder(s)
+                        Ear(s)                                               Thigh(s)
+                        Eye(s)                                               Torso
+                        Face                                                 Other (specify)
+                        Finger(s)                                            Unknown
+
+  86a.   Were human bite marks identified on the victim’s body?
+
+
+                  Yes           Unable to determine if human bite mark         No (go to Item 87)            Unknown
+
+86b.       If yes or unable to determine, indicate the location(s) of the bite marks on the victim’s body:
+
+
+
+  87a.   Were body parts removed by the offender?
+               Yes (fill in the table below)            Unable to determine if removed by Offender (fill in table below)
+               No (go to Item 88)                       Unknown
+
+                                             NOT                 RECOVERED                     RECOVERED ELSEWHERE
+         BODY PART REMOVED
+                                          RECOVERED               AT SCENE                           (describe)
+
+
+
+
+  87b.    Dismemberment Method (check all that apply):
+                  Bitten
+                  Cut – Skilled
+                  Cut – Unskilled
+                  Disarticulated
+                  Hacked/Chopped
+                  Ripped
+                  Sawed
+                  Other (describe)
+                  Unknown
+
+
+
+
+                                                                    21
+88a.   Were there elements of unusual or additional assault/trauma/torture to victim?
+                Yes                                  No (go to Item 89)                 Unknown
+88b.    If yes, indicate what elements occurred (check all that apply and describe):
+               Beat Sexual Areas:
+                   With Hands/Fists
+                    With Object
+               Body Cavities or Genitalia Mutilated
+               Body Cavities or Wounds Explored/Probed
+               Body Set on Fire
+               Burns (cigarette, iron, branding etc.)
+               Cannibalism
+               Carving on Victim
+               Douche/Enema Given to Victim
+               Evisceration
+               Hair Cut/Shaved:
+                    Head
+                    Pubic
+                    Other
+               Hair Pulled
+               Hanged/Suspended
+               Kicked/Stomped
+               Patterned Injury
+               Pierced Body Parts
+               Pinched:
+                     With Hands
+                     With Device
+                Postmortem Assault:
+                     Sexual
+                     Other
+                Pulled Body Parts
+                Puncture/Torture Wounds
+                Shocked:
+                     Electrical
+                     Stun Gun/Taser
+                Skinned
+                Slapped/Spanked (with hands)
+                Tickled
+                Vampirism
+                Vehicular Assault:
+                     Dragged By Vehicle
+                     Pushed/Shoved/Thrown From Vehicle
+                     Run Over By Vehicle
+                Victim Defecated/Urinated Upon
+                Whipped/Paddled (with object)
+                Other
+                                                                 22
+                                    WEAPON INFORMATION
+89a.        Was a weapon used, displayed, or threatened during the commission of this crime?
+
+
+                     Yes (fill in the table below)                            No (go toItem 90)                Unknown
+
+                                                         WEAPON SELECTION                           WEAPON RECOVERY
+                                                      Brought       Found                                           Recovered
+               WEAPON TYPE                           to Scene      At Scene                     Not    Recovered
+                                                                                   Unknown                          Elsewhere
+                                                        by            by                     Recovered at Scene
+                                                                                                                    (describe)
+                                                      Offender     Offender
+Asphyxial Device (describe):
+
+Bludgeon/Club (describe):
+
+Drug (describe):
+
+Explosive Device
+
+Fire/Accelerant (describe):
+
+
+Firearm (see Item 89b)
+
+
+Hands or Feet
+
+Ligature (describe):
+
+Poison (describe):
+
+Stabbing/Cutting Weapon (describe):
+
+Vehicle (see item 104)
+
+Other (describe):
+
+
+Unknown
+
+
+ 89b        Firearm/Projectile Characteristics
+
+
+                                                                 CARTRIDGE,                              #LANDS/GROOVES
+FIREARM TYPE                      FIREARM MAKE                    CALIBER,          PELLET SIZE                 &
+(handgun, rifle, shotgun, etc.)                                     OR                                  DIRECTION OF TWIST
+                                                                   GAUGE
+
+
+
+
+                                                                              23
+                                          SEXUAL ACTIVITY
+90a.    Is there an indication of sexual activity or attempted sexual activity with the victim?
+                     Yes                                No (go to Item 104)                        Unknown
+90b.    Type of sexual activity or attempt (check all that apply):
+
+                                                        ORAL SEX: OFFENDER PERFORMED ORAL SEX ON VICTIM
+                     Unknown
+                                                              (M)      Anus
+                                                               (N)     Penis
+        ANAL PENETRATION                                       (O)     Vagina
+          (A)       Penile
+          (B)       Digital                             ORAL SEX: VICTIM PERFORMED ORAL SEX ON OFFENDER
+          (C)       Hand/Fist                                 (P)      Anus
+          (D)       Unknown                                   (Q)      Penis
+                                                              (R)      Vagina
+       VAGINAL PENETRATION
+          (E)       Penile                              OTHER SEXUAL ACTS
+          (F)       Digital                                    (S)     Ejaculated Upon Victim (see Item 90e)
+          (G)       Hand/Fist                                  (T)     Fondled/Grabbed/Hugged
+          (H)       Unknown                                    (U)     Forced Victim to Swallow Semen
+                                                               (V)     Inserted a Foreign Object (other than a body part) (see Item 90d)
+        MASTURBATION                                          (W)      Kissed
+           (I)      Offender Masturbated Victim                (X)     Licked
+           (J)      Offender Masturbated Self                  (Y)     Rubbed Genitalia Against Victim
+          (K)       Victim Masturbated Offender                (Z)     Simulated Intercourse
+          (L)       Victim Masturbated Self                  (AA)      Sucked Breasts
+                                                             (AB)      Other (describe)
+
+90c.    List the sequence of sexual acts (or attempts) from the initial contact to the end of the assault by writing in the
+        corresponding letters of the specific acts listed in Item 90b. Repeat use of letters / acts as necessary
+
+
+         1st          2nd          3rd            4th           5th           6th         7th            8th           9th           10th
+
+
+         11th         12th         13th           14th          15th          16th        17th           18th          19th          20th
+
+90d.    If there was an indication of foreign object insertion, identify the body orifice, the foreign object, and whether or not
+        the object was still in the victim’s body when found.
+
+                                                                                             NOT IN BODY                 IN BODY
+                BODY ORIFICE                            FOREIGN OBJECT
+                                                                                             WHEN FOUND                 WHEN FOUND
+       Anus
+       Mouth
+       Vagina
+       Other (specify):
+
+90e.    Semen Locations (check all that apply):
+
+                   None                           On Victim’s Body (describe location)
+                   In Victim's Anus               On Victim’s Clothing (describe location)
+                   In Victim's Mouth              Elsewhere at Scene (describe location)
+                   In Victim's Vagina             Other (describe location)
+                                                  Unknown
+
+
+                                                                        24
+                  OFFENDER’S SEXUAL INTERACTION
+NOTE: If there are multiple offenders/suspects, submit only one complete ViCAP Report per victim; photocopy and attach additional
+     offender/suspect pages as needed (Items 34-56, plus 91-103 if there was sexual activity).
+
+91a.        Did the offender possess sex-related paraphernalia/devices?
+                      Yes                         No (go to Item 92)                           Unknown
+91b.              If yes, indicate what items (check all that apply and describe):
+
+                               Belts/Leathers
+                               Condoms/Contraceptive Devices
+                               Handcuffs
+                               Lubricants/Lotions
+                               Masks/Costumes/Clothing
+                               Rape Kit/Crime Kit
+                               Rubber Dolls/Vagina
+                               Sexual Bondage Materials
+                               Sexual Devices (dildos, vibrators, etc.)
+                               Torture Devices
+                               Other (specify)
+
+92.         Did the offender possess sex-related collections (erotica, pornography, visually arousing material, etc.)?
+
+                      Yes (fill in the table below)                    No                              Unknown
+
+      MEDIUM                    DESCRIPTION                        AGE           GENDER               TYPE                 SOURCE
+         Text
+        Image                                                                                  Sexual-Non Violent
+                                                                  Adult           Male                                    Commercial
+        Audio                                                                                    Sexual-Violent
+                                                                  Child          Female                                   Homemade
+        Video                                                                                     Non-Sexual
+        Other
+      Ex: Image      Nude photos, sexually explicit poses          Child          Male         Sexual-Non Violent          Homemade
+
+
+
+
+93.         What are the offender's sexual practices and preferences (check all that apply):
+                      Bestiality                                                  Masochism
+                      Bisexuality                                                 Necrophilia
+                      Bondage Practitioner                                        Promiscuity
+                      Child Molester/Pedophile                                    Sadism
+                      Exhibitionist                                               Transsexualism
+                      Group Sex Practitioner                                      Transvestitism
+                      Heterosexuality                                             Voyeurism
+                      Homosexuality                                               Other (describe)
+                      Incest                                                      Unknown
+
+                                                                            25
+94.        Indicate the offender’s reactions to the types of *resistance used by the victim(s):
+                * Victim Resistance: Any action or inaction on the part of the victim which precludes or delays the offender’s attack.
+
+
+             VICTIM                                                                                                       OFFENDER
+            RESISTANCE                                                                                                     REACTION
+                                                      Ex: C                       Ex: 5 – Level 3
+
+      (A) - None: followed the                                                                                 (1) - Fled
+            instructions or demands
+            given by the offender                                                                              (2) - Ceased the Demand (but may
+      (B) - Passive: did not resist                                                                                  have moved on to another
+            physically or verbally                                                                                   demand or phase of the attack)
+            but also did not comply
+            with the offender’s                                                                                (3) - Compromised or Negotiated:
+            demands                                                                                                  suggested or allowed the victim
+                                                                                                                     to suggest alternative acts
+      (C) - Physical: struggled,
+            fought, or attempted to                                                                            (4) - Used Threat: verbal or physical
+             escape (kicked, hit,
+            scratched, ran, etc.)                                                                              (5) - Used Force (indicate the degree
+      (D) - Verbal: screamed,                                                                                       of force using levels in item 95)
+             pleaded, argued,
+             attempted to reason or                                                                            (6) - Escalated Force
+             negotiate with the
+             offender                                                                                          (7) - Ignored
+      (E) - Other (describe)
+      (F) - Unknown                                                                                            (8) - Other (describe)
+
+
+
+
+95.        Indicate the level of force used by the offender at each of the following stages of this offense:
+
+
+                 STAGE OF OFFENSE                                           (0–5)                             LEVEL OF FORCE
+
+
+      Immediately Upon Contact With Victim                                                         (0) - No Force
+
+                                                                                                   (1) - Minimal Force: Offender uses little force;
+      After Victim Contact, Prior to Assault                                                       mild slapping may occur; force is used more to
+                                                                                                   intimidate than to punish or injure
+      Only Upon Passive Resistance From Victim                                                     (2) - Moderate Force: Offender repeatedly
+      (if applicable)                                                                              slaps or hits the victim in a painful manner, even
+                                                                                                   in the absence of resistance
+      Only Upon Physical Resistance From Victim
+      (if applicable)                                                                              (3) - Excessive Force: Offender beats and/or
+                                                                                                   kicks the victim, causing bruising and lacerations
+      Only Upon Verbal Resistance From Victim                                                      to the victim’s body
+      (if applicable)
+                                                                                                   (4) - Brutal Force: Offender subjects the
+      During Assault                                                                               victim to sadistic torture and intentionally inflicts
+                                                                                                   physical and emotion pain
+
+      After Assault, Prior to Offender Leaving                                                     (5) - Unknown
+
+
+      As Offender Was Leaving
+
+
+
+
+                                                                                    26
+96.          Did the offender experience a sexual dysfunction?
+
+                        Yes (fill in the table below - indicate the dysfunction and the action that was taken to overcome it )
+                        No                                           Unknown
+
+
+
+            DYSFUNCTION                                    Ex: A                         Ex: 5                                ACTION
+
+      (A) - Unable to Obtain Erection                                                                       (1) - Nothing
+                                                                                                            (2) - Forced Victim to Fondle/Masturbate
+      (B) - Unable to Maintain Erection                                                                           the Offender
+                                                                                                            (3) - Forced Victim to Meet a Specific
+      (C) - Premature Ejaculation                                                                                 *Condition (specify)
+                                                                                                            (4) - Forced Victim to Perform Oral Sex
+                                                                                                            (5) - Increased Violence Toward Victim
+      (D) - Retarded Ejaculation
+                                                                                                            (6) - Masturbated Self
+                                                                                                            (7) - Other (describe)
+      (E) - Other (describe)
+
+
+            •   Conditional Sexual Dysfunction: The offender forces the victim to meet a specific condition in order to obtain or maintain an erection or to
+                ejaculate. The condition is likely to be very specific and may be difficult to detect. The offender may be very specific and instructive to the victim in
+                order to achieve the condition ( forcing the victim to say “You are a great lover”) or the offender may simply control and manipulate the victim to
+                achieve the condition (choking the victim during intercourse).
+
+97.
+             Was there offender verbal activity?
+                  Yes (check all that apply):                                                    No (go to Item 99)
+
+                        Offender Said Nothing
+
+                        Apologetic (“I'm sorry this had to happen to you.”)
+
+                        Commanding (“Remove your blouse, now!”)
+
+                        Complimentary (“You are very pretty.”)
+
+                        Concern (“Are you cold?”)
+
+                        Derogatory (“You are so stupid.”)
+
+                        Ego Satisfying (“Tell me I'm better than your boyfriend.”)
+
+                        Inquisitive (offender asked victim questions)
+
+                        Knowledgeable (“Your two children are upstairs and your husband isn’t home.”)
+
+                        Negotiating (“If you stop struggling, I’ll loosen the bindings.”)
+
+                        Personal (offender talked about himself/herself)
+
+                        Profane (continued use of profane speech)
+
+                        Reassuring (“I’m not going to hurt you, just do what I say.”)
+
+                        Self-demeaning (“You'd never go out with someone like me.”)
+
+                        Threatening (“I'll cut you if you don't do as I say.”)
+
+                        Other (specify)
+
+                        Unknown
+
+                                                                                        27
+98.   If applicable, indicate what the offender said to the victim(s), in chronological order. Use the offender’s exact
+      words/phrases where possible and include anything the offender directed the victim(s) to say or do. Attach
+      additional pages if necessary.
+
+
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+       _________________________________________________________________________________________________
+
+
+                                                                  28
+99.    Did it appear that the offender was operating from a *ritual/mental script or fantasy?
+
+             * Ritual/Mental Script: Some offenders live out their fantasies during the course of their assault and follow a certain ritual or mental script.
+              For example, there may be a specific set of conditions that must be met before the offender chooses a victim, or the offender may have a
+              certain sequence in which the offense must occur, or the offender may require the victim to say specific words or perform specific acts or
+              movements. While the M.O. may change significantly with time as the offender becomes more effective or efficient in the manner in which
+              he/she commits assaults, certain aspects of the mental script seldom change, remaining constant over time.
+
+
+                 Yes (explain)          ___________________________________________________________________________
+                 No
+                 Unknown
+
+100.   Did the offender display any obvious *fetishes?
+              * Fetish: Sexual interest in some artificial object or non-sexual part of the body.
+
+                 Yes (describe)         ___________________________________________________________________________
+                 No
+                 Unknown
+
+101.   Did the offender use special props, such as an item supplied by, or introduced into, the offense by the offender as part of
+       a fantasy (red negligee, handcuffs, costume)?
+
+                 Yes (describe)         ___________________________________________________________________________
+                 No
+                 Unknown
+
+102.   Who disrobed whom? (check all that apply):
+
+                 Victim’s Clothing Not Removed
+                 Offender’s Clothing Not Removed
+                 Victim Already Nude
+                 Offender Already Nude
+                 Victim Disrobed Self
+                 Victim Disrobed by Offender
+                 Offender Disrobed Self
+                 Offender Disrobed by Victim
+                 Victim’s Clothing Moved Up/Down/Aside
+                 Offender’s Clothing Moved Up/Down/Aside
+                 Other (describe) ___________________________________________________________________________
+                 Unknown
+
+103.   How did the victim/offender contact end?
+
+                 Escape (offender lost control of victim)
+                 Inadvertent Intervention by Third Party
+                 Offender Left Scene
+                 Release (offender intentionally gave up control of victim)
+                 Rescue/Intervention
+                 Other (describe) ___________________________________________________________________________
+                 Unknown
+
+
+
+
+                                                                                 29
+                                     VEHICLE INFORMATION
+NOTE: If the offender owns or has access to other vehicles, which may have been used in similar crimes, attach additional vehicle pages
+(Item 104) for each vehicle.
+104a.    Was a vehicle known or suspected to have been used in this incident?
+                     Yes                   No (go to Item 105)                                            Unknown
+104b.     What is the ownership status of the vehicle? (check all that apply):
+                      Owned/Under Control of Victim
+                      Owned/Under Control of Offender
+                      Ownership Status Unknown
+                      Rented/Loaned
+                      Stolen . . . . . . . . . . . . . . . . . . . . . . . .   Date ________ / ________ / ________
+                                                                                     month      day         year
+                         Street Address
+
+                         City                                                                         County
+                         State/Province                                            Zip                                    Country
+                         District                                              Division                                   Beat
+
+                         Latitude:            Degrees                          Minutes                 Seconds
+                         Longitude:           Degrees                          Minutes                 Seconds
+
+                          Not Recovered
+                          Recovered . . . . . . . . . . . . . . . . . .        Date ________ / ________ / ________
+                                                                                     month      day         year
+                         Street Address
+                         City                                                                         County
+                         State/Province                                            Zip                                    Country
+
+                         District                                              Division                                   Beat
+                         Latitude:            Degrees                          Minutes                Seconds
+                         Longitude:           Degrees                          Minutes                Seconds
+
+104c.    License Number_______________                     104d.        License State/Province__________              104e.   License Country__________
+104f.    Vehicle Year                                    (or approximate range                                   to                      )
+
+104g.    Vehicle Make                                                                     104h.    Vehicle Model
+104i.    Body Style (check one):
+                      Bike/Moped                                                 Station Wagon
+                      Motorcycle                                                 Tractor-Trailer
+                      Passenger Car                                              Van
+                      Pick-Up Truck                                              Other (specify)
+                      RV/Motor Home                                              Unknown
+                      Sport Utility
+
+104j.    Vehicle Color(s)
+
+104k.    Distinctive features of vehicle, if any (describe)
+
+
+                                                                                          30
+                   ADDITIONAL CASE INFORMATION
+105.      Indicate all forensic/physical evidence items pertaining to this case that may be suitable for comparison:
+
+               DNA from Offender:             Available         Analyzed       Submitted to CODIS:         Regional    National
+
+               DNA from Victim:               Available         Analyzed       Submitted to CODIS:         Regional    National
+
+               Latent Prints:                 Available         Analyzed       Submitted to AFIS:          Regional    National
+
+               Offender’s Prints:             Available         Analyzed       Submitted to AFIS:          Regional    National
+
+               Victim’s Prints:               Available         Analyzed       Submitted to AFIS:          Regional    National
+
+               Projectiles/Casings:           Available         Analyzed           Submitted to NIBIN/IBIS (ATF)
+
+               Other Evidence ( hairs, fibers, tire tracks, shoeprints, fingernail scrapings, etc.)
+
+
+
+
+106.      Is there a statement attached?
+
+                 Offender:            Yes               No
+                 Victim:              Yes               No
+
+107.      Is there a photo, composite, or facial reconstruction attached?
+
+                 Offender:            Yes               No
+                 Victim:              Yes               No
+
+108.      Are you aware of any other similar cases, or cases in which the offender may have been involved?
+
+                      Yes (provide details below). Attach additional sheets if necessary.             No
+
+           CASE
+                                            CASE 1                             CASE 2                            CASE 3
+       INFORMATION
+Agency Name
+State/Province, Country
+Case Number
+Investigator
+Telephone Number
+Victim Name
+Offense Type
+ViCAP Number
+
+
+
+
+                                                                        31
+       NARRATIVE & HOLD BACK INFORMATION
+109.    Give a brief but comprehensive Narrative Summary of this case so the reader will have a clear understanding of the
+        facts, unusual circumstances and events based upon your investigation. Include any details you believe are important
+        for case comparison purposes – especially any that pertain to M.O. or signature aspects of the crime. Also, provide
+        details if the offender has been suspected of, implicated in, or has admitted to other similar crimes of violence.
+        Attach additional sheets if necessary.
+
+
+
+
+110.    List Hold Back information that you do not want discussed or disseminated outside FBI-ViCAP but which may assist in
+        the analysis of your case.
+       NOTE: If you enter data in the Hold Back question, your entire case will automatically be withheld from national
+       viewing.
+
+
+
+
+                                                                   32
+                                            ADDENDUM
+                    Please enter any other important information relevant to this crime.
+                          Photocopy additional pages for each category as needed.
+
+
+THE FOLLOWING INFORMATION RELATES TO:
+
+    Victim #                                       Crime Scene
+    Offender/Suspect #                             Other (specify)
+
+CATEGORY
+
+    Acquaintance                              Person of Interest
+    Associate                                 Relative (specify):
+    Boyfriend/Girlfriend                      Roommate
+    Coroner                                   Specialist (Odontologist, Doctor) (specify):
+    Co-Worker                                 Spouse
+    Employee                                  Tips Caller
+    Employer                                  Witness
+    Informant                                 Other (specify):
+    Neighbor
+
+NAME
+
+Last :                             First:                          Middle:              Suffix:
+Nickname/Street Name:
+Business/Agency Name (if applicable):
+
+Street #:                  Street Name:
+City:                                                    County:
+State/Province:                             Zip:                         Country:
+District:                                   Division:                    Beat:
+Latitude: Degrees      Minutes     Seconds         Longitude: Degrees        Minutes   Seconds
+
+E-Mail Address:                                    Telephone Number/Extension:
+
+
+
+                                                     A
+REMARKS
+
+
+
+
+DATE (mm/dd/yyyy)       TIME (00:00:00)
+
+
+
+
+                    B
+                                       ViCAP Number
+-------- FOR VICAP USE ONLY --------
+
+
+
+
+                                       FBI Number
+                                       ViCap Assignment   IC
+                                                          SSA
+                                                          CA
+
+
+
+
+                                                                       C
+                                       Entered By               Date
+                                       Proofed By               Date
+

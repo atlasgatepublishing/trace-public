@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot)
+Source: WCIA, Cold case of murder reopened
+URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/
+Capture date: December 9, 2026
+Method: browser text fetch, page crawled 2026-12-10 02:34 UTC per fetch tool
+Published on page: 2016-06-29T17:43:54-05:00; Updated: 2016-06-30T17:17:02-05:00
+
+SANGAMON COUNTY. Authorities are investigating a cold case of murder. It happened July 25, 2013, about 9:40 pm, on [street address withheld], in Rochester.
+70-year old Norma Lipskis was found dead on her bathroom floor. Her cause of death was determined to be from head injuries sustained from blunt force trauma. Authorities were never able to determine what weapon was used in the murder.
+Anyone with information is asked to call Crime Stoppers. It is offering a $5,000 reward for information. You can remain anonymous.
+(217) 788-8427
+Text: Tip672 + info to CRIMES (274637)
+
+Note on content: no canvass, no neighbor, and no interview material appears in this text.

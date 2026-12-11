@@ -1,0 +1,12 @@
+TEXT CAPTURE (not a screenshot)
+Source: Sangamon County, Freedom of Information Act officers list (State's Attorney FOIA page carrying the county list)
+Source URL: https://sangamonil.gov/departments/s-z/state-s-attorney/freedom-of-information-act
+Captured: December 9, 2026
+Method: browser text fetch. Entries the lane relies on are saved below.
+
+Coroner: Marissa Lesko, 903 E. Capitol Ave, Springfield, IL 62701, 217/753-6610, marissa.lesko@sangamonil.gov
+ETSD: Chris Mueller, 2000 Shale Road, Springfield, IL 62703, 217/753-6664, chris.mueller@sangamonil.gov
+Sheriff: Terry Motley, #1 Sheriff's Plaza, Springfield, IL 62701, 217/753-6385 (the list entry for the Sheriff as printed on this page; Lane Y does not rely on this entry for any finding, it is recorded only because the list was the source checked for the Coroner and ETSD entries).
+County Clerk: Stacey Kern, 200 S. 9th Street, Springfield, IL 62701, 217/535-3235, stacey.kern@sangamonil.gov
+
+Finding supported: the Coroner FOIA officer verification in Section 3 (Marissa Lesko) and the ETSD FOIA officer verification in Section 5B (Chris Mueller).

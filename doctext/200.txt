@@ -1,0 +1,155 @@
+CAPTURE HEADER
+Source: Lighthouse Family Restaurant, Restaurantji listing
+Source URL: https://www.restaurantji.com/il/rochester/lighthouse-family-restaurant-/
+Capture date: December 9, 2026
+Capture method: Direct download of the page HTML, saved as itself beside this text extraction (03-lighthouse-restaurantji.html). This text file is the readable extraction of that download.
+
+EXTRACTED PAGE TEXT
+Lighthouse Family Restaurant, Rochester - Menu, Reviews (171), Photos (71) - Restaurantji
+is this page's LCP candidate. -->
+-->
+Find
+{{ group }}
+{{ item.name }} {{ item.address }}
+{{ item.name }}
+Near
+{{ item.properties.formatted }}
+SEARCH
+-->
+IL
+/
+Rochester
+/
+American
+/
+Lighthouse Family Restaurant
+Lighthouse Family Restaurant
+$ •
+American
+Hours today ·
+201 South Walnut Street Ste 100, Rochester
+(217) 498-2000
+Menu
+Overview
+Menu
+Photos
+Reviews
+Hours
+Location
+About Lighthouse Family Restaurant
+Lighthouse Family Restaurant is a popular destination for both breakfast and dinner. Despite the bustling atmosphere, they manage to serve food promptly. Their homemade ranch and cheese sauce are standout highlights. The cozy and welcoming ambiance, along with the friendly staff and generous portions, create an overall fulfilling and enjoyable experience. Customers praise the quintessential diner experience, with a friendly waitress who offers recommendations. The food is described as great, with good prices and no complaints. One customer, who banks across the street, was impressed by the tender and juicy prime rib, as well as the expert cooking and immediate, friendly service. Additionally, the restaurant is praised for being better than most small-town cafes, with prices below expectations and food and service above expectations. The fresh-baked cinnamon rolls and pecan rolls are highlighted, and the light and airy atmosphere encourages friends to gather for coffee, breakfast, or lunch. The whole experience is described as excellent, with food and dessert being very good. The employees are very courteous and attentive, and the atmosphere is very nice. The restaurant is conveniently located off Rt 29 with ample parking in the lot. Visitors are immediately greeted at the door and made to feel welcome. The food is excellent, with lasagna highlighted as the best in Central Illinois. Generous portions include large walleye fillets, making it highly recommended for those eager to return.
+-->
+Menu
+Add a Menu
+Customers' Favorites
+Ham Colt Shoe with Homestyle Potatoes and Cheese Sauce
+Breakfast Ponyshoe with Sausage and Home Fries
+Pork Tenderloin Sandwich
+Breaded Pork Tenderloin
+Coconut Cream Pie
+Apple Dumpling
+Grilled Cheese
+Sausage Gravy
+Cinnamon Roll
+Onion Rings
++7 more
+Show less
+Photos
+Add a Photo
+View All Photos
+View all photos -->
+Recent Reviews
+4.7
+171 ratings
+5
+79%
+4
+12%
+3
+2%
+1
+7%
+Food
+4.7
+Atmosphere
+4.5
+Service
+4.7
+Share your opinion about Lighthouse Family Restaurant
+Write a review
+great food & friendly staff, homemade pies
+Breakfast was delicious today. Actually I can say I've never had a bad meal yet. We eat here a few times a week, the staff is always great to us too.
+We LOVE coming here - greeted with smiles and friendly service every time! Even when staff faces the big Sunday morning crowd, they go out of their way to make sure each table feels taken care of. No “just a number” feeling here - this restaurant is family! 💕
+Read All Reviews(171)
+Hours
+Monday
+7AM - 2PM
+Tuesday
+7AM - 2PM
+Wednesday
+7AM - 2PM
+Thursday
+4 - 7PM 7AM - 2PM
+Friday
+7AM - 2PM 4 - 7PM
+Saturday
+7AM - 2PM 4 - 7PM
+Sunday
+7AM - 2PM
+People in Rochester Also Viewed
+Steak 'n Shake
+Hamburger, Burgers, Fast Food
+IHOP
+Breakfast, American, Burgers
+Applebee's Grill + Bar
+American, Sports Bar, Burgers
+Restaurants in Rochester, IL
+-->
+Location & Contact
+201 South Walnut Street Ste 100, Rochester, IL 62563
+(217) 498-2000
+Suggest an Edit
+✕
+Get more info in our app
+Download the app for free
+Open
+More Info
+private dining room  vegetarian options  kids' menu
+Nearby Restaurants
+Razzos Family Pizzeria
+Pizza, Italian, Vegetarian
+Subway
+Sandwich Shop, Fast Food
+Mama Lee's Sandbar
+Bar & Grill, Bar
+McAlister's Deli
+Sandwich Shop, Salad
+Steak 'n Shake
+Hamburger, Burgers, Fast Food
+You May Also Like
+A Guide to the Best Pizzerias in Chicago
+Wing Snob to Open 100 New Locations by 2025
+Discover These Exciting New Restaurants in Chicago
+Christmas "Home Alone" Locations You Can Visit This Holiday Season
+Celebrate the New Year at Chicago's Best Restaurants
+Updated on: Nov 15, 2026
+Cookies help us to deliver our services, provide you with a personalised experience on our websites.
+Decline
+Accept
+Company
+About
+Contact
+Blog
+Privacy Policy
+For Businesses
+For Restaurants
+Book a Demo
+Pricing
+Add Business
+Follow us
+Get the app
+© 2026 Restaurantji. All rights reserved.
+✖
+Get more info in our app
+Download app for free
+Open

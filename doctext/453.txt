@@ -1,0 +1,7 @@
+TEXT CAPTURE (not a screenshot), SEARCH INDEXED TEXT
+Source: PropertyReach street data, as surfaced in search for a Springfield, IL page carrying the 6 [street address withheld] Rd record
+URL of the page carrying the record in search: https://www.propertyreach.com/il/springfield/3612-birkdale-dr/59257439
+Capture date: December 9, 2026
+Method note: PropertyReach has no standalone public page for 6 [street address withheld] Rd that a text fetch in this round opened. The record below is the search indexed text read on the capture date, which is the same route the lane itself used (search text read).
+
+Record as indexed: OFF-MARKET, $218,000 Est. Value, 6 [street address withheld] Rd, Rochester, IL 62563, 3 bed, 2 bath, Built in 1960, 1,346 sqft, 12,459 lot sqft, Ownership Type, Individual, Estimated Equity, $218,000, Property Type, Single Family, Last Sale Date, 6/22/2021, Subdivision, Oak Hills Sub, APN, 23-20.0-129-004, High Equity, Cash Buyer.

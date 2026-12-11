@@ -1,0 +1,13 @@
+TEXT CAPTURE (not a screenshot), SEARCH INDEXED TEXT
+Sources: two contemporaneous form citations of the former Illinois State Police registry address, isp.state.il.us/sor/
+Capture date: December 9, 2026
+
+1. University of Illinois Chicago Law School, Registered Sex Offender Information
+URL: http://law.uic.edu/student-support/security/sex-offenders/
+Search indexed text: the Law School's Campus Safety and Security Department provides a link to the Illinois State Police database of all registered sex offenders in Illinois. In the State of Illinois, convicted sex offenders must register with the Sex Offender Database maintained by the Illinois State Police. The Sex Offender Database is available via Internet at www.isp.state.il.us/sor/. Once there, you can search by city, county, or zip code.
+
+2. InsidePrison, Rochester, IL profile (full capture in file 18)
+URL: https://www.insideprison.com/city_crime_statistics.php?cityCaseR=Rochester&stateNorm=IL&zipC=62563&stateID=
+Text fetched: To search the official state sex offender registry for Illinois see http://www.isp.state.il.us/sor/
+
+The McHenry County Child Advocacy Center page cited in the lane for the same address was not located by URL in this capture round and is recorded in the evidence index as not captured. Its substance is the same citation, and the two captures above carry the point.

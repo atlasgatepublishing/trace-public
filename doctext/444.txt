@@ -1,0 +1,16 @@
+TEXT CAPTURE (not a screenshot)
+Source: Homefacts, Rochester, IL Registered Sex Offenders in Sangamon County
+URL: https://www.homefacts.com/offenders/Illinois/Sangamon-County/Rochester.html
+Capture date: December 9, 2026
+Method: browser text fetch. Fetch tool note: page crawled 259 days ago (2026-03-26 02:08 UTC). The page itself carries no date for its snapshot.
+
+2 Registered Sex Offenders found in Rochester, IL
+Derek W Dumonceaux, 4937 Whispering Ln, Rochester, IL 62563
+Nathan H Maltby, 18 Mishawaka Dr, Rochester, IL 62563
+Viewing 1 to 2 out of 2 results
+Our database shows there are 2 registered Sex Offenders in Rochester, IL, a ratio of 5.39 Sex Offenders per 10,000 residents.
+Disclaimer on the page: No representation is made that the person listed here is currently on the state's offenders registry. All names presented here were gathered at a past date. Some persons listed might no longer be registered offenders and others might have been added. Some addresses or other data might no longer be current.
+
+Related detail pages found in search on the capture date, not separately fetched:
+Nathan H Maltby detail: https://www.homefacts.com/offender-detail/ILX18A7813/Nathan-H-Maltby.html (search text gives last known address 18 Mishawaka Dr, Rochester, IL 62563, and a birth date of June 8, 1996)
+Derek W Dumonceaux detail: https://www.homefacts.com/offender-detail/ILX20A3689/Derek-W-Dumonceaux.html (search text gives last known address 4937 Whispering Ln, Rochester, IL 62563)
