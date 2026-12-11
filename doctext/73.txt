@@ -1,0 +1,119 @@
+# Lane B: Lt. Andrew J. Henton, The Full Record
+
+Atlas Gate Publishing investigation, ordered December 9, 2026 by Terry.
+Lane B only: biography and paper. Run December 9, 2026 (CST).
+Method: public web search and page reads only, plus the existing Atlas Gate files named in the assignment. No one was contacted. Nothing was sent. No FOIA was filed by this lane.
+
+Standing caution, carried through every section: this lane does not state or imply that Andrew J. Henton is connected to the death of Norma Lipskis. The reader tip asked a timeline question. This lane answers only what the paper shows about Henton's age, employers, and dates, and what it does not show.
+
+Label key, applied to every item:
+- Documented: read directly in a primary or official record, or in the named source itself.
+- Reported: stated by a named news outlet or a secondary database, not read in the underlying record by this lane.
+- Alleged in a source: claimed by a tipster, a private aggregator, a people search site, or a social post. A lead, not a finding.
+- Not found: searched in the sources named, and not returned. A scoped negative, never proof that no record exists anywhere.
+
+## Bottom line for Lane D
+
+1. Age: Henton was reported as age 36 in November 2026. No date of birth was found in any public source searched. Age 36 on November 24, 2026 places his birth between November 25, 1989 and November 24, 1990.
+2. The Lipskis date is established in public sources: Norma Lipskis was found dead on Thursday, July 25, 2013, at about 9:38 p.m., at [street address withheld], Rochester, Illinois. Rochester Police responded first. The Sangamon County Sheriff's Office was asked to assist on July 29, 2013, and the death was ruled a homicide (blunt force head injuries). Sources: Crime Stoppers of Sangamon and Menard Counties cold case page (cashfortips.us), WCIA cold case coverage. Label: documented in those public sources.
+3. The arithmetic, stated plainly: on July 25, 2013, Henton was 22 or 23 years old. His own training company's biography says his law enforcement career began in 2013, the same calendar year, with no month given. So the tip's timeline question cannot be closed on age alone, and it cannot be opened on age alone either. He was a young adult at the very start of a law enforcement career in that year, nothing more is shown.
+4. Rochester employment is real, but the documented years are later than the murder: Village of Rochester payroll records, as republished by GovSalaries from public records, list Andrew Henton J as a Village of Rochester employee in 2015 and 2016, with reported pay of $42,728 in 2015. No record found in this lane places him on the Rochester payroll, or on any payroll, in 2013 or 2014, and no record found places him at the Rochester Police Department on July 25, 2013 specifically.
+5. Sangamon County Sheriff's Office: the Sheriff's own 2017 Annual Report lists Andrew Henton under New Employees 2016, Patrol. GovSalaries shows Sangamon County employment from 2016 through 2024. By the 2017 hearing in Illinois Labor Relations Board case S-CA-16-133 he testified as Deputy Andrew Henton, a Tactical Response Unit member. He is now a Lieutenant, Patrol Division, and Commander of the Tactical Response Unit (Spearpoint Tactics biography, read directly).
+6. The September 2026 crash case: no case number was found in any public source. Charge, plea, judge, and the January 11, 2027 pretrial are documented in news coverage. No coverage dated after November 24, 2026 was found.
+7. The 2024 failure to reduce speed citation: still one attributed line in the State Journal-Register, October 1, 2026. No court, county, case number, or disposition was found in this lane either, after a dedicated hunt. It remains open, and the only complete route is the Sangamon Circuit Clerk.
+8. Rochester connection, beyond employment: people search aggregators list an Andrew J. Henton with a current Rochester, Illinois residence and a prior Mechanicsburg, Illinois mailing address for 2019 to 2023. Label: alleged in a source (private aggregators, unverified). No property ownership was verified in official county records by this lane; the county parcel and tax portals are interactive and are listed under Blocked Routes. A different Henton, Matthew (Matt) Henton, is a Rochester Police officer and later sergeant in village board minutes from 2016 through 2024. He is not Andrew, and the two must never be merged.
+
+## 1. Age and career arithmetic
+
+- Reported: age 36, Illinois Times, November 24, 2026 article on Deputy Nicholas Sunley: "another off duty deputy, Andrew Henton, 36, who was driving a work issued vehicle Sept. 24." The same age, 36, appears in a PeopleFinders aggregator snippet for an Andrew Henton linked to Rochester and Springfield, Illinois. Label for the aggregator: alleged in a source.
+- Not found: a date of birth, in news, court coverage, the Spearpoint biography, GovSalaries, people search snippets, or any other source searched in this lane.
+- Derived window (arithmetic, not a record): age 36 on November 24, 2026 means born after November 24, 1989 and on or before November 24, 1990.
+- Age on July 25, 2013 (the Lipskis date): 22 if his birthday falls after July 25, 23 if on or before it. Either way, early twenties.
+- Documented: career start year 2013. Spearpoint Tactics, his own training company site, read directly in this lane: "Andrew Henton began his law enforcement career in 2013 and has over a decade of tactical operational experience on a multi jurisdictional tactical team." No month, no first agency named on that page.
+- What this does and does not do: a career that began at some point in 2013 is consistent with, but does not prove, employment anywhere on July 25, 2013. It is equally consistent with a start date after July 25, 2013. The month is the missing fact, and it is not in any public source this lane could reach. See Blocked Routes for the ILETSB route that could supply it.
+
+## 2. Every employer, with dates
+
+### Village of Rochester, Illinois (including the Rochester Police Department question)
+
+- Documented (as republished public payroll): GovSalaries individual page for Andrew Henton J, read directly: employed at Village of Rochester in 2015, reported pay $42,728, and "Public records show Andrew Henton J working for Village Of Rochester from 2015 to 2016." The Village of Rochester 2015 salary list, read directly, carries Andrew Henton J among 21 village employees. GovSalaries does not state his job title (listed as N/A), so this lane can document village employment in 2015 and 2016, but cannot document from GovSalaries alone that the job was police officer rather than another village role.
+- Alleged in a source: the private site giglio-bradylist.com lists "Henton, Andrew James" with the affiliation "Rochester Police Department, 1 Community Drive, Rochester, IL 62563," per a screenshot of that page posted on Facebook on October 1, 2026 by Teah L. Baskin, which search indexing describes in detail. The site itself refused a text fetch in this lane (403, see Blocked Routes; the fetch was not retried). A private aggregator listing is a lead, not an official Brady or Giglio determination, and no official source in this lane confirms a Brady or Giglio listing for Henton.
+- Not found: any Rochester village board minute, village release, or news item naming Andrew Henton as a Rochester officer in 2013, 2014, 2015, or 2016. Rochester board minutes that name a "Sgt. Henton" in 2021 to 2024, and a "Matt Henton" appointed full time on December 12, 2016, refer to Matthew Henton, a different person (see Section 6).
+
+### Sangamon County Sheriff's Office
+
+- Documented: Sangamon County Sheriff's Office 2017 Annual Report (sheriff's own site, PDF), "NEW EMPLOYEES 2016, Patrol: Aaron Finigan, Andrew Henton, Emily Maulding, Timothy Sommer, Mihai Tudoreanu." The same report lists A. Henton among deputies and Dep. Andrew Henton among Tactical Response Unit operators.
+- Documented (as republished public payroll): GovSalaries individual page for Andrew Henton J (Sangamon County record): employed at Sangamon County in 2023 with annual salary $65,242, with yearly records listed for 2016, 2017, 2018, 2020, 2021, 2022, and 2024, summarized as working for Sangamon County from 2016 to 2024.
+- Documented: Illinois Labor Relations Board, Case No. S-CA-16-133, Recommended Decision and Order (Koester v. County of Sangamon and Sheriff of Sangamon County), read directly: "Deputy Andrew Henton" is listed among the Tactical Response Unit members who testified at the 2017 hearings. This places him as a Sangamon deputy and TRU member by 2017.
+- Documented: rank progression visible in public training listings. A Law Enforcement Training Advisory Commission (LETAC, ILETSB Mobile Team Unit 10) listing for a September 23, 2026 class at the Rochester Fire Department names the instructors as "Deputy Matt Marass and Sgt. Andrew Henton." His current rank in 2026 crash coverage is Lieutenant. Spearpoint Tactics, read directly: "Andrew is a Lieutenant with the Sangamon County Sheriff's Office and is currently assigned to the Patrol Division. Andrew also serves as the Commander of the Tactical Response Unit."
+- Documented: instructor credentials listed by Spearpoint: Firearms Instructor, AR-15 Armorer, Less Lethal Instructor, Taser Instructor, High Risk Vehicle Stop Instructor, graduate of the Force Science Institute certification course. Outside training work through Spearpoint Tactics LLC is a public footprint item only; this lane makes no finding about its approval status with his employer, and no source searched addressed it.
+
+### Any other employer
+
+- Not found: corrections, dispatch, auxiliary, reserve, or any other agency employment for Andrew J. Henton, in news, GovSalaries, the ILRB decision, LETAC listings, or general web search. The only two employers documented are the Village of Rochester (2015 to 2016) and Sangamon County (2016 to present, per the records above).
+- Note on overlap: both payroll sources show 2016 for both employers. That reads as a transition year, Rochester then the Sheriff's Office, which matches the Sheriff's own New Employees 2016 listing. The exact hire and separation months are not in any source this lane reached.
+
+## 3. The September 2026 crash case
+
+All items below are documented in the news sources named, which cite the Springfield Police report, the county release, and the circuit clerk's website. This lane did not read the court file itself; the clerk portal is under Blocked Routes.
+
+- Thursday, September 24, 2026, about 8:45 to 8:47 a.m.: off duty, driving an office issued Ford F-150, turning left from South Ninth Street onto East Monroe Street on a green light outside the Sangamon County Complex, Henton struck a man in the marked crosswalk. He stopped, checked on the man, and radioed for help. Springfield Police investigated.
+- Injuries: the SPD crash report, obtained by the State Journal-Register under FOIA, recorded 14 broken ribs and a lacerated kidney for the pedestrian, a man in his 40s or 50s, described as unhoused, name never released. The county's public wording was "non life threatening injuries." Both characterizations stand in the record side by side.
+- Charge: one citation, failure to yield to a pedestrian in a crosswalk (also worded failure to yield the right of way to a pedestrian in a crosswalk), issued by Springfield Police.
+- Case number: not found. No news outlet, aggregator, or search result in this lane or in the two prior Atlas Gate lanes (U2 and BS4) prints a Sangamon County traffic case number for this citation. WCIA says only "Court records show" for the plea and the January date.
+- First appearance: Thursday, October 15, 2026, before Associate Judge Rudolph Braud. Not guilty plea entered by his attorney, Charles Kenney of Springfield, on his behalf; Henton did not appear (SJ-R, WCIA, Capitol City Now / WAND).
+- Status: pretrial set for Monday, January 11, 2027, Sangamon County traffic court. That remains the next and last known step.
+- Coverage after November 24, 2026: not found. The newest item located is the Illinois Times Sunley article of November 24, 2026, which restates the Henton citation and the no discipline point. Searches run December 9, 2026 for December 2026 coverage returned nothing new: no disposition, no continuance, no civil suit by the pedestrian, and no update on the pedestrian's condition in any located source.
+- Leave and discipline: none, stated three times on the public record. SJ-R, October 1, 2026: Henton "is not on leave of duty" (spokesman Jeff Wilhite). Capitol City Now, October 2, 2026: he "was neither placed on leave nor suffered any other repercussions from the sheriff's department." Illinois Times, November 24, 2026: "Henton didn't face discipline by his employer."
+- Public accountability record: County Board member Reggie Guyton questioned the office at the October 13, 2026 board meeting over the week long delay before any public statement. The office said it had waited for Springfield Police to complete its work. Dashcam video (two views) was released October 2, 2026; the county review found no phone or computer distraction and called the crash an "unfortunate accident."
+
+## 4. The 2024 failure to reduce speed citation
+
+- Reported, single source: SJ-R, October 1, 2026: "According to records, Henton was cited for failure to reduce speed in 2024." The Illinois State News republication carries the same line. No other outlet repeats it independently.
+- Hunt run in this lane: name plus 2024 plus failure to reduce speed; name plus Sangamon court; AICasePredict and JudyRecords style aggregator searches (building on Lanes U2 and BS4, which found only same name strangers and workers compensation namesakes); general web in several rounds.
+- Result: court not found, county not found, case number not found, disposition not found. The citation is not even confirmed to be a Sangamon County case, or a court case at all, on the public web. It stays exactly where the prior lanes left it: one attributed line, printable only as attributed to SJ-R, closable only at the Sangamon Circuit Clerk if it is a Sangamon filing, or in the circuit clerk of whatever county issued it.
+
+## 5. Other court records, discipline, licenses
+
+- Not found: any other criminal, traffic, civil, or family case naming Andrew J. Henton in any Illinois county, in the searches run (news, aggregators including AICasePredict per Lanes U2 and BS4, and general web). The only Henton hits those aggregator searches returned were other people: Illinois workers compensation parties (Kenneth, Leonard, Carol, Evelyn, and Dwight Henton), and out of state namesakes. A November 12, 2026 Sangamon jail roster entry for a Justin F. Henton is a different person and is logged here only so it is never merged.
+- Not found: any discipline, decertification, or ILETSB professional conduct record for Henton in any public source searched. The December 3, 2026 Atlas Gate FOIA to the Sheriff's Office (Letter 3 of the bigger story batch) asked for his internal affairs case number, status, and leave or discipline outcome; its answer was due about December 10, 2026 and is outside this lane's paper.
+- Alleged in a source, unverified: the tip's Brady list claim rests entirely on the private giglio-bradylist.com aggregator page described in Section 2. No state's attorney, court, ILETSB, or agency source located in this lane lists Henton on any official Brady or Giglio list. Print, if ever, only as a question put to the Sangamon County State's Attorney, never as a fact.
+- Licenses: his law enforcement certification itself is implied by his sworn service and ILETSB certified instructor work, but no individual certification record (number, status, training history) was read by this lane. The ILETSB officer lookup is under Blocked Routes. No other professional license was found.
+
+## 6. Rochester connection, searched deliberately
+
+Employment: documented for 2015 to 2016, Village of Rochester, Section 2. The police specific affiliation rests on the private aggregator only (alleged in a source).
+
+Residence: alleged in a source. People search aggregators (the-toast.net, PeopleFinders snippets returned in search) list an Andrew J. Henton, age 36, with a current residence in Rochester, Illinois, a prior Mechanicsburg, Illinois mailing address dated 2019 to 2023, and past association with Springfield and Dawson, Illinois addresses. These are commercial aggregators with no stated source or verification, and the exact street addresses they print are not repeated here. They are consistent with a Rochester tie, and they do not prove one.
+
+Property: not verified. No deed, parcel, or assessor record naming Andrew Henton was read by this lane. The Sangamon County parcel search, tax search, parcel viewer, and Recorder Tapestry land records search are the official routes; all are interactive portals that a text fetch cannot operate (Blocked Routes). A properly searched official negative therefore cannot be claimed yet. What can be said: no news, court, or village source located ties Henton to Rochester property.
+
+Family: not found in any reliable source. Village of Rochester payroll for 2015 also lists a David Henton P, and Rochester minutes name a David Henton in public works roles through 2025, and a Matthew Henton as a Rochester police officer from December 12, 2016 and later as Sergeant Henton in 2021 to 2024 chief's reports. Shared surname in a small village is noted as a paper fact only. No source located states any relationship between Andrew, David, and Matthew Henton, and this lane asserts none. The aggregator snippet naming relatives (Patricia, Kenneth, and Lauren Henton) is alleged in a source and unverified.
+
+Schooling: not found for Andrew Henton in any source searched. Caution: the ZoomInfo profile that pairs Rochester High School and Southern Illinois University Edwardsville criminal justice study with a Rochester Police role belongs to Matthew Henton, not Andrew. Do not use it for Andrew.
+
+Training footprint in Rochester: documented. LETAC listings place Henton as an instructor at the Rochester Fire Department, 700 East Main Street, Rochester, on September 23, 2026 (as Sgt. Andrew Henton, with Deputy Matt Marass), and Spearpoint lists a February 24, 2027 class in Rochester, Illinois. Teaching a class in Rochester in 2026 is a present day professional footprint, not evidence about 2013.
+
+Net Rochester finding: employment with the Village of Rochester is documented for 2015 and 2016, two to three years after July 25, 2013. A Rochester Police Department affiliation is alleged by one private aggregator and not confirmed by any official record this lane could reach. Residence in Rochester is alleged by commercial people search aggregators only. Nothing found places him in Rochester, employed there or living there, in 2013.
+
+## 7. What would close the open items
+
+1. ILETSB employment history for Andrew James Henton: first certification date and month, and each agency with start and end dates. This single record answers the only live timeline question, whether his 2013 career start fell before or after July 25, 2013, and at which agency.
+2. Rochester village payroll or board records for 2013 and 2014, which would show whether his village employment began before the GovSalaries window opens in 2015.
+3. Sangamon Circuit Clerk docket pull for the 2026 failure to yield citation (case number, and any disposition after January 11, 2027) and for any 2024 failure to reduce speed filing.
+4. The Sheriff's Office answer to the December 3, 2026 FOIA (IA status), already in motion outside this lane.
+
+## Blocked Routes
+
+- Sangamon Circuit Clerk, Clericus Magnus portal: interactive, unreachable by text fetch (established in earlier lanes of the parent investigation). Needed for: the 2026 crash case number and docket, the 2024 citation if filed in Sangamon, and any other Sangamon filing. Requires a live browser session or an in person or written clerk request.
+- ILETSB Officer Lookup (ptb.illinois.gov): a public lookup tool exists and ILETSB states it holds employment histories, training histories, and department rosters for every Illinois officer, but the lookup is an interactive portal that a text fetch cannot operate. The National Police Index (national.cpdp.co) republishes ILETSB data obtained under FOIA, current to August 2024, but its Illinois officer search also failed to load by text fetch in this lane. Requires a live browser, or an ILETSB FOIA (PTB.FOIA@Illinois.gov per the Board's FOIA page), which this lane did not file.
+- giglio-bradylist.com individual page for Andrew James Henton: refused the single text fetch attempted (HTTP 403). Not retried, per instruction. Its Rochester Police Department affiliation is carried here only through the October 1, 2026 Facebook screenshot description. Requires a live browser to read the page itself, including any incident detail or additional affiliations it lists below the fold.
+- Sangamon County property records: the official parcel and tax search (tax.sangamonil.gov), the Parcel Viewer GIS, and the Recorder's Tapestry land records search are interactive and, for Tapestry, subscription based. No ownership verification or official negative is possible by text fetch. Requires a live browser, or a Recorder or Supervisor of Assessments request.
+- Illinois Courts and other county circuit clerks (for example Christian, Macoupin, Montgomery, Logan, Menard): no unified public name search reachable by text fetch exists. The other court record negative in Section 5 is therefore a web and aggregator negative only.
+
+## Sources, principal
+
+Existing Atlas Gate files: tips intake, the tipster, December 9, 2026 (including its correction section); Lane U2 roster crosscheck, December 3, 2026, Section 2.3; Lane BS4 crumb followups, December 3, 2026, Crumb 2; staged people file for Andrew Henton.
+Read directly in this lane: Spearpoint Tactics (spearpoint.us), team biography; GovSalaries, Andrew Henton J, Village of Rochester record (2015, $42,728; 2015 to 2016) and Sangamon County record (2023, $65,242; 2016 to 2024), and the Village of Rochester 2015 salary list; Sangamon County Sheriff's Office 2017 Annual Report (New Employees 2016); Illinois Labor Relations Board, S-CA-16-133, Recommended Decision and Order; Crime Stoppers cold case page for Norma Lipskis (cashfortips.us); LETAC class listings, September 23, 2026 and February 24, 2027.
+News: SJ-R, October 1, October 2, and October 15, 2026; WCIA, October 2026 (ticketing and not guilty plea reports); Capitol City Now / WAND, October 2 and October 15, 2026; Illinois Times, October 2026 and November 24, 2026; WCIA cold case coverage of the Lipskis reopening (July 25, 2013 date).
+Social and aggregator items, labeled alleged in a source where used: Facebook post by Teah L. Baskin, October 1, 2026 (screenshot of the giglio-bradylist.com page); people search aggregators the-toast.net and PeopleFinders.
