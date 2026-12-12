@@ -1,0 +1,1955 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 140226,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 0,
+    "dDurationMs": 3440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "What"
+    }, {
+      "utf8": " up?",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " me,",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " Prayers,",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " back",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 1750,
+    "dDurationMs": 1690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1760,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "with"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " these",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " videos.",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 859
+    }, {
+      "utf8": " And",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1520
+    } ]
+  }, {
+    "tStartMs": 3430,
+    "dDurationMs": 3290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3440,
+    "dDurationMs": 5280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " night",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " July",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 25th,",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 2013,",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " emergency",
+      "tOffsetMs": 2840
+    } ]
+  }, {
+    "tStartMs": 6710,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6720,
+    "dDurationMs": 3960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "responders"
+    }, {
+      "utf8": " were",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " called",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " quiet",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " home",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 8710,
+    "dDurationMs": 1970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8720,
+    "dDurationMs": 4760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "in"
+    }, {
+      "utf8": " Rochester,",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " Illinois.",
+      "tOffsetMs": 720
+    } ]
+  }, {
+    "tStartMs": 10670,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10680,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "They"
+    }, {
+      "utf8": " found",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " 78-year-old",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " Norma",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Lipsky",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2680
+    } ]
+  }, {
+    "tStartMs": 13470,
+    "dDurationMs": 1570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13480,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " bathroom",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " floor.",
+      "tOffsetMs": 560
+    } ]
+  }, {
+    "tStartMs": 15030,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15040,
+    "dDurationMs": 4760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "At"
+    }, {
+      "utf8": " first,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " looked",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " she",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " had",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " fallen,",
+      "tOffsetMs": 1240
+    } ]
+  }, {
+    "tStartMs": 17070,
+    "dDurationMs": 2730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 17080,
+    "dDurationMs": 4160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "but"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " autopsy",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " told",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " different",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " story.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 19790,
+    "dDurationMs": 1450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19800,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Her"
+    }, {
+      "utf8": " injuries",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " were",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " consistent",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1360
+    } ]
+  }, {
+    "tStartMs": 21230,
+    "dDurationMs": 2930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21240,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "homicide."
+    }, {
+      "utf8": " And",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " than",
+      "tOffsetMs": 1360
+    }, {
+      "utf8": " 12",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " years",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " later,",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 24150,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 24160,
+    "dDurationMs": 5520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "no"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " has",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " been",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " charged.",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " This",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 26310,
+    "dDurationMs": 3370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26320,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Springfield"
+    }, {
+      "utf8": " Unsolved.",
+      "tOffsetMs": 640
+    } ]
+  }, {
+    "tStartMs": 30030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 30040,
+    "dDurationMs": 3560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Norma"
+    }, {
+      "utf8": " Lipsky",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " well-known",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " figure",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 31910,
+    "dDurationMs": 1690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 31920,
+    "dDurationMs": 3720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " Rochester",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " community.",
+      "tOffsetMs": 640
+    } ]
+  }, {
+    "tStartMs": 33590,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33600,
+    "dDurationMs": 3960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "She"
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " long-time",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " owner",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " former",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 35630,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35640,
+    "dDurationMs": 3005,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Petticoat"
+    }, {
+      "utf8": " Junction",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " restaurant",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1760
+    } ]
+  }, {
+    "tStartMs": 37550,
+    "dDurationMs": 1095,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 37560,
+    "dDurationMs": 1400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Rochester"
+    }, {
+      "utf8": " Station.",
+      "tOffsetMs": 520
+    } ]
+  }, {
+    "tStartMs": 38635,
+    "dDurationMs": 325,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 38645,
+    "dDurationMs": 2315,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e [music]",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 38950,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 38960,
+    "dDurationMs": 4680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e She",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " lived",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " alone",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " Oak",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " Hill",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " Estates",
+      "tOffsetMs": 1440
+    } ]
+  }, {
+    "tStartMs": 40950,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 40960,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "subdivision"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " Well",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " Mack",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " Drive.",
+      "tOffsetMs": 1520
+    } ]
+  }, {
+    "tStartMs": 43630,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 43640,
+    "dDurationMs": 3640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "She"
+    }, {
+      "utf8": " had",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " family",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " nearby,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " including",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " her",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " son",
+      "tOffsetMs": 1760
+    } ]
+  }, {
+    "tStartMs": 45870,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 45880,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " stepson.",
+      "tOffsetMs": 240
+    } ]
+  }, {
+    "tStartMs": 47270,
+    "dDurationMs": 3530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47280,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Around"
+    }, {
+      "utf8": " 9:30",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " p.m.",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " July",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " 25th,",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " 2013,",
+      "tOffsetMs": 2480
+    } ]
+  }, {
+    "tStartMs": 50790,
+    "dDurationMs": 1690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 50800,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "police"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " paramedics",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " responded",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1560
+    } ]
+  }, {
+    "tStartMs": 52470,
+    "dDurationMs": 2330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 52480,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Norma's"
+    }, {
+      "utf8": " home",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " after",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " call",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1920
+    }, {
+      "utf8": " woman",
+      "tOffsetMs": 1960
+    } ]
+  }, {
+    "tStartMs": 54790,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 54800,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "down."
+    }, {
+      "utf8": " She",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " pronounced",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " dead",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1680
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1760
+    } ]
+  }, {
+    "tStartMs": 56670,
+    "dDurationMs": 2490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 56680,
+    "dDurationMs": 4560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "scene."
+    }, {
+      "utf8": " Investigators",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " initially",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " believed",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 59150,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 59160,
+    "dDurationMs": 3880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " injuries",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " came",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " fall.",
+      "tOffsetMs": 1040
+    } ]
+  }, {
+    "tStartMs": 61230,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61240,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Days"
+    }, {
+      "utf8": " later,",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Sangamon",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " County",
+      "tOffsetMs": 1520
+    } ]
+  }, {
+    "tStartMs": 63030,
+    "dDurationMs": 1450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 63040,
+    "dDurationMs": 2960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Coroner's"
+    }, {
+      "utf8": " Office",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " announced",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 1159
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1320
+    } ]
+  }, {
+    "tStartMs": 64470,
+    "dDurationMs": 1530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 64480,
+    "dDurationMs": 3880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "autopsy"
+    }, {
+      "utf8": " showed",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1020
+    }, {
+      "utf8": " injuries",
+      "tOffsetMs": 1120
+    } ]
+  }, {
+    "tStartMs": 65990,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 66000,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "were"
+    }, {
+      "utf8": " consistent",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " homicide.",
+      "tOffsetMs": 1120
+    } ]
+  }, {
+    "tStartMs": 68350,
+    "dDurationMs": 1970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 68360,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Rochester"
+    }, {
+      "utf8": " Police",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " Sangamon",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " County",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 70310,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 70320,
+    "dDurationMs": 4120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Sheriff's"
+    }, {
+      "utf8": " Office",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " took",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " over",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " case.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 72550,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 72560,
+    "dDurationMs": 3960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Police"
+    }, {
+      "utf8": " Chief",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " Bill",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " Marrissa",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " said",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1760
+    } ]
+  }, {
+    "tStartMs": 74430,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74440,
+    "dDurationMs": 3880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "time"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " homicide",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " he",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " could",
+      "tOffsetMs": 1920
+    } ]
+  }, {
+    "tStartMs": 76510,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 76520,
+    "dDurationMs": 3880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "remember"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " decades",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 78310,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 78320,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "department."
+    }, {
+      "utf8": " Investigators",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " later",
+      "tOffsetMs": 1720
+    } ]
+  }, {
+    "tStartMs": 80390,
+    "dDurationMs": 2130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80400,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "developed"
+    }, {
+      "utf8": " people",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " interest,",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " but",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " no",
+      "tOffsetMs": 1880
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 82510,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 82520,
+    "dDurationMs": 3285,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "has"
+    }, {
+      "utf8": " ever",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " been",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " named",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " formal",
+      "tOffsetMs": 1160
+    }, {
+      "utf8": " suspect",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " or",
+      "tOffsetMs": 2120
+    } ]
+  }, {
+    "tStartMs": 84790,
+    "dDurationMs": 1015,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 84800,
+    "dDurationMs": 1200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "arrested."
+    } ]
+  }, {
+    "tStartMs": 85795,
+    "dDurationMs": 205,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 85805,
+    "dDurationMs": 2715,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e [music]",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 85990,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 86000,
+    "dDurationMs": 4640,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e The",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " case",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " remains",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " unsolved.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 88510,
+    "dDurationMs": 2130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 88520,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Norma"
+    }, {
+      "utf8": " Lipsky",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " 78-year-old",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " woman",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 90630,
+    "dDurationMs": 2090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 90640,
+    "dDurationMs": 3560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "living"
+    }, {
+      "utf8": " alone",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " quiet",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " neighborhood.",
+      "tOffsetMs": 1160
+    } ]
+  }, {
+    "tStartMs": 92710,
+    "dDurationMs": 1490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 92720,
+    "dDurationMs": 3280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Her"
+    }, {
+      "utf8": " death",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " treated",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1360
+    } ]
+  }, {
+    "tStartMs": 94190,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 94200,
+    "dDurationMs": 3680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "accident"
+    }, {
+      "utf8": " until",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " evidence",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " proved",
+      "tOffsetMs": 1480
+    } ]
+  }, {
+    "tStartMs": 95990,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 96000,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "otherwise."
+    }, {
+      "utf8": " Someone",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " knows",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1480
+    }, {
+      "utf8": " really",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 97870,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 97880,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "happened"
+    }, {
+      "utf8": " inside",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " house",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " night.",
+      "tOffsetMs": 1160
+    } ]
+  }, {
+    "tStartMs": 99790,
+    "dDurationMs": 1690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 99800,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "If"
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " have",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " any",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " information",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 101470,
+    "dDurationMs": 1730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 101480,
+    "dDurationMs": 3321,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "murder"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " Norma",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " Lipsky,",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " no",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " matter",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " how",
+      "tOffsetMs": 1480
+    } ]
+  }, {
+    "tStartMs": 103190,
+    "dDurationMs": 1611,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 103200,
+    "dDurationMs": 1920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "small,"
+    }, {
+      "utf8": " please",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " come",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " forward.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 104791,
+    "dDurationMs": 329,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 104801,
+    "dDurationMs": 1839,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e [music]",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 105110,
+    "dDurationMs": 1530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 105120,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e You",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 120
+    }, {
+      "utf8": " contact",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " Crime",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " Stoppers",
+      "tOffsetMs": 1080
+    } ]
+  }, {
+    "tStartMs": 106630,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 106640,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "anonymously."
+    }, {
+      "utf8": " Their",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " contact",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " information",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 109310,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 109320,
+    "dDurationMs": 4480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "is"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " description.",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " Well,",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " that's",
+      "tOffsetMs": 1640
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1840
+    } ]
+  }, {
+    "tStartMs": 111230,
+    "dDurationMs": 2570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 111240,
+    "dDurationMs": 4280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "story"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " Norma",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " Lipsky,",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " another",
+      "tOffsetMs": 1520
+    }, {
+      "utf8": " unsolved",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 113790,
+    "dDurationMs": 1730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 113800,
+    "dDurationMs": 3760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "case"
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " Springfield",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " area",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 1520
+    } ]
+  }, {
+    "tStartMs": 115510,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 115520,
+    "dDurationMs": 3880,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "deserves"
+    }, {
+      "utf8": " answers.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 117550,
+    "dDurationMs": 1850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 117560,
+    "dDurationMs": 4360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "If"
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " hit",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " different",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " you,",
+      "tOffsetMs": 1240
+    }, {
+      "utf8": " drop",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 119390,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 119400,
+    "dDurationMs": 4079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "a"
+    }, {
+      "utf8": " comment",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " comment",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " section.",
+      "tOffsetMs": 1080
+    } ]
+  }, {
+    "tStartMs": 121910,
+    "dDurationMs": 1569,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 121920,
+    "dDurationMs": 3920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " if",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " you're",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " new",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " series,",
+      "tOffsetMs": 880
+    } ]
+  }, {
+    "tStartMs": 123469,
+    "dDurationMs": 2371,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 123479,
+    "dDurationMs": 5361,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "subscribe"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 881
+    }, {
+      "utf8": " turn",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1161
+    }, {
+      "utf8": " notifications.",
+      "tOffsetMs": 1281
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 2241
+    } ]
+  }, {
+    "tStartMs": 125830,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 125840,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "cover"
+    }, {
+      "utf8": " stories",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " all",
+      "tOffsetMs": 1720
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1960
+    }, {
+      "utf8": " time.",
+      "tOffsetMs": 2040
+    } ]
+  }, {
+    "tStartMs": 128830,
+    "dDurationMs": 1970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 128840,
+    "dDurationMs": 2960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Someone"
+    }, {
+      "utf8": " out",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " there",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " knows",
+      "tOffsetMs": 639
+    }, {
+      "utf8": " something.",
+      "tOffsetMs": 919
+    }, {
+      "utf8": " Stay",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 130790,
+    "dDurationMs": 1010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 130800,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "safe."
+    } ]
+  }, {
+    "tStartMs": 131790,
+    "dDurationMs": 4330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 131800,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I'm"
+    }, {
+      "utf8": " Prayers.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Prayers",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " out.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 138196,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 138206,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e [music]",
+      "isSpeakerChange": 1
+    } ]
+  } ]
+}

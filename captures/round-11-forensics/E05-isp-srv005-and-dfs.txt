@@ -1,0 +1,14 @@
+CAPTURE RECORD
+Source: Illinois State Police Directive SRV-005, Forensic Science Services (revised 01-02-2026), and ISP Division of Forensic Services page
+URL: https://isp.illinois.gov/StaticFiles/docs/DepartmentDirectives/SRV-005.pdf ; https://isp.illinois.gov/Forensics
+Captured: December 9, 2026 (CST), by text fetch of the page as published. Verbatim excerpts below; ellipses mark omissions.
+
+SRV-005, list of services offered through the ISP laboratory system (paragraph II.B):
+"II.B.4. Blood: a. Indication of blood; b. Determination of species; c. Deoxyribonucleic acid (DNA)"
+"II.B.5. Biological material (hair, bone, tissue), DNA"
+"II.B.6. DNA searches of the Combined DNA Index System (CODIS) which include the local, state, and national index systems"
+"II.B.7. Familial DNA searching of the State DNA Index Systems (SDIS)"
+"II.B.26. Saliva indication, DNA. II.B.27. Seminal stains identification, DNA."
+DFS page: "The Division of Forensic Services (DFS)... delivering accurate, complete, and timely crime scene evidence collection and forensic laboratory analysis. These services are provided at no cost to state, county, and municipal law enforcement agencies throughout Illinois."
+"The FSC administers seven operational laboratories across the state providing evidence testing in the areas of biology (forensic biology screening and DNA analysis), firearms/toolmarks, latent fingerprints, drug chemistry, trace chemistry (which includes microscopy), and toxicology. In addition, a DNA Indexing laboratory processes DNA profiles mandated by law to be entered into the DNA database for searching at the state and national levels."
+"The Combined DNA Index System (CODIS) permits unknown DNA profiles recovered at crime scenes to be searched against DNA profiles from known individuals or from other unsolved cases to identify potential suspects."

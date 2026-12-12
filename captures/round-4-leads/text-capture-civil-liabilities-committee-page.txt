@@ -1,0 +1,14 @@
+TEXT CAPTURE (not a screenshot), PARTIAL
+Source: Civil Liabilities committee page, Sangamon County Board, sangamonil.gov
+URL: https://sangamonil.gov/departments/a-c/county-board/standing-committee-list/civil-liabilities
+Capture date: December 9, 2026
+Captured by: Lane AE evidence capture, Round 4
+
+Capture note: a direct text fetch of this page on December 9, 2026 was stopped by an upstream rate limit (HTTP 429) and was not retried. The text below is the page content returned by the web search index for this exact URL on the same date. It is labeled partial for that reason.
+
+Page heading: Civil Liabilities, Sangamon County Board, Springfield, IL
+Committee Members: Tracy Sheppard, Chair. James Schackmann, Vice Chair. Nathan Caruso, Kevin McGuire, Dave Mendenhall, Tom Rader, Joel Tjelmeland, Linda Douglas-Williams.
+Description of Committee: The Civil Liabilities committee monitors all liability claims filed against the county under the advisement of the State's Attorney. (The search index rendering reads "claims field against the county," a rendering of "filed.")
+Meeting Dates: The committee meets on the third Thursday of each month at 5:00 p.m in Committee Room 223 on the 2nd floor of the Courthouse.
+
+Finding supported: Civil Liabilities is the standing committee that monitors liability claims against the county, chaired by Tracy Sheppard with James Schackmann as vice chair, meeting the third Thursday of each month.

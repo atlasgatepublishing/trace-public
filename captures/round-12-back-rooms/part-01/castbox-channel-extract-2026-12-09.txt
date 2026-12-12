@@ -1,0 +1,6 @@
+Castbox channel id5712429 embedded state, captured 2026-12-09 from https://castbox.fm/channel/id5712429
+comment_list (channel): empty []
+comment_count values in embedded episode records (first page of episodes, 102-98): all 0
+channel comment_count: 0
+channel play_count: 64, sub_count: 2
+See castbox-channel-2026-12-09.html (the page as itself).

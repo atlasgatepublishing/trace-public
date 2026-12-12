@@ -1,0 +1,11 @@
+CAPTURE 05. Text fetch capture of a downloadable PDF, not a screenshot.
+Capture date: December 9, 2026, America Chicago (page crawled December 10, 2026, 02:32 UTC).
+Platform or source: Village of Rochester, Illinois, official site, Board of Trustees minutes PDF.
+URL: http://rochester.illinois.gov/files/manual/2262/11-08-21 Village Board.pdf
+Method: browser.open text fetch by Lane AX. Full document text returned, 433 lines.
+
+Relevant text as returned:
+Police Chief Report, Chief Sommer, Personnel.
+Motion approving salary adjustment for Detective Justin Harris effective 10/15/2021. Motion passed 5 to 0.
+Motion approving salary adjustment for Chief Timothy Sommer effective 11/8/2021. Motion passed 5 to 0.
+Workups relying on this capture: Workup 8 (Justin Harris identity as Rochester detective), Workup 3 (Sommer as chief in November 2021).

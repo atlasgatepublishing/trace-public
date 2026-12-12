@@ -1,0 +1,10 @@
+
+
+
+{
+ "resultCount":1,
+ "results": [
+{"wrapperType":"track", "kind":"podcast", "collectionId":1720648173, "trackId":1720648173, "artistName":"Casey Rae", "collectionName":"Notorious Escapades", "trackName":"Notorious Escapades", "collectionCensoredName":"Notorious Escapades", "trackCensoredName":"Notorious Escapades", "collectionViewUrl":"https://podcasts.apple.com/us/podcast/notorious-escapades/id1720648173?uo=4", "feedUrl":"https://anchor.fm/s/ecfad628/podcast/rss", "trackViewUrl":"https://podcasts.apple.com/us/podcast/notorious-escapades/id1720648173?uo=4", "artworkUrl30":"https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/d8/49/ccd84979-aeed-4a87-96a4-05324f4a13dd/mza_1962588729445475250.jpg/30x30bb.jpg", "artworkUrl60":"https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/d8/49/ccd84979-aeed-4a87-96a4-05324f4a13dd/mza_1962588729445475250.jpg/60x60bb.jpg", "artworkUrl100":"https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/d8/49/ccd84979-aeed-4a87-96a4-05324f4a13dd/mza_1962588729445475250.jpg/100x100bb.jpg", "collectionPrice":0.00, "trackPrice":0.00, "collectionHdPrice":0, "releaseDate":"2026-11-29T23:56:00Z", "collectionExplicitness":"notExplicit", "trackExplicitness":"explicit", "trackCount":100, "trackTimeMillis":2287, "country":"USA", "currency":"USD", "primaryGenreName":"Performing Arts", "contentAdvisoryRating":"Explicit", "artworkUrl600":"https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/d8/49/ccd84979-aeed-4a87-96a4-05324f4a13dd/mza_1962588729445475250.jpg/600x600bb.jpg", "genreIds":["1405", "26", "1301"], "genres":["Performing Arts", "Podcasts", "Arts"]}]
+}
+
+

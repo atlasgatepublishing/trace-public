@@ -1,0 +1,47 @@
+Evidence captures, Lane BB, collected December 9, 2026 (CST). Search result text as returned, with URLs verbatim.
+
+A. DOJ August 2010 chart, via ACLU release, republished.
+URL: https://reflashlab.com/articles/provider-retention-periods/
+Text captured: "The ACLU obtained the Department of Justice's August 2010 guide through a public-records request." Table: AT&T / Cingular call detail records 5 to 7 years; bill copies 5 to 7 years; subscriber information depends on length of service.
+Also: https://www.consumerreports.org/cro/news/2011/09/report-the-subscriber-data-telecom-companies-collect-and-how-long-they-keep-it/index.htm
+Text: DOJ document "Retention Periods of Major Cellular Service Providers," obtained by ACLU of North Carolina under FOIA, dated August 2010 in reporting. Note: chart title says cellular providers. Its AT&T figures are used in Lane BB only as the closest published AT&T call detail figure, with that cellular limit stated.
+
+B. Markey 2013.
+URL: https://www.markey.senate.gov/news/press-releases/for-second-year-in-a-row-markey-investigation-reveals-more-than-one-million-requests-by-law-enforcement-for-americans-mobile-phone-data
+Date: December 9, 2013. Text: responses from eight major wireless carriers; AT&T reported retaining location information for up to five years.
+Secondary reporting of AT&T letter: https://platform.test.zdnet.com/article/heres-how-many-data-requests-the-u-s-govt-made-for-customer-cell-data-last-year-hint-its-a-lot/
+Text: AT&T call detail records "held for five years" in 2012 data response.
+And: https://privacysos.org/blog/att-stores-either-five-or-twenty-six-years-of-our-data-not-really-sure-which/
+Text: "In its letter to Senator Markey, AT&T claims that it keeps call detail records (CDRs) for five years."
+
+C. FCC floor.
+URL: https://www.law.cornell.edu/cfr/text/47/42.6
+Text of 47 CFR 42.6: "Each carrier that offers or bills toll telephone service shall retain for a period of 18 months such records as are necessary to provide the following billing information about telephone toll calls: the name, address, and telephone number of the caller, telephone number called, date, time and length of the call."
+
+D. Hemisphere.
+URL (NYT text as republished): https://goodtimesweb.org/covert-operations/2013/nyt-hemisphere-project-surveillance-sep-2-2013.html
+Original: New York Times, Scott Shane and Colin Moynihan, September 1, 2013, "Drug Agents Use Vast Phone Trove, Eclipsing N.S.A.'s"
+Text captured: "Hemisphere covers every call that passes through an AT&T switch, not just those made by AT&T customers, and includes calls dating back 26 years" [to 1987]; "Some four billion call records are added to the database every day"; "the records are maintained at all times by the phone company, not the government"; "All requestors are instructed to never refer to Hemisphere in any official document."
+Also: https://www.theregister.com/offbeat/2013/09/04/att-helping-us-drug-cops-in-vast-troubling-phone-snoop-scheme/1371344 (September 4, 2013): "Upon request, AT&T is reportedly able to provide the DEA with phone records dating back as far as 1987."
+Later status: https://www.scribd.com/document/720158746/WIRED-Hemisphere-2023-11-20 carrying WIRED reporting on Senator Wyden letter November 20, 2023: program renamed Data Analytical Services (DAS), "It is not currently known how far back the call records accessible under DAS go. A slide deck released under FOIA in 2014 states that up to 10 years' worth of records can be queried."
+
+E. Local versus toll billing records.
+URL: https://flexlaw.co/case/1259839/1978-reporters-comm-for-freedom-of-the-press-v-am-tel-tel-co-593-f-2d-1030
+Case: Reporters Committee for Freedom of the Press v. American Telephone and Telegraph Co., 593 F.2d 1030 (D.C. Cir. 1978).
+Text captured: "Company billing records for local calls contain only the total number of local message units charged to a customer, but no details concerning specific calls. However, company billing records for long distance calls, referred to as 'toll calls,' contain, for each long distance call charged to the customer's number, a notation of the number called and the date, time, and duration of the call." And: subscribers "receive copies of them with their phone bills each month" (toll records).
+
+F. AT&T later RIM statement (mobile location context, not landline).
+URL: https://www.domicile365.com/Documents/ATT_Location_Data_Retention.pdf
+Text: "five years for historical call detail records, which include cell site location information." And 13 months for location identifying a device. Filed in a later proceeding, captured via search December 9, 2026.
+
+G. FBI Law Enforcement Bulletin, general practice.
+URL: https://leb.fbi.gov/articles/featured-articles/no-body-homicide-cases-a-practical-approach
+Title: "No-Body Homicide Cases: A Practical Approach"
+Text: "Investigators must make the effort as soon as possible to preserve, freeze, capture, and gather this information" about electronic information with "a limited shelf life"; investigators should collect electronic devices and capture latest texts, messages, postings, photographs, Internet searches, or voicemails, and identify latest conversations and last known sightings.
+
+H. AT&T deceased account process.
+Official page: https://www.att.com/support/article/wireless/KM1113355/ "Change a Wireless Account Due to a Life Event" / "Manage due to death"
+Secondary summaries of that official page, captured December 9, 2026:
+https://www.heirloft.app/close/att (verified 2026-09-14 against AT&T support pages): documents listed: certified copy of death certificate; account number, email, or phone number. Steps include account number and mobile number; account holder name, requester relationship and email; last four of holder SSN; one of accident report, death certificate, or obituary.
+https://www.departed.digital/blog/cell-phone-account-after-death-us (checked against carrier sites October 2026): "If you are transferring the line or acting for the estate, the paperwork that names you: letters testamentary or letters of administration from the probate court, and your own photo ID."
+Note: AT&T published process located is a wireless account process. No AT&T published historical landline call detail process for an estate was located.

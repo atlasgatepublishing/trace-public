@@ -1,0 +1,35 @@
+{
+  "commands": [
+    "facebook-cli post read --url <group permalink>",
+    "facebook-cli post comments read --post-id 10170596079960374 --limit 20"
+  ],
+  "post_id": "10170596079960374",
+  "owner_name": "Casey Rae",
+  "owner_id": "197000050",
+  "group_id": "13344770373",
+  "group_name": "Podcasters on Facebook",
+  "post_created_at_user_local": "2025-02-03T08:55:26-06:00",
+  "metadata_comments": 2,
+  "comments_returned": 0,
+  "result_note_from_cli": "No results matched this command's filters.",
+  "caption_summary": "Host's own words in substance: my first local true crime, please check out Norma's episode, with the show's Spotify link.",
+  "finding": "The 2 comments in the post read metadata were not returned by the comments command, by the 'Lipskis' group posts query, or by the 'Notorious Escapades' group posts listing, which itself lists the post at comment_count 0. The gap has now persisted across Rounds 6, 12, and 14 and across three CLI routes in this round. Walled; see the device pass entry in LANE-REPORT.md.",
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:52:16-06:00",
+    "source": "https://facebook.com/groups/13344770373/permalink/10170596079960374/",
+    "note": "Structured extract of the facebook-cli JSON response, following the Round 6 Lane AZ and Round 12 Lane CF capture style. Long post captions are summarized, not reproduced verbatim. No author_name or author_id field was returned for any comment in any thread in this round."
+  },
+  "widened_routes": [
+    {
+      "command": "facebook-cli groups posts --group-id 13344770373 --query 'Lipskis' --limit 20",
+      "retrieved_at_user_local": "2026-12-10T11:53:49-06:00",
+      "result": "1 post returned: the May 29, 2025 unacknowledged tips post only. The February 3, 2025 announcement was not returned by this query form, the same in group indexing gap Round 12 recorded for the query 'Norma'."
+    },
+    {
+      "command": "facebook-cli groups posts --group-id 13344770373 --query 'Notorious Escapades' --limit 20",
+      "retrieved_at_user_local": "2026-12-10T11:53:52-06:00",
+      "result": "The announcement WAS returned by this listing, with comment_count 0 in the group listing, which conflicts with the post read metadata count of 2. Its comments still were not returned by any route. The same listing returned the November 2, 2026 welcome post tagging the Notorious Escapades profile (mention id 61561256707836), confirming that ID from a second route."
+    }
+  ]
+}

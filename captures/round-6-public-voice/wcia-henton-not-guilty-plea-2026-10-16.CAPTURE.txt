@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: WCIA
+URL: https://www.wcia.com/news/sangamon-county/sangamon-co-sheriffs-lieutenant-pleads-not-guilty-to-hitting-pedestrian-in-squad-car/
+HTTP status (curl): 403
+Saved file: wcia-henton-not-guilty-plea-2026-10-16.html (6516 bytes)
+Method: curl saved page copy (HTML source as returned)

@@ -1,0 +1,26 @@
+TRANSCRIPT OF LIVE QUERY RESULTS, Illinois State Archives Local Governmental Records
+Holdings Database (IRAD holdings), https://apps.ilsos.gov/isa/localGovRecordsSearch.do
+Queries run the evening of December 9, 2026 (CST) through the live database web form
+endpoint. Direct shell download of this application returns only a session page, so
+the results below are transcribed verbatim from the live result pages.
+
+QUERY 1: county=SANGAMON, title=ROCHESTER
+Search Criteria shown: County: SANGAMON, Title: ROCHESTER
+Results (3):
+1. SANGAMON | JUSTICE OF THE PEACE DOCKETS (ROCHESTER) | Begin 1895 | End 1910 | IRAD Dep: UIS | Accession No. 4/0277/02
+2. SANGAMON | VILLAGE TREASURER'S ACCOUNT BOOKS (ROCHESTER) | Begin 1901 | End 1962 | IRAD Dep: UIS | Accession No. 4/0277/03
+3. SANGAMON | VILLAGE TRUSTEES' MINUTES (ROCHESTER) | Begin 1876 | End 1961 | IRAD Dep: UIS | Accession No. 4/0277/01
+
+QUERY 2: county=SANGAMON, title=SHERIFF
+Result page title: "No Records Found"
+Text: "No records were found matching the search criteria!"
+
+QUERY 3: county=SANGAMON, title=POLICE
+Results (1):
+1. SANGAMON | POLICE MAGISTRATE DOCKETS (SPRINGFIELD) | Begin 1892 | End 1902 | IRAD Dep: UIS | Accession No. 4/0157/03
+(No Rochester police record series appears.)
+
+NAME INDEX TO ILLINOIS LOCAL GOVERNMENTS (separate Archives database,
+apps.ilsos.gov/isa/localgovnameindexsrch.jsp, county SANGAMON), read the same evening:
+ROCHESTER, M-VILLAGE, date of incorporation: after July 1, 1872 on June 2, 1873,
+date of certification: March 12, 1874. ROCHESTER TOWNSHIP established Nov 6, 1860.

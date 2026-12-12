@@ -1,0 +1,21 @@
+SEARCH TEXT SOURCES, Sublane B, Round 7, December 9, 2026 (CST)
+
+A. Highrises.com, 2530 River Bluff Rd page, nearby values table
+URL: https://www.highrises.com:443/realestateandhomes-detail/2530-River-Bluff-Rd_Mechanicsburg_IL_62545_M81958-21820
+Search text: 2545 River Bluff Rd, Mechanicsburg, IL 62545, $421,476, lot 74,488 (sq ft). The listings.highrises.com copy of the same page gives $384,256 for 2545 River Bluff Rd with lot 74,488. Two different estimate figures from the same aggregator family at different crawl times; neither is a sale price. Used only to show the address and lot size are carried consistently across aggregators.
+
+B. PeopleFinders, 330 S Tower Rd, Dawson, IL property page
+URL: https://www.peoplefinders.com/address/330-s-tower-rd-dawson-il-62520/jitus5ae1v
+Search text: 330 S Tower Rd, Dawson, IL 62520, latest purchase was on 9/4/2018 for $156,600, last sold for $156,600 on 9/4/2018. Other people linked to the property include Andrew Henton. A linked person entry reads: Age 36, Lived in Rochester, IL, Springfield, IL, Related to Patricia Henton, Kenneth Henton, Lauren Henton. No street address and no year are attached to the Rochester line. Aggregator, unverified.
+
+C. Zillow and Redfin, 600 Burberry Ln, Rochester, IL 62563 (checked to test the the-toast Rochester claim)
+URLs: https://www.zillow.com/homedetails/600-Burberry-Ln-Rochester-IL-62563/300278351_zpid/ and https://www.redfin.com/IL/Rochester/600-Burberry-Ln-62563/home/167877206
+Search text: 600 Burberry Ln, 2 beds, 2 baths, 1,494 sq ft, built 2019, lot 9,195 sq ft, parcel number 23170480006 (a different parcel from 24-08.0-226-006), subdivision Wyndmoor, listed September 15, 2026 at $285,000, price cut October 13, 2026 to $275,000, later $265,000, listing updated October and November 2026, listed by Melissa Vorreyer, RE/MAX Professionals, MLS number CA1046525. Neither listing page text returned in search names an owner or a seller, and neither names Henton. So the current listing does not corroborate the aggregator claim that Andrew J. Henton resides there, and it does not refute it either; a house can be listed by an owner, a tenant's landlord, or an estate. Recorded as an open conflict, not a finding.
+
+D. Spearpoint Tactics LLC, Illinois Secretary of State entity detail (existing Atlas Gate file, read in Lane G browser pass, December 9, 2026)
+File: lane-g-pre-foia-harvest/browser-pass-2026-12-09/sos-spearpoint-tactics-detail.pdf
+Entity: SPEARPOINT TACTICS, LLC, File Number 14571779, organized April 5, 2024, principal address 420 Parkview Drive, Rochester, IL 62563, registered agent Matthew Marass at the same address. This is a business filing address in Rochester, not a residential address for Andrew Henton, and this lane does not use it as one. It is recorded so a later reader does not mistake it for a home address.
+
+E. ILETSB officer lookup detail (existing Atlas Gate file, read in Lane G browser pass, December 9, 2026)
+File: lane-g-pre-foia-harvest/browser-pass-2026-12-09/iletsb-lookup-detail-henton.pdf
+Andrew James Henton, initial certification October 3, 2013. Employment: Rochester Police Dept, full time, hired November 20, 2013, separation August 31, 2016, preceded by a part time Rochester stint October 10, 2013 to November 20, 2013 (rows as printed in the PDF text extraction). Sangamon County Sheriff's Office, full time, hired September 6, 2016, active. These are employment dates only. The record states no residential address.

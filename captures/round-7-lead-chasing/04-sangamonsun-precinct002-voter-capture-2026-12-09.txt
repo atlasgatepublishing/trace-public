@@ -1,0 +1,9 @@
+Capture note, Sublane A, Round 7. Fetched 2026-12-09 (browser.open, page crawled 2026-12-10 02:46 UTC; Henton rows located with browser.find on the fetched page).
+URL: https://sangamonsun.com/examining-2020-presidential-election-voter-turnout-in-central-nw-township-of-rochester-precinct-rochester-002
+Source: Sangamon Sun analysis of Illinois State Board of Elections voter history data for the 2020 presidential election, Central NW Township of Rochester, Precinct Rochester 002. The page states the underlying data source is the Illinois State Board of Elections.
+
+Rows as fetched (street name only, no house number, as published):
+"Kristine S. Henton | Camelot Dr, Rochester, IL 62563 | Voted" (line 651 of fetched page)
+"William F. Henton | Camelot Dr, Rochester, IL 62563 | Voted" (line 1035 of fetched page)
+
+Use in report: reported, on SBE data as republished. Both William F. Henton and Kristine S. Henton were registered voters on Camelot Dr, Rochester, and both are shown as having voted in the 2020 presidential election. The page gives no house number and states no relationship between them.

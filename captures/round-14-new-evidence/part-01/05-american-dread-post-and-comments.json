@@ -1,0 +1,35 @@
+{
+  "commands": [
+    "facebook-cli post read --url <American Dread post URL>",
+    "facebook-cli post comments read --post-id 122167268558990867 --limit 20"
+  ],
+  "post_id": "122167268558990867",
+  "owner_name": "American Dread",
+  "owner_id": "61579726018372",
+  "post_created_at_user_local": "2026-08-23T00:20:22-05:00",
+  "metadata_comments": 22,
+  "comments_returned": 20,
+  "paging_cursor_returned": false,
+  "unaccounted_metadata_comments": 2,
+  "author_names_returned": false,
+  "caption_summary": "Page asks followers to name one unsolved case they check on every few months hoping for an update, and says it may pick a few to look into.",
+  "case_comment": {
+    "id": "935445472282816",
+    "created_user_local": "2026-08-23T09:38:55-05:00",
+    "reply_count": 1,
+    "reply_read": false,
+    "content_summary": "Names Norma Lipskis, Rochester IL, found dead in her home July 25, 2013. Same comment Round 6 AR 17 held. Its 1 reply is not returned by the CLI."
+  },
+  "other_comments_summary": "The other 19 returned top level comments name other cases only (for example Pam Zimmerman, Jelani Day, and the Idaho four, as shown by Facebook in the comment text). None concerns this case. Accounting: 20 returned, 2 metadata comments unaccounted for, no cursor returned to page further, and reply counts on the returned comments are not summed here because only the case comment's reply was in scope.",
+  "_capture": {
+    "lane": "Round 14 Lane E, Facebook reply layer, read only",
+    "capture_datetime_america_chicago": "2026-12-10T11:52:12-06:00",
+    "source": "https://facebook.com/61579726018372/posts/pfbid02x3zB4r9xvrPX83tYdhGrJorD9AhLHTfLbXGVhVfrQU9mi1GsbNMTUxX6Ui7mYQQ7l/",
+    "note": "Structured extract of the facebook-cli JSON response, following the Round 6 Lane AZ and Round 12 Lane CF capture style. Long post captions are summarized, not reproduced verbatim. No author_name or author_id field was returned for any comment in any thread in this round."
+  },
+  "widened_route": {
+    "command": "facebook-cli post read --url <alternate pfbid URL returned in the comments response summary>",
+    "retrieved_at_user_local": "2026-12-10T11:53:56-06:00",
+    "result": "Same post returned: post_id 122167268558990867, metadata comments still 22. The 2 unaccounted metadata comments and the case comment's 1 reply remain unreturned. No paging cursor was returned by either route."
+  }
+}

@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: State Journal Register
+URL: https://www.sj-r.com/story/news/crime/2014/08/04/police-pursuing-leads-in-rochester/36740671007/
+HTTP status (curl): 402
+Saved file: sjr-2014-08-04-police-pursuing-leads.html (254 bytes)
+Method: curl saved page copy (HTML source as returned)

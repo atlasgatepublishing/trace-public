@@ -1,0 +1,9 @@
+CAPTURE RECORD
+Source: FBI, CODIS and NDIS Frequently Asked Questions (Law Enforcement site)
+URL: https://le.fbi.gov/science-and-lab/biometrics-and-fingerprints/codis/codis-and-ndis-frequently-asked-questions
+Captured: December 9, 2026 (CST), by text fetch of the page as published. Verbatim excerpts below; ellipses mark omissions.
+
+"The DNA profile, also known as a DNA type, is stored in the database. For forensic STR DNA analysis, the DNA profile consists of one or two alleles at the 20 CODIS Core Loci."
+"19. What are the CODIS core loci? Effective January 1, 2017, the CODIS Core Loci include the following 20 loci: [CSF1PO, FGA, TH01, TPOX, VWA, D3S1358, D5S818, D7S820, D8S1179, D13S317, D16S539, D18S51, D21S11, D1S1656, D2S441, D2S1338, D10S1248, D12S391, D19S433, D22S1045]"
+Companion FBI page (Planned Process and Timeline for Implementation of Additional CODIS Core Loci, ucr.fbi.gov): "In early 2015, the FBI announced that the validation project for additional CODIS core loci had been completed and that an additional seven loci would be added to the CODIS core loci effective January 1, 2017. Along with the original 13 loci, these additional seven loci... now comprise the CODIS core loci."
+SAKI/NIJ explainer (ojp.gov, Switching to 20 Core CODIS Loci and the Impact on SAKI Testing): "On January 1, 2017, laboratories participating in the national DNA Index System (NDIS) switched to a DNA amplification kit that types a minimum of 20 core loci... vendors... each designed kits to test, at minimum, the 20 core loci; improve discrimination power; increase recovery of degraded and inhibited samples..."

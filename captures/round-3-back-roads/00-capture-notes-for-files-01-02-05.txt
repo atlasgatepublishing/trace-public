@@ -1,0 +1,19 @@
+Capture notes, December 9, 2026, Lane S evidence pass
+
+File 01-crimestoppers-lipskis-notice.html
+Source: Crime Stoppers of Sangamon and Menard Counties, Seeking information about 2013 death of Norma Lipskis
+Source URL: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
+Method: direct download of the page itself, HTTP 200, 59,123 bytes, saved as returned. Page title and the full notice text verified present in the saved file, including the 9:38 p.m. response, the bathroom floor, the medical personnel determination, and the July 29, 2013 Sheriff and Coroner request and homicide determination.
+Finding supported: Sections 1, 2, and 3C of the lane file.
+
+File 02-crimestoppers-cold-cases-archive.html
+Source: Crime Stoppers of Sangamon and Menard Counties, Cold Cases archive page, which carries the same Lipskis notice in its archive listing
+Source URL: https://www.cashfortips.us/Archives/Cold-Cases
+Method: direct download of the page itself, HTTP 200, 45,846 bytes, saved as returned.
+Finding supported: Sections 1 and 3C of the lane file (the standing archive listing of the case).
+
+File 05-wcia-cold-case-reopened.html
+Source: WCIA, Cold case of murder reopened, published June 29, 2016, updated June 30, 2016, AMP version on the WCIA staging domain, the same version read in full in Round 1
+Source URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/
+Method: direct download of the page itself, HTTP 200, 35,699 bytes, saved as returned. Article title verified present in the saved file.
+Finding supported: Section 3C of the lane file (WCIA says nothing about the weekend), and the lane's reliance on WCIA as a checked source that adds nothing on the weekend account.

@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: Sangamon Sun
+URL: https://sangamonsun.com/ashley-r-flemming-and-richard-a-baker-sell-6-willimantic-road-rochester
+HTTP status (curl): 200
+Saved file: sangamonsun-6-willimantic-sale-oct12.html (65558 bytes)
+Method: curl saved page copy (HTML source as returned)

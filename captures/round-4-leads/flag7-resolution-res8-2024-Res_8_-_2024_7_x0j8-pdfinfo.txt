@@ -1,0 +1,28 @@
+Source file: /home/hatch/workspace/user/files/Res_8_-_2024_7_x0j8.pdf
+Source size bytes: 690989
+Source MD5: f3de1624d0da32b45717486bacc580f2
+Capture date: 2026-12-09 20:45 CST
+Command: pdfinfo <file> ; pdfinfo -meta <file>
+---
+Title:           C:\Users\DarioH\AppData\Local\Temp\\slh4.\6b04679c.15\0.tif
+Author:          Dario Henry
+Producer:        Microsoft: Print To PDF
+CreationDate:    Mon Nov 23 16:23:16 2026 UTC
+ModDate:         Mon Nov 23 16:23:16 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       690989 bytes
+Optimized:       no
+PDF version:     1.7
+
+--- pdfinfo -meta (XMP) ---
+(no XMP metadata stream output)

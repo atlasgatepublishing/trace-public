@@ -1,0 +1,10 @@
+Capture note, Sublane A, Round 7. Fetched 2026-12-09 (browser.open, page crawled 2026-12-10 02:46 UTC).
+URL: https://the-toast.net/people/matt-henton/
+Source: the-toast.net, a commercial people search aggregator. Label: alleged in a source, unverified. Phone numbers and email addresses not reproduced.
+
+Key text as fetched:
+"Matt C Henton, 41, Rochester, IL. Matt Henton, born in 1985, is 41 years of age. ... 71 Camelot Dr, Rochester, IL, 62563 Current."
+"Matt Henton lives at 71 Camelot Dr, Rochester, Illinois, 62563 and has been living there since 2019."
+FAQ: "Who is Matt Henton related to? A: The following people have been identified as the relatives of Matt Henton: Kristine Henton, William Henton, Justin Henton."
+
+Use in report: aggregator only. It places Matthew (Matt) C. Henton at the same street address as William F. Henton, 71 Camelot Dr, and names William and Kristine among his identified relatives. No official record fetched in this sublane states that relationship in terms. Report as an aggregator claim, not as a documented relationship.

@@ -1,0 +1,6 @@
+Capture date: 2026-12-09
+Platform: State Journal Register
+URL: https://www.sj-r.com/story/news/local/2026/10/01/sangamon-county-sheriffs-lieutenant-in-vehicle-strikes-pedestrian/92027830007/
+HTTP status (curl): 402
+Saved file: sjr-henton-2026-10-01-cited.html (254 bytes)
+Method: curl saved page copy (HTML source as returned)

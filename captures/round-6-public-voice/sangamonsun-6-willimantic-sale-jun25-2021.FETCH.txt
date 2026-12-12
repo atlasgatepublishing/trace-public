@@ -1,0 +1,7 @@
+Capture date: 2026-12-09 (America/Chicago)
+Platform: Sangamon Sun
+URL: https://sangamonsun.com/6-willimantic-road-rochester-purchased-by-amanda-broyles
+Method: Public web fetch (browser.open text fetch, page crawled within minutes of capture) on 2026-12-09. This note records what the fetched page contained. The companion HTML saved copy in this folder, where present, is the curl saved page copy.
+
+Verified on the fetched page:
+Entry headed 6 Willimantic Road, Rochester purchased by Amanda Broyles, stating a June 25, 2021 sale, a $150,000 price, and a prior sale on May 20, 2016 for $140,000. This verifies one of the two conflicting Sangamon Sun entries in item AS-12. The second entry is in the companion HTML capture if the curl copy succeeded, and in the search capture note in the remediation file.

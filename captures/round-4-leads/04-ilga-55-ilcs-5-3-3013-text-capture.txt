@@ -1,0 +1,13 @@
+TEXT CAPTURE (not a screenshot)
+Source: Illinois General Assembly, Illinois Compiled Statutes, 55 ILCS 5/3-3013
+Source URL: https://my.ilga.gov/legislation/ilcs/fulltext?DocName=005500050K3-3013
+Captured: December 9, 2026
+Method: browser text fetch. Operative opening and the agency case number passage are saved below. The full section also covers blood and urine analysis, inquest juries, and reporting duties.
+
+(55 ILCS 5/3-3013) (from Ch. 34, par. 3-3013)
+Sec. 3-3013. Preliminary investigations; blood and urine analysis; summoning jury; reports. Every coroner, whenever, as soon as he knows or is informed that the dead body of any person is found, or lying within his county, whose death is suspected of being: (a) A sudden or violent death, whether apparently suicidal, homicidal, or accidental, including, but not limited to, deaths apparently caused or contributed to by thermal, traumatic, chemical, electrical, or radiational injury, or a complication of any of them, or by drowning or suffocation, or as a result of domestic violence as defined in the Illinois Domestic Violence Act of 1986; (b) A death due to a sex crime; (c) A death where the circumstances are suspicious, obscure, mysterious, or otherwise unexplained or where, in the written opinion of the attending physician, the cause of death is not determined; (d) A death where addiction to alcohol or to any drug may have been a contributory cause; or (e) A death where the decedent was not attended by a licensed physician; shall go to the place where the dead body is and take charge of the same and shall make a preliminary investigation into the circumstances of the death.
+
+Agency case number passage in the same section, as fetched: when the coroner or medical examiner finds the cause of death is due to homicidal means, specimens are collected, and "the police agency shall submit the specimens using the agency case number to a National DNA Index System (NDIS) participating laboratory within this State, such as the Illinois State Police, Division of Forensic Services, for analysis."
+Source note at the end of the section as fetched: (Source: P.A. 102-538, eff. 8-20-21; 102-982, eff. 7-1-23; 103-154, eff. 6-30-23; 103-842, eff. 1-1-25.)
+
+Finding supported: Illinois law requires the coroner to investigate a sudden or violent death, so a coroner case file of that kind exists as a record system, and the statute itself uses an agency case number as the key for laboratory submission of homicide specimens. This is background about the record system only. It is not a number for this case. Sections 3 and 4.

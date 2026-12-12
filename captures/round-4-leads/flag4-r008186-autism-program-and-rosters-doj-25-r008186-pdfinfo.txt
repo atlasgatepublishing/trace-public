@@ -1,0 +1,24 @@
+Source file: /home/hatch/workspace/goals/sangamon-county-sheriff-foia-batches-jail-and-doj-agreement/files/doj-evidence-pack-2026-12-04/doj-25-r008186-autism-program-and-rosters.pdf
+Source size bytes: 1113844
+Source MD5: ce52b69c058974abbf4f3d6372406123
+Capture date: 2026-12-09 20:45 CST
+Command: pdfinfo <file> ; pdfinfo -meta <file>
+---
+CreationDate:    Mon Nov 30 20:50:44 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           36
+Encrypted:       no
+Page size:       792 x 612 pts (letter)
+Page rot:        270
+File size:       1113844 bytes
+Optimized:       no
+PDF version:     1.4
+
+--- pdfinfo -meta (XMP) ---
+(no XMP metadata stream output)

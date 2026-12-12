@@ -1,0 +1,8 @@
+Capture note, Sublane A, Round 7. Fetched 2026-12-09 (browser.open, page crawled 2026-12-10 02:46 UTC).
+URL: https://the-toast.net/people/william-henton/
+Source: the-toast.net, a commercial people search aggregator. Label for everything on this page: alleged in a source, unverified. Phone numbers and email addresses shown on the page are not reproduced in this capture or in the report.
+
+Entry relied on, verbatim in substance:
+"William F Henton, 64, Rochester, IL. William Henton was born on August 22, 1962. His age is 64. ... Based on public records, this person has 3 family members. 71 Camelot Dr, Rochester, IL, 62563 Current. (second phone shown) 2017 to 2022."
+
+Use in report: aggregator only. It places a William F. Henton, stated age 64 and stated birth date August 22, 1962, at 71 Camelot Dr, Rochester, as a current address. It does not state an occupation, an employer, or any relationship wording for Andrew, Matthew, or David on the part of the page fetched.

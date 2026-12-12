@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: Illinois Newspaper Project, How the INP Began
+Source URL: https://www.library.illinois.edu/illinoisnewspaperproject/how-the-inp-began/
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+The INP began in 1987 as part of the United States Newspaper Program, to identify, catalog, and preserve American newspapers. Staffed by the Illinois State Historical Library, the Chicago Historical Society, and the University of Illinois. It hosts a web based searchable database, the Illinois Newspaper Directory, of all newspapers discovered and preserved through the project. Supports lane Section 1A, authority 1.

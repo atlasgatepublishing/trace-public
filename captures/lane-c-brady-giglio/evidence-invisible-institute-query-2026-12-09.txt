@@ -1,0 +1,21 @@
+Lane C direct query of Invisible Institute CSV, run Dec 9, 2026
+Source file (read only): ~/workspace/taylorville-full-sweep-2026-12-04/round3/S-sa-cases/evidence/P5-brady_giglio_cleaned.csv
+Total rows excluding header: 1094. Columns: n, id, role, cty, dept, d, dk, cat, src, st, ag, cc
+
+Henton searches (full text, all fields, case insensitive):
+henton: 0 hits
+andrew henton: 0 hits
+andrew j. henton: 0 hits
+a. henton as name variant: no Henton row (string search is not meaningful alone; name field search also 0)
+
+County who placed on Brady List (cty) split contains Sangamon: 6 rows
+1. William Wichern, ILETSB 65104935, cty "Bond, Fayette, Morgan, Sangamon, Washington", dept Illinois Department of Natural Resources, date Sept. 18, 2015, cat Credibility/Bias Issue, src Letter, st Active, ag Illinois Dept of Natural Resources, cc Multiple
+2. Grant Peterson, ILETSB 65075161, cty Sangamon, dept Riverton, date blank, cat No Reason Listed, src List, st Decertified, ag blank, cc blank
+3. James Foxx, ILETSB 65136591, cty Sangamon, dept Springfield, date blank, cat No Reason Listed, src List, st Active, ag Springfield Police Dept, cc Sangamon
+4. Rhet Spengel, ILETSB 65092259, cty Sangamon, dept Springfield, date blank, cat No Reason Listed, src List, st Inactive, ag blank, cc blank
+5. Travis Koester, ILETSB 65052667, cty Sangamon, dept Sangamon Co. Sheriff, date blank, cat No Reason Listed, src List, st Active, ag Sangamon County Sheriff's Office, cc Sangamon
+6. Tricia Langan, ILETSB 65003937, cty Sangamon, dept Riverton, date blank, cat No Reason Listed, src List, st Inactive, ag blank, cc blank
+
+Additional rows with Sangamon in any field (not in cty=Sangamon set):
+- Sean Grayson, ILETSB 65149298, cty Christian, dept Sangamon Co. Sheriff, date 2024, cat Criminal Conviction, src Letter, st Inactive
+- Nicholas Gartner, ILETSB 65033106, cty Kendall, dept Aurora, date 2004, cat Complaint, src List, st Active, ag Secretary of State Police, cc Sangamon (current county only)

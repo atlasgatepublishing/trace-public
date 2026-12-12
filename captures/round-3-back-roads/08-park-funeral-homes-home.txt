@@ -1,0 +1,12 @@
+CAPTURE HEADER
+Source: Park Funeral Homes, Inc., home page, parkfuneralhomesinc.com
+Source URL: https://parkfuneralhomesinc.com/
+Capture date: December 9, 2026
+Capture method: Full page text fetch, December 9, 2026. Direct download of the same URL timed out with no data in this pass, so this text fetch is the capture of record. A PDF print of this capture is filed beside this text file.
+Finding supported: Wilson Park Funeral Home, Rochester, is the firm's Rochester home at 200 East Main Street, Rochester, IL 62563, family owned and operated. No Lipskis obituary page was found on the firm's own site in the lane's searches, and none is shown on this home page capture.
+
+PAGE TEXT AS PUBLISHED
+
+Park Funeral Homes, Inc. provides funeral & cremation services. Park Funeral Homes, Inc. is family-owned and operated, providing individualized funeral services designed to meet the needs of each family.
+122 Years of Family Service and Care to the Central Illinois Community, 1904 - 2026.
+Locations listed: Wilson Park Funeral Home - Rochester, 200 East Main Street, Rochester, IL 62563; Fullenwider-Park Funeral Home - Illiopolis, 432 Seventh Street, Illiopolis, IL 62539; Fullenwider-Park Funeral Home Mechanicsburg, 200 South Church Street, Mechanicsburg, IL 62545.

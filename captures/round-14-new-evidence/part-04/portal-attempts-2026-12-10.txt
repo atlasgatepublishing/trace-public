@@ -1,0 +1,50 @@
+LANE G PORTAL ATTEMPTS, December 10, 2026 (America/Chicago)
+Method: one browser text fetch attempt per portal landing, plus widened public routes (official county pages that link the portals, search engine indexes, and Wayback payloads). No login, no subscription service, no payment, nothing sent. Tapestry was not used (pay per search). Laredo was not used (account based).
+
+1. Sangamon County Recorder, Free Data Search (Fidlar Direct Search)
+Attempt: browser open of https://ilsangamon.fidlar.com
+Result: FAILED. HTTP 403, access denied, returned to the text fetch. No search could be submitted.
+Widened route run: the Recorder's own Land Records Search page loaded in full (see item 6 below). It confirms the Free Data Search link, describes it as "Land Records Data Only Search - No Images", and confirms data and document images from 1982 to present, deed books scanned back to February 16, 1901, and indexed deed records from 1950 through 1969.
+Status: WALLED. Device pass in LANE-REPORT.md.
+
+2. Sangamon County Circuit Clerk portal (Clericus Magnus / eMagnus Lite public view)
+Attempt: browser open of https://records.sangamoncountycircuitclerk.org/sccc/Home.sc
+Result: FAILED. Page fetch timed out, no HTTP status returned. This matches the established finding across rounds that the court portal refuses cloud browsers.
+Widened route run: the Circuit Clerk's own Records Lookup page loaded in full (sangamoncountycircuitclerk.org/records/records-lookup/). Documented from that page: registration is NOT required; adoption, juvenile, mental health, impounded, sealed, and expunged cases are unavailable by court order; search modes are Search By Name, Search by Case Number, and Search by Filing Date, all linking to clericusmagnus.com; name search tips state less is more, for example "Doe, John". Main phone 217 753-6674 as shown on the page.
+Status: WALLED for all name searches. Device pass in LANE-REPORT.md.
+
+3. Sangamon County property tax portal
+First attempt: the older URL https://tax.sangamonil.gov/pt/search/commonsearch.aspx?mode=address returned HTTP 404.
+Widened route run: the current portal loaded in full at https://tax.sangamonil.gov/SangamonCountyWeb/app/searchByParcelNumber.action , title as shown "Search for Parcels". Documented from that page: search by parcel number (11 digits, 5th digit usually zero, no spaces or dashes required), owner name (last name then first name), house number, direction, street name, and city; a complete parcel number or an owner name alone is enough; results over 300 are refused with a request to refine; after a parcel is found, the Action drop down opens the tax and assessment functions. The form itself is interactive and no parcel search could be submitted by text fetch.
+Status: LANDING CAPTURED AS TEXT, SEARCH WALLED. Device pass in LANE-REPORT.md.
+
+4. Sangamon County GIS Tax Parcel Viewer
+Attempt: browser open of https://gismaps.co.sangamon.il.us/tpv/
+Result: LOADED as text, title as shown "Parcel Viewer". The text carries the viewer's controls only: search modes Parcel Number, Parcel Address, Parcel Owner, Subdivision, and Clicking on Map, plus Create Property Report and Create Property Map functions. No parcel could be selected and no parcel record returned by text fetch; the map itself is interactive.
+Widened route run: the viewer's own help page was returned by web search (gismaps.co.sangamon.il.us/tpv/help.htm), documenting that a parcel number search takes 10 to 11 numeric digits with no spaces or punctuation, that a found parcel is highlighted and an information box shows PIN, owner name, and address, and that owner search is entered last name first.
+Status: LANDING CAPTURED AS TEXT, SEARCH WALLED. Device pass in LANE-REPORT.md.
+
+5. Park Funeral Homes obituary search
+Attempt: browser open of https://www.parkfuneralhomesinc.com/obituaries
+Result: LOADED in part, title as shown "Most Recent Obituaries | Park Funeral Homes, Inc." The fetched text carries only the collection description: a collection of obituaries for Rochester, Illiopolis, and Mechanicsburg. Individual listings are script rendered and did not return; the site search could not be submitted by text fetch.
+Widened route run: web search site restricted queries for the domain and the family surnames, already run in Lane CK (no results) and not repeated as a negative here beyond that carry.
+Status: LANDING CAPTURED AS TEXT, SEARCH WALLED. Device pass in LANE-REPORT.md.
+
+6. Sangamon County Recorder, Land Records Search page (widened route for item 1)
+Attempt: browser open of https://sangamonil.gov/departments/m-r/recorder/land-records-search
+Result: LOADED in full, title as shown "Land Records Search". Text as in item 1 above. Outlinks as shown: Tapestry (a charge per search), Laredo (account based), Free Data Search at ilsangamon.fidlar.com, Property Tax Search, and GIS.
+
+7. Rochester Public Library District, History Pin page (live)
+Attempt: browser open of https://www.rochesterlibrary.org/history-pin/
+Result: LOADED in full, title as shown "History Pin - Rochester Public Library District". Documented from the page: the library is adding pins of Rochester history to a HistoryPin map, seeks patron photos with date and location, and the pin map itself is an embedded interactive map; pin level text did not return to the text fetch. No pin naming the victim, the restaurant, or Rochester Station appears in the fetched page text.
+Widened routes run: the Wayback 2015 capture of the same page and its comment feed (evidence, both with no case term), and a web search for the HistoryPin collection, which returned only the library page itself.
+
+8. Rochester Historical Preservation Society site (live)
+Attempt: browser open of https://www.rochesterhistoricalsociety.org/about-us
+Result: FAILED. Network error, DNS, timeout, or connection refused, no HTTP status. This matches Lane CK's Site Unavailable finding for the live site.
+Widened route run: full Wayback CDX for the domain and Wayback payloads for the About Us page, both newsletters index pages, and three newsletter PDFs (evidence). The About Us payload carries the society founding passage naming Mel Creviston (Documented as to what the page states; carried from Lane CK and rechecked in the payload in this lane).
+
+9. Rochester library catalog (Polaris, Aspen Discovery, SHARE)
+Attempt: no catalog session is reachable by text fetch; the library homepage navigation and catalog links do not render to a text fetch (Lane CK, carried).
+Widened routes run: libraries.org technology profile (Reported: Polaris 2012, Aspen Discovery 2024, carried from Lane CK); the library's own strategic plan PDF returned by web search, which states the library is a SHARE consortium member; the Illinois Center for the Book author record for Raymond Bruzan, which gives the Bruzan book's ISBN 9780999314609 and OCLC 1006913049; a WorldCat holdings search for that OCLC number, which returned no usable holdings list in search text. No route returned a Rochester Public Library District holding line for the Bruzan book.
+Status: WALLED. Device pass in LANE-REPORT.md.

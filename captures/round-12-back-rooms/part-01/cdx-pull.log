@@ -1,0 +1,47 @@
+PULL rochesteril.org 03:52:47
+DONE rochesteril.org lines=14 bytes=11832
+PULL rochesterilpolice.com 03:52:54
+DONE rochesterilpolice.com lines=1138 bytes=179776
+PULL rochester.illinois.gov 03:53:39
+DONE rochester.illinois.gov lines=14 bytes=11832
+PULL sangamonil.gov 03:53:46
+DONE sangamonil.gov lines=15157 bytes=2572330
+PULL sangamoncounty-sheriff.com 03:54:08
+DONE sangamoncounty-sheriff.com lines=332 bytes=56270
+PULL sheriff.co.sangamon.il.us 03:54:49
+DONE sheriff.co.sangamon.il.us lines=228 bytes=30188
+PULL cashfortips.us 03:55:00
+DONE cashfortips.us lines=5920 bytes=886177
+PULL giglio-bradylist.com 03:55:42
+DONE giglio-bradylist.com lines=112408 bytes=16356983
+PULL sj-r.com 03:56:50
+DONE sj-r.com lines=7 bytes=160
+PULL wcia.com 03:57:52
+DONE wcia.com lines=1096404 bytes=184621474
+PULL spearpoint.us 04:07:54
+DONE spearpoint.us lines=7 bytes=160
+PULL spearpointtactics.com 04:08:55
+DONE spearpointtactics.com lines=3 bytes=298
+PULL therochesterstation.com 04:09:35
+DONE therochesterstation.com lines=3 bytes=312
+PULL legacy.com 04:10:25
+DONE legacy.com lines=1017619 bytes=161295897
+PULL anchor.fm 04:20:27
+DONE anchor.fm lines=1846406 bytes=340646928
+PULL open.spotify.com 04:30:28
+DONE open.spotify.com lines=7 bytes=160
+PULL isp.illinois.gov 04:31:31
+DONE isp.illinois.gov lines=7 bytes=160
+PULL ptb.illinois.gov 04:32:32
+DONE ptb.illinois.gov lines=1543 bytes=239344
+PULL ilrb.illinois.gov 04:32:55
+DONE ilrb.illinois.gov lines=591 bytes=98869
+PULL idoc.illinois.gov 04:33:12
+DONE idoc.illinois.gov lines=29862 bytes=4802521
+PULL auditor.illinois.gov 04:33:40
+DONE auditor.illinois.gov lines=21416 bytes=3796501
+PULL icjia.illinois.gov 04:35:37
+DONE icjia.illinois.gov lines=8527 bytes=1193215
+PULL data.illinois.gov 04:36:33
+DONE data.illinois.gov lines=407896 bytes=80333186
+ALLDONE

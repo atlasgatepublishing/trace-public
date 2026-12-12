@@ -1,0 +1,18 @@
+Source: https://archive.org/details/historicalencyclv2bate and https://archive.org/metadata/historicalencyclv2bate
+Capture date: December 9, 2026
+Captured by: Lane AO evidence capture pass, Atlas Gate Publishing
+
+Archive.org item page and metadata record
+Identifier: historicalencyclv2bate
+Title: Historical encyclopedia of Illinois
+Volume: v.2
+Creator: Bateman, Newton, 1822-1897; Selby, Paul, 1825-1913; Cunningham, Joseph O. (Joseph Oscar), 1830-1917
+Publisher: Chicago : Munsell Pub. Co.
+Date in metadata: 1905, with copyright evidence stating stated date is 1905
+Language: eng
+Possible copyright status: NOT_IN_COPYRIGHT
+Sponsor: University of Illinois Urbana-Champaign
+Contributor: University of Illinois Urbana-Champaign
+Mediatype: texts
+Description: 2 v. (1060 p.) : 29 cm
+Identifier-access: http://www.archive.org/details/historicalencyclv2bate

@@ -1,0 +1,12 @@
+TEXT CAPTURE (not a screenshot)
+Source: RadioReference Wiki, Sangamon County (IL) Unit Designators
+Source URL: https://wiki.radioreference.com/index.php/Sangamon_County_(IL)_Unit_Designators
+Captured: December 9, 2026
+Method: browser text fetch. The relevant unit list section is saved below. The full page also lists Sheriff codes, EMS, and fire agencies.
+
+Sangamon County Units List. Below are the units dispatched by the Sangamon County Sheriff's Office.
+Sangamon County Sheriff's Office: 1-12 Command Staff; 100s First Shift Units; 200s Second Shift Units; 300s Third Shift Units; 400s Detective Bureau; 510s Deputies in Field Training; 505, 507 DUI Patrol Units; 520-523 Prisoner Transport Units; 542-545 Civil Process Units; 550-551 Mechanics.
+Other Sangamon County Departments: 500-589 Sangamon County Department of Public Health (Animal Control); PB01-PB25 Probation; 900 Sangamon County Coroner.
+Rural Police, Unit Designators: Auburn 600-609; Buffalo-Mechanicsburg 610-619; SIU Medicine 620-629; Divernon 630-639; Grandview 640-649; Illiopolis 650-659; Jerome 660-669; Leland Grove 670-679; Loami 680-689; Lincoln Land Community College 690-699; New Berlin 700-709; Pawnee 710-719; Pleasant Plains 720-729; Riverton 730-739; Rochester 740-749; Sherman 750-759; Southern View 760-769; Spaulding 770-779; Thayer 780-789; Williamsville 790-799.
+
+Finding supported: Rochester Police unit numbers run 740 to 749. A department unit range, not a case number. Section 6.

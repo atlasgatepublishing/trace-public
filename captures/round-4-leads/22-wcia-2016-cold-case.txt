@@ -1,0 +1,8 @@
+TEXT CAPTURE (not a screenshot)
+Source: WCIA, Cold case of murder reopened, June 29, 2016
+Source URL: https://digital-stage.wcia.com/news/cold-case-of-murder-reopened/amp/
+Capture date: December 9, 2026
+Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
+
+Captured content, key lines:
+SANGAMON COUNTY. Authorities are investigating a cold case of murder. It happened July 25, 2013, about 9:40 pm, on Willimantic Drive, in Rochester. Norma Lipskis was found dead, cause of death head injuries from blunt force trauma, weapon never determined. Anyone with information is asked to call Crime Stoppers, $5,000 reward. Published June 29, 2016, updated June 30, 2016 in the lane's account. Supports lane Section 3B: the only broadcast item found, and it is from 2016, not 2013.

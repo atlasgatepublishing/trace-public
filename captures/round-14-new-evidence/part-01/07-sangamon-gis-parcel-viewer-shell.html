@@ -1,0 +1,1975 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="X-UA-Compatible" content="IE=8,IE=9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Cache-control" content="No-Cache">
+  <title>Parcel Viewer</title>
+  <link rel="shortcut icon" href="images/taxparcel.ico" />
+<!--  <link id="stylesheet" href='http://serverapi.arcgisonline.com/jsapi/arcgis/3.3/js/dojo/dojox/mobile/themes/iPhone/iPhone.css'
+    rel='stylesheet' />-->
+  <link href="styles/taxParcel.css" rel="stylesheet" type="text/css" />
+  <link href="styles/measurement.css" rel="stylesheet" type="text/css" />
+  <link href="https://serverapi.arcgisonline.com/jsapi/arcgis/3.3/js/dojo/dijit/themes/claro/claro.css" rel="stylesheet">
+  <link href="styles/claroFix.css" rel="stylesheet" type="text/css" />
+  <link href="styles/tabBar.css" rel="stylesheet" type="text/css" />
+  <link href="https://serverapi.arcgisonline.com/jsapi/arcgis/3.3/js/esri/css/esri.css" rel="stylesheet" type="text/css">
+
+  <link rel="stylesheet" id="dynamicStyleSheet" />
+  <link rel="apple-touch-icon" href="images/taxparcel.png" />
+  <script type="text/javascript">
+    // this works when not incuding default.htm
+    var jspath = location.pathname.replace(/\/[^/]+$/, '') + "js";
+    if (jspath.indexOf("/js") == -1) {
+      // this works when the default.htm IS included (feb 2013)
+      jspath = location.pathname.replace(/\/[^/]+$/, '') + "/js";
+    }
+    var djConfig = {
+      parseOnLoad: true,
+      mblHideAddressBar: false,
+      modulePaths: {"js": jspath }
+    };
+  </script>
+  <script src="https://serverapi.arcgisonline.com/jsapi/arcgis/3.3compact/" type="text/javascript"></script>
+  <!--<script type="text/javascript" src="http://serverapi.arcgisonline.com/jsapi/arcgis/?v=3.1compact"></script>-->
+  <script src="js/modernizr-2.5.3.js" type="text/javascript"></script>
+  <script src="js/basemapGallery.js" type="text/javascript"></script>
+  <script src="js/utils.js" type="text/javascript"></script>
+  <script src="js/locator.js" type="text/javascript"></script>
+  <script src="js/parsewebmap.js" type="text/javascript"></script>
+  <script src="js/sangamon_locator.js" type="text/javascript"></script>
+  <script src="js/sangamon_utils.js" type="text/javascript"></script>
+  <!--<script src="js/Test.js" type="text/javascript"></script>-->
+  <!--<script type='text/javascript' src='js/jsapi_vsdoc_v3.js'></script>-->
+  <script type="text/javascript">
+   
+    dojo.require("esri.map");
+    dojo.require("esri.tasks.geometry");
+    dojo.require("esri.tasks.query");
+    dojo.require("esri.tasks.gp");
+    dojo.require("esri.tasks.locator");
+    dojo.require("esri.tasks.find");
+    dojo.require("esri.tasks.PrintTask");    //sangamon
+    dojo.require("esri.layers.agsdynamic");    //sangamon
+    dojo.require("esri.layers.FeatureLayer");
+    dojo.require("esri.toolbars.draw");
+    dojo.require("dojox.mobile.parser");
+    dojo.require("dojox.mobile");
+    dojo.require("dojox.mobile.TabBar");
+    dojo.require("dojox.mobile.TabBarButton");
+
+    dojo.require('dojox.charting.Chart2D');
+    dojo.require('dojox.charting.widget.Chart2D');
+    dojo.require('dojox.charting.Chart');
+    dojo.require("dojo.string");
+    dojo.require("dojo.date.locale");
+
+    dojo.require("js.config");
+    dojo.require("js.date");
+    dojo.require("js.InfoWindow");     //sangamon
+
+    dojo.require("dijit.layout.BorderContainer");
+    dojo.require("dijit.layout.ContentPane");
+
+    dojo.require("esri.dijit.Measurement");
+    dojo.require("dojo.number");  // required for esri.dijit.Measurement with esricompact
+    dojo.require("dijit.TitlePane"); //measure
+    var measurementDijit;
+
+    var map;
+
+    var c_TEMPLAYERID = "tempLayerID";
+    var c_TEMPPARCELLAYERID = "tempParcelLayerID"
+    var c_TAXPARCELLAYERID = "taxParcelLayer";
+    var jimw;
+        
+    var defaultSymbol;
+
+    var isMobileDevice = false;
+    var isiOS = false;
+    var isBrowser = false;
+    var isTablet = false;
+
+    var layersCounter = 0; //variable to store counter for layers
+    var locator;                // Locator service
+    var mapPoint;
+    var selectedMapPoint;
+    var selectedGraphic;
+    var tb, drawTool, feedbackItem;
+    var polygonFillSymbol;
+    var neighbourhoodInformationURL;
+    var neighbourHoodLayerInfo;
+    var currentBaseMap;
+    var pdfData = {};
+    var mapScale;
+    var reportGPService;
+    var propertyReportPrice;
+    var propertyMapPrice;
+    var webMapId;
+    var feedbackAttributes;
+    var datePattern;
+    var infoWindowHeader;
+    var downloadSpeed;
+    var broadBandService;
+    var feedbackLayer;
+    var layers;
+    var currency;
+    var paypalcurrency;
+    var baseMapLayers;
+    var mapSharingOptions;
+    var infoWindowContent;
+    var draw = false;
+    var selectedParcel;
+    var selectedFeature;
+    var parcelAttributeID;
+    var showNullValueAs;
+    var selectedAddressColor;
+    var taxParcelId;
+    var tabHandle;
+    var geolocatedImage;
+    var zoomLatLongExtremes;
+
+    // sangamon
+    var sharePIN;
+    var sangamonObject;  // settings from config.js
+    var pointMarkerSymbol;
+    var printTask = null;
+    var activeSearchTable = "tblAddressSearch";
+    var broadBandDisplay;  // true/false to query and show BroadBand info
+    var neighborhoodDisplay;  // true/false to query and show Neighborhood info
+    var browserExpandFactor; // utils.GetBrowserMapExtent()
+    var mobileExpandFactor;
+
+    var parcelTablePINField;
+    var parcelPolygonPINField;
+    var parcelPointsPINField;
+    var condoPINField;
+    var condoPOLYGONPINField;
+    var parcelPointsPOINTTYPEField;
+
+    var urlQueryPIN = null;
+
+    // worakround for mobile firing mouseup when panning
+    var panStartPoint = null;
+    var panLength = 0;
+    //feb8
+    var cityTruncateTo3Field = null;
+    //feb15
+    var mapLODS;
+    var showSplash = true;
+
+
+    //-------------------------------------------------------------------------
+    function init() {
+      console_log("init()");
+      try {
+        window.onkeydown = function (e) {
+          return !((e.keyCode == 9) || (e.keyCode == 13));
+        };
+
+        if (!Modernizr.geolocation) {
+          dojo.byId("tdGPS").style.display = "none";
+        }
+
+        dojo.xhrGet({
+          url: "errorMessages.xml",
+          handleAs: "xml",
+          preventCache: true,
+          load: function (xmlResponse) {
+            messages = xmlResponse;
+          }
+        });
+
+        esriConfig.defaults.io.proxyUrl = "proxy.ashx";        //Setting to use proxy file
+        esriConfig.defaults.io.alwaysUseProxy = true;
+        esriConfig.defaults.io.timeout = 180000;    //esri request timeout value
+        esriConfig.defaults.io.postLength = 512;
+
+        try {
+          var responseObject = new js.config();
+
+          propertyReportPrice = responseObject.PropertyReportPrice;
+          propertyMapPrice = responseObject.PropertyMapPrice;
+          webMapId = responseObject.WebMapId;
+          feedbackAttributes = responseObject.FeedbackAttributes;
+          datePattern = responseObject.DatePattern;
+          infoWindowHeader = responseObject.InfoWindowHeader;
+          infoWindowContent = responseObject.InfoWindowContent;
+          downloadSpeed = responseObject.DownloadSpeed;
+          broadBandService = responseObject.BroadBandService;
+          feedbackLayer = responseObject.FeedbackLayer;
+          layers = responseObject.Layers;  // an array, now an object sangamon
+          currency = responseObject.Currency;
+          paypalcurrency = responseObject.PayPalCurrencyCode;
+          baseMapLayers = responseObject.BaseMapLayers;
+          mapSharingOptions = responseObject.MapSharingOptions;
+          parcelAttributeID = responseObject.ParcelIdAttribute;
+          showNullValueAs = responseObject.ShowNullValueAs;
+          selectedAddressColor = responseObject.SelectedAddressColor;
+          taxParcelId = responseObject.TaxParcelId;
+          dojo.byId("taxParcelIdMap").innerHTML = taxParcelId;
+          dojo.byId("TaxParcelIdReport").innerHTML = taxParcelId;
+          geolocatedImage = responseObject.GeolocatedImage;
+
+          //sangamon
+          sangamonObject = responseObject.SangamonOptions;
+          browserExpandFactor = responseObject.BrowserExpandFactor; //utils
+          mobileExpandFactor = responseObject.MobileExpandFactor;   //utils
+          zoomLatLongExtremes = responseObject.ZoomLatLongExtremes;
+
+          parcelTablePINField = responseObject.ParcelTablePINField;
+          parcelPolygonPINField = responseObject.ParcelPolygonPINField;
+          parcelPointsPINField = responseObject.ParcelPointsPINField;
+          condoPINField = responseObject.CondoPINField;
+          condoPOLYGONPINField = responseObject.CondoPOLYGONPINField;
+          parcelPointsPOINTTYPEField = responseObject.ParcelPointsPOINTTYPEField
+
+          //feb8
+          cityTruncateTo3Field = responseObject.CityTruncateTo3Field;
+
+          //feb15
+          mapLODS = responseObject.LODS; //line 654
+
+          broadBandDisplay = responseObject.BroadBand_Display;
+          if (broadBandDisplay == true) {
+            dojo.byId('divBroadbandButton').style.display = 'block';
+          } else {
+            dojo.byId('divBroadbandButton').style.display = 'none';
+          }
+
+          neighborhoodDisplay = responseObject.Neighborhood_Display;
+          if (neighborhoodDisplay == true) {
+            dojo.byId('divNeighborhoodButton').style.display = 'block';
+          } else {
+            dojo.byId('divNeighborhoodButton').style.display = 'none';
+          }
+
+
+          // sangamon -- layers (from config) was an array, now an object - populate the counter variable
+          for (var key in layers) {
+            layersLength++;
+          }
+
+        } catch (ex2) {
+          alert("Error Parsing config.js\n" + ex2.message);
+          return;
+        }
+
+        if (propertyReportPrice == 0 && propertyMapPrice == 0) {
+          dojo.byId('tcShoppingCartContainer').style.display = 'none';
+          dojo.byId("divShareContainer").style.right = "20px";
+        }
+
+        var userAgent = window.navigator.userAgent;
+
+        if (userAgent.indexOf("iPhone") >= 0 || userAgent.indexOf("iPad") >= 0) {
+          isiOS = true;
+        }
+
+        if (userAgent.indexOf("Android") >= 0 || userAgent.indexOf("iPhone") >= 0) {
+          isMobileDevice = true;
+          console_log("Load styles/mobile.css");
+          dojo.byId('dynamicStyleSheet').href = "styles/mobile.css";
+          dojo.byId('divSplashContent').style.fontSize = "15px";
+          // show the show/hide button for SearchBy
+          dojo.byId('trSearchBy').style.display = 'block';
+        }
+        else if (userAgent.indexOf("iPad") >= 0) {
+          isTablet = true;
+          console_log("Load styles/tablet.css");
+          dojo.byId('dynamicStyleSheet').href = "styles/tablet.css";
+          dojo.byId('divSplashContent').style.fontSize = "14px";
+        }
+        else {
+          isBrowser = true;
+          console_log("Load styles/browser.css");
+          dojo.byId('dynamicStyleSheet').href = "styles/browser.css";
+          dojo.byId('divSplashContent').style.fontSize = "11px";
+        }
+        
+        if (isMobileDevice == true) {
+          dojo.byId('divSidePanel').style.display = 'none';
+          
+          // sagamon
+          //dojo.byId('divAddressResultContainer').appendChild(dojo.byId('tblAddressSearch'));
+          dojo.byId('divAddressResultContainer').appendChild(dojo.byId(activeSearchTable));
+
+          // stuff the LongLat dialog into the mobile container
+          dojo.byId('divLongLatContent').appendChild(dojo.byId('divLongLat'));
+          // set visible
+          dojo.byId('divLongLat').style.display = "block";
+
+          // stuff the LongLat dialog into the mobile container
+          dojo.byId('divPrintContent').appendChild(dojo.byId('divPrint'));
+          // set visible
+          dojo.byId('divPrint').style.display = "block";
+
+          dojo.byId('divAddressContainer').style.display = "none";
+          dojo.replaceClass("divAddressContainer", "", "opacityHideAnimation");
+          //sangamon 
+          //dojo.byId("tdHelp").style.display = "none";
+          dojo.byId('divSplashScreenDialog').style.width = "95%";
+          dojo.byId('divSplashScreenDialog').style.height = "95%";
+          dojo.byId('divParcelInformation').style.display = "block";
+          dojo.byId('divParcelInformation').className = "";
+          dojo.byId('divFeatureInformation').style.display = "none";
+          dojo.byId('divFeatureInformation').className = "";
+          dojo.byId("lblAppName").style.display = "none";
+          dojo.byId("lblAppName").style.width = "80%";
+          dojo.byId("divLogo").style.display = "none";
+          dojo.byId("tblLayers").style.display = "none";
+          //dojo.byId("tdBaseMap").style.display = "none"; //sangamon dont show Layers button
+          dojo.byId("imgBaseMap").src = "images/layers.png";
+
+          // the button doesnt show in mobile because class=tdMobileHeader
+          dojo.byId('tpMeasurement').style.display = "none"; 
+        }
+        else {
+          //sagamon
+          //dojo.byId('divAddressSearch').appendChild(dojo.byId('tblAddressSearch'));
+          dojo.byId('divAddressSearch').appendChild(dojo.byId(activeSearchTable));
+
+          dojo.byId('divSplashScreenDialog').style.width = "350px";
+          dojo.byId('divSplashScreenDialog').style.height = "290px"; //290
+          dojo.byId("divLogo").style.display = "block";
+
+          reportGPService = new esri.tasks.Geoprocessor(responseObject.ReportGPServiceURL);
+
+          // show or hide the measurement button at startup
+          dojo.byId('tdMeasurement').style.display = (sangamonObject.measurementEnabled == true) ? 'block' : 'none';
+          
+          var table = document.createElement("table");
+          table.style.width = "100%";
+          var tBody = document.createElement("tbody");
+          table.appendChild(tBody);
+          table.cellSpacing = 0;
+          table.cellPadding = 0;
+          for (var i = 0; i < responseObject.ReportLayouts.length; i++) {
+            var tr = document.createElement("tr");
+            tBody.appendChild(tr);
+            var td = document.createElement("td");
+            td.style.height = "25px";
+            td.style.paddingLeft = "5px";
+            td.align = "left";
+            td.style.borderBottom = "1px solid white";
+            td.style.cursor = "pointer";
+            td.innerHTML = responseObject.ReportLayouts[i].DisplayText;
+            td.setAttribute("value", responseObject.ReportLayouts[i].Value)
+            td.onclick = function () {
+              dojo.byId('txtSelectedLayout').value = this.innerHTML;
+              dojo.byId('txtSelectedLayout').setAttribute("layout", this.getAttribute("value"));
+
+              dojo.byId('divSelectedLayout').style.display = "none";
+            }
+            tr.appendChild(td);
+          }
+          dojo.byId('divlayoutContent').appendChild(table);
+        }
+
+        // if url PIN argument present, don't show splash screen (feb 2013)
+        if (GetQuerystring('pin') != "") {
+          ShowProgressIndicator();
+          HideSplashScreenMessage();
+          showSplash = false;
+        }
+
+     if (GetQuerystring('extent') != "") {
+          ShowProgressIndicator();
+          HideSplashScreenMessage();
+          showSplash = false;
+        }
+
+
+        dojo.addClass(dojo.byId('divSplashScreenDialog'), "divSplashScreenDialogContent");
+
+        dojo.byId('lblAppName').innerHTML = responseObject.ApplicationName;
+
+        dojo.byId('imgApplication').src = responseObject.ApplicationIcon;
+
+        if (showSplash == true) {
+          dojo.replaceClass("divSplashScreenDialog", "showContainer", "hideContainer");
+          dojo.byId('divSplashContent').innerHTML = responseObject.SplashScreenMessage.replace("XXXPROXYXXX", (esriConfig.defaults.io.alwaysUseProxy) ? "Proxy":"No Proxy");
+          //SetHeightSplashScreen();
+        }
+
+        //sangamon
+        var infoWindow = new js.InfoWindow({
+          domNode: dojo.create("div", null, dojo.byId("map"))
+        });
+
+        //sangamon
+        //var infoWindow = new esri.dijit.InfoWindow({
+        //  domNode: dojo.create("div", null, dojo.byId("map"))
+        //});
+
+        //feb8
+        var initialExtentParts = responseObject.DefaultExtent.split(','); //delimited string
+        //var initialExtentParts = zoomLatLongExtremes; // array
+        var initialWKID = new esri.SpatialReference({ "wkid": responseObject.DefaultWKID })
+        var initialExtent = new esri.geometry.Extent(parseFloat(initialExtentParts[0]),
+                                               parseFloat(initialExtentParts[1]),
+                                               parseFloat(initialExtentParts[2]),
+                                               parseFloat(initialExtentParts[3]),
+                                               initialWKID);
+
+        //feb15 fix for aerial 2011 - add lods option
+        map = new esri.Map("map", { 
+          slider: true,
+          infoWindow: infoWindow,
+          extent: initialExtent,
+          lods: mapLODS,
+          sliderStyle: 'large'
+        });
+
+        geometryService = new esri.tasks.GeometryService(responseObject.GeometryService);
+
+        CreateBaseMapComponent();
+
+        //sangamon old search  dojo.byId("txtAddress").value = responseObject.LocatorDefaultAddress;
+
+        // sagamon pin/name query
+        dojo.byId("txtPIN").value = responseObject.LocatorDefaultPIN;
+        dojo.byId("txtNAME").value = responseObject.LocatorDefaultNAME;
+        dojo.byId("txtADDRESS").value = responseObject.LocatorDefaultADDRESS;
+        dojo.byId("txtSUBDIV").value = responseObject.LocatorDefaultSUBDIV;
+
+        //feb8 method to force extent
+        dojo.connect(map, "onExtentChange", utils_ConstrainExtent);
+
+        dojo.connect(map, "onLoad", function () {
+          console_log("Map.onLoad()");
+
+          //call 
+          MapInitFunction();
+
+          var mapExtent = responseObject.DefaultExtent.split(',');
+          var extent = GetQuerystring('extent');
+          if (extent != "") {
+            mapExtent = extent.split(',');
+          }
+
+          var pin = GetQuerystring('pin');
+          if (pin != "") {
+            if (pin.length == 10) {
+              urlQueryPIN = "0" + pin;
+            } else if (pin.length == 11) {
+              urlQueryPIN = pin;
+            } else {
+              alert("Invalid PIN Argument.  Must be 10 or 11 digits.");
+            }
+          }
+          var objectId = GetQuerystring('objectId');
+          if (objectId != "") {
+            LocateParcelonMap(unescape(objectId));
+            return;
+          }
+          mapExtent = new esri.geometry.Extent(parseFloat(mapExtent[0]),
+                                               parseFloat(mapExtent[1]),
+                                               parseFloat(mapExtent[2]),
+                                               parseFloat(mapExtent[3]),
+                                               map.spatialReference);
+          map.setExtent(mapExtent);
+        });
+
+        dojo.connect(dojo.byId('help'), "onclick", function () {
+          window.open(responseObject.HelpURL);
+        });
+
+        tb = new esri.toolbars.Draw(map);
+        dojo.connect(tb, "onDrawEnd", finishDrawingFeedback);
+
+        drawTool = esri.toolbars.Draw.POLYGON;
+        polygonFillSymbol = new esri.symbol.SimpleFillSymbol(esri.symbol.SimpleFillSymbol.STYLE_SOLID,
+                                                           new esri.symbol.SimpleLineSymbol(esri.symbol.SimpleLineSymbol.STYLE_DASHDOT,
+                                                                                            new dojo.Color([255, 0, 0]), 2),
+                                                           new dojo.Color([255, 190, 190, 0.25]));
+
+        //sangamon
+        pointMarkerSymbol = new esri.symbol.SimpleMarkerSymbol(esri.symbol.SimpleMarkerSymbol.STYLE_CIRCLE,
+                                                             14,
+                                                             new esri.symbol.SimpleLineSymbol(esri.symbol.SimpleLineSymbol.STYLE_SOLID,
+                                                                                              new dojo.Color([255, 255, 0]), 2),
+                                                             new dojo.Color([255, 0, 0]));
+
+
+        pdfData.isEmpty = true;
+
+        //window.moveTo(0, 0);
+        //window.resizeTo(screen.width, screen.height);
+      } catch (ex) {
+        alert("Init() Exception\n" + ex.message);
+      }
+    }
+
+    //-------------------------------------------------------------------------
+    function MapInitFunction() {
+      console_log("MapInitFunction()");
+      try {
+
+        //SetHeightSplashScreen();
+
+        if (isMobileDevice == false) {
+          window.onresize = function () { resizeHandler(); }
+        }
+
+        var mapSlider = dojo.query(".esriSimpleSlider", this.domNode);
+        if (mapSlider.length > 0) {
+          dojo.addClass(mapSlider[0], "roundedCorner");
+        }
+
+        //sangamon
+        //dojo.connect(map, "onLayerAdd", function (layer) { SetupParcelDisplayLayer(layer) });
+
+        dojo.connect(map, "onLayersAddResult", function (result) {
+          if (sangamonObject.measurementEnabled == true) {
+            measurementDijit = new esri.dijit.Measurement({
+              map: map,
+              defaultAreaUnit: eval(sangamonObject.measurementAreaUnit),
+              defaultLengthUnit: eval(sangamonObject.measurementLengthUnit)
+            }, dojo.byId('divMeasurement'));
+            measurementDijit.startup();
+          } else {
+            dojo.byId('tpMeasurement').style.display = "none";
+          }
+        });
+
+        //sangamon
+        if (sangamonObject.parcelDisplayLayer != null) {
+          var dmsl = CreateParcelDisplayLayer();
+          //map.addLayer(dmsl);
+          map.addLayers([dmsl]);
+          // renderer gets setup from SetupParcelDisplayLayer() and onLayerAdd above - req's 10.1
+        }
+
+        //sangamon if test
+        if (neighborhoodDisplay == true) {
+          var webmapDetails = GetWebMapInfo("neighborhoodKey", webMapId);
+          webmapDetails.addCallback(function (webmapInfo) {
+            neighbourHoodLayerInfo = webmapInfo.layerInfo;
+            for (var i in webmapInfo.layerInfo) {
+              var neighbourHoodLayer = new esri.layers.FeatureLayer(webmapInfo.url + "/" + webmapInfo.layerInfo[i].id, {
+                mode: esri.layers.FeatureLayer.MODE_SELECTION,
+                outFields: ["*"],
+                id: webmapInfo.layerInfo[i].id
+              });
+              //console_log("Added Neighborhood WebMap");
+              map.addLayer(neighbourHoodLayer);
+            }
+          });
+        }
+
+        HideProgressIndicator();
+
+        var gLayer = new esri.layers.GraphicsLayer();   //Adding a temporary graphics layer
+        gLayer.id = c_TEMPLAYERID;
+        map.addLayer(gLayer);
+
+        var tempParcelLayer = new esri.layers.GraphicsLayer();   //Adding a temporary graphics layer
+        tempParcelLayer.id = c_TEMPPARCELLAYERID;
+        map.addLayer(tempParcelLayer);
+
+        // sangamon added Enabled switch - dialog still can show - hide by hiding button 
+        //  button found by searching for:  src="images/comments.png"
+        if (feedbackLayer.Enabled == true) {
+          var fbLayer = new esri.layers.FeatureLayer(feedbackLayer.ServiceURL, {
+            mode: esri.layers.FeatureLayer.MODE_SNAPSHOT,
+            outFields: ["*"],
+            id: feedbackLayer.Key,
+            displayOnPan: false
+          });
+          fbLayer.setDefinitionExpression("1=2");
+          map.addLayer(fbLayer);
+        }
+
+        //sangamon
+        if (feedbackLayer.UseDomainValues == false) {
+          // use config properties versus getting from FeatureService Domain Values
+          PopulateFeedbackTypes(feedbackLayer.DomainValues, feedbackLayer.ControlId);
+        } else {
+          // start original code
+          var handle = dojo.connect(fbLayer, "onUpdateEnd",
+            function (features) {
+              for (var key in feedbackAttributes) {
+                if (feedbackAttributes[key].DomainNames) {
+                  for (var index in fbLayer.fields) {
+                    if (fbLayer.fields[index].name == key) {
+                      PopulateFeedbackTypes(fbLayer.fields[index].domain.codedValues, feedbackAttributes[key].ControlId);
+                    }
+                  }
+                }
+              }
+              dojo.disconnect(handle);
+            }
+          ); // end handle 
+          // end original code
+        } // end sangamon usedomainvalues
+
+
+        //for (var i = 0; i < layers.length; i++) {
+        for (var i in layers) {
+          if (layers[i].isDynamicMapService == true) {
+            var lastindex = layers[i].ServiceURL.lastIndexOf('/');
+            map.addLayer(CreateDynamicServiceLayer(layers[i].ServiceURL, layers[i].ServiceURL.substr(lastindex + 1),
+                                                   layers[i].Key, layers[i].isVisible, layers[i].Title));
+
+            //console_log("Adding DynamicLayer : %s", layers[i].Key);
+          } else {
+            var featureLayer = new esri.layers.FeatureLayer(layers[i].ServiceURL, {
+              mode: esri.layers.FeatureLayer.MODE_SELECTION,
+              outFields: ["*"],
+              id: layers[i].Key,
+              displayOnPan: false
+            });
+
+            if (layers[i].UseColor == true) {
+              var customLFillSymbol = new esri.symbol.SimpleFillSymbol();
+              var customFillColor = new dojo.Color(layers[i].Color);
+              customFillColor.a = Number(layers[i].Alpha);
+              customLFillSymbol.setColor(customFillColor);
+              var customRenderer = new esri.renderer.SimpleRenderer(customLFillSymbol);
+              featureLayer.setRenderer(customRenderer);
+            }
+            //console_log("Adding FeatureLayer : %s", featureLayer.id);
+            map.addLayer(featureLayer);
+          }  // end not dynamic
+        } // end for layers
+
+
+        //jun18 FixTabWidth();
+
+        // workaround for MOBILE doing query at end of pan
+        dojo.connect(map, "onPanStart", function (ext, startPoint) {
+          panStartPoint = startPoint;
+          //console_log("onPanStart");
+        });
+
+        dojo.connect(map, "onPanEnd", function (ext, endPoint) {
+          //april 29, 2013
+          if (panStartPoint != null) {
+            panLength = esri.geometry.getLength(panStartPoint, endPoint);
+          }
+          //console_log("onPanEnd");
+        });
+
+        // dojo.connect(map, "onClick", function (evt) {
+        dojo.connect(map, "onClick", function (evt) {
+
+          if (dojo.byId('tpMeasurement')) {
+            if (dojo.byId('tpMeasurement').style.display == 'block') {
+              return; // dont do Identify
+            }
+          }
+
+          if (draw == true) {
+            map.infoWindow.hide();
+            return;
+          }
+          selectedGraphic = null;
+
+          // determine if one or more dynamic layers are checked, query them
+          var checked = dojo.query('img[state = "check"]', dojo.byId('divLayers'));
+
+          if (draw == false) {
+            // none of the dynamic layers are checked so query parcels
+            //console_log("onMouseUp " + panLength.toString());
+            if ((panLength < 100) && (checked.length == 0)) {
+              _parcelPointCount = 0;
+              _parcelPolygonCount = 0;
+              _taxRecordCount = 0;
+              _activeSearchPIN = null;
+              // april 29, 2013 - next 2 lines
+              panLength = 0;
+              panStartPoint = null;
+
+              //PrintIssue
+              //var sPoint = evt.screenPoint;
+              //sPoint.x = sPoint.x - 175;
+              //var mPoint = map.toMap(sPoint);
+              //queryForParcelPolygon(null, mPoint);   //modified mouseclick
+
+              queryForParcelPolygon(null, evt.mapPoint);   //MOUSECLICK
+              return;
+
+            } else {
+              // one or more dynamic layers are checked, query them
+              if (isMobileDevice == false) {
+                dojo.byId("divParcelInformation").style.display = "none";
+                dojo.byId("divFeatureInformation").style.display = "none";
+              }
+              ShowFeatureInfoWindow(evt.mapPoint);
+            }
+          }
+          panLength = 0;
+          panStartPoint = null;
+        });               // end onclick
+
+
+        dojo.connect(map, "onExtentChange", function (evt) {
+          //console_log("Map.onExtentChange Level=%s", map.getLevel().toString());
+
+          //feb15
+          // old -- mapScale = map.getLayer(baseMapLayers[0].Key).tileInfo.lods[map.getLevel()].scale;
+          mapScale = mapLODS[map.getLevel()].scale;
+
+          if (!isOrientationChanged) {
+            if (selectedGraphic) {
+              var screenPoint = map.toScreen(selectedGraphic);
+              screenPoint.y = map.height - screenPoint.y;
+              map.infoWindow.setLocation(screenPoint);
+              return;
+            }
+          }
+          if (dojo.coords("divShareContainer").h > 0) {
+            ShareLink(false);
+          }
+
+          if (urlQueryPIN != null) {
+            try {
+              dojo.byId('divSplashScreenContainer').style.display = "none";
+              showSearchDialog("PIN");
+              // delay 500ms then fill in textbox and search
+              window.setTimeout(function () {
+                dojo.byId('txtPIN').value = urlQueryPIN;
+                doSearchBY("PIN");
+                urlQueryPIN = null; // must do this or extent chnaged will fire again!
+              }, 500);
+            } catch (ex) {
+              console_log("urlQueryPIN Error", ex);
+            }
+          }
+        }); // end onExtentChanged
+
+      } catch (ex) {
+        alert("MapInitFunction() Exception\n" + ex.message);
+      }
+    } // end mapinitfunction
+
+    function keyUp(e, searchKeyWord) {
+      var evt = e || window.event;
+      if (evt) {
+        var keyC = evt.which || evt.keyCode;
+        if (keyC == 13) {
+          doSearchBY(searchKeyWord);
+        }
+      }
+    }
+
+    dojo.addOnLoad(init);
+  </script>
+  <!--  <script src="js/infoWindow.js" type="text/javascript"></script>-->
+</head>
+<body onorientationchange="OrientationChanged();" class="claro">
+
+  <div id="mainWindow" 
+       data-dojo-type="dijit.layout.BorderContainer" 
+       data-dojo-props="design:'headline', gutters:false" 
+       style="width:100%; height:100%; padding:0px; margin:0px;">
+
+    <div id="header" 
+         data-dojo-type="dijit.layout.ContentPane" 
+         data-dojo-props="region:'top'"
+         style="height: 55px; width: 100%">
+    </div>
+
+    <div id="leftPane" 
+         data-dojo-type="dijit.layout.ContentPane" 
+         data-dojo-props="region:'left'"
+         style="height:100%; width:350px;">
+          <script language="javascript">
+            //PrintIssue - use left pane to force map to correct size, except when mobile
+            var userAgent = window.navigator.userAgent;
+            if (userAgent.indexOf("Android") >= 0 || userAgent.indexOf("iPhone") >= 0) {
+              dojo.byId('leftPane').style.width = '0px';
+            }
+         </script>
+    </div>
+
+    <div id="map" 
+         data-dojo-type="dijit.layout.ContentPane" 
+         data-dojo-props="region: 'center'"
+         style="width:100%; height:100%; margin:0;top:55px;">
+    </div>
+
+  </div>
+
+
+
+  <!-- mapView
+  <div id="mapView" style="width: 100%; height: 100%;">
+    <div id="map" style="width: 100%; height: 100%;">
+    </div>
+  </div>
+  -->
+
+  <!-- Measurement -->
+  <div id="tpMeasurement" data-dojo-type="dijit.TitlePane" 
+       data-dojo-props="title:'Measurement', closable:false, open:true" >
+    <div id="divMeasurement"></div>
+  </div>
+  
+  <!-- divLogo -->
+  <div id="divLogo" class="divLogo">
+    <table style="width: 100%;">
+      <tr>
+        <td>
+          <img id="imgApplication" class="imgApplication" src="images/logo.png" />
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- divApplicationHeader -->
+  <div class="divApplicationHeader" align="right">
+    <table cellpadding="0" cellspacing="0" class="tableHeader">
+      <tr>
+        <td id="lblAppName" class="lblAppName" align="left" style="color: White;">
+        </td>
+        <td align="right">
+          <table>
+            <tr>
+              <td align="center" align="left" id="tdsearch" class="tdHeader">
+                <img alt="Settings" src="images/locate.png" class="imgOptions" title="Search Parcel"
+                  onclick="ShowSearchPanel();" />
+              </td>
+              <td align="center" align="left" id="tdGPS" class="tdHeader">
+                <img src="images/gps.png" class="imgOptions" title="Locate" onclick="ShowMyLocation()" />
+              </td>
+              <!--  Tracy commented this out to remove the report function (Jan 15 2003)
+              <td align="center" align="left" class="tdHeaderMobile">
+                <img src="images/pdf.png" class="imgOptions" title="Create report" onclick="CreatePropertyReport();">
+              </td>
+              -->
+              <!-- sangamon-->
+              <td align="center" align="left" class="tdHeaderMobile">
+                <img src="images/gps2.png" class="imgOptions" title="Zoom to Long/Lat" onclick="ShowLongLatPanel();" />
+              </td>
+              <!-- sangamon-->
+              <td align="center" align="left" id="tdMeasurement" class="tdHeaderMobile">
+                <img src="images/Ruler2.png" class="imgOptions" title="Measurement" onclick="ShowMeasurementWidget();" />
+              </td>
+              <!--sangamon -->
+              <td align="center" align="left" class="tdHeaderMobile">
+                <img src="images/print.png" class="imgOptions" title="Print Map" onclick="ShowPrintPanel();" />
+              </td>
+              <!--<td align="center" align="left" class="tdHeaderMobile">
+                <img src="images/comments.png" class="imgOptions" title="Submit feedback" onclick="ShowFeedback();" style="display: none" />
+              </td>-->
+              <td align="center" align="left" id="tdBaseMap" class="tdHeader">
+                <img src="images/basemap.png" id="imgBaseMap" class="imgOptions" title="Switch Basemap"
+                  onclick="ShowBaseMaps();" />
+              </td>
+            <td align="center" align="left" class="tdHeader" style="display: none" >
+                <img src="images/share.png" class="imgOptions" title="Share map" onclick="ShareLink(true);" />
+              </td>
+              <td id="tcShoppingCartContainer" align="center" align="left" class="tdHeaderMobile" style="display: none" >
+                <img src="images/shop.png" title="Download Reports and Maps" class="imgOptions" onclick="ShowShoppingCartContainer();" />
+              </td>
+              <td align="center" align="left" id="help" class="tdHeader">
+                <img src="images/help.png" title="Help" class="imgOptions" />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divSplashScreenContainer -->
+  <div id="divSplashScreenContainer" class="divSplashScreenContainer" style="display: block;">
+    <!-- jimw none -->
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divSplashScreenDialog" class="hideContainer divSplashScreenDialog">
+            <table style="width: 100%;">
+              <tr>
+                <td>
+                  <div id="divSplashContainer" class="divSplashContainer" style="margin-top: 10px;">
+                    <div id="divSplashContent" class="divSplashContent">
+                    </div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <div style="width: 75px;" class="customButton" onclick="HideSplashScreenMessage();">
+                    <div class="customButtonInner">
+                      <table style="width: 100%; height: 100%;">
+                        <tr>
+                          <td align="center" valign="middle">
+                            OK
+                          </td>
+                        </tr>
+                      </table>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divAddressContainer -->
+  <div id="divAddressContainer" class=" opacityHideAnimation divAddressContainer" align="center"
+    style="display: none;">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divAddressContent" class="showContainer divAddressContent">
+            <table class="tblHeader" style="width: 100%;">
+              <tr style="height: 30px;" align="center" valign="top">
+                <td style="width: 5px;">
+                </td>
+                <td class="tdHeading" align="left" valign="middle">
+                  Search
+                </td>
+                <td style="width: 25px;">
+                  <img src="images/close.png" class="imgOptions" title="Close" onclick="HideAddressContainer();" />
+                </td>
+              </tr>
+            </table>
+            <div id="divAddressResultContainer" class="divAddressResultContainer" style="width: 98%;">
+            </div>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divLayerContainer -->
+  <div id="divLayerContainer" class="hideContainerHeight divLayerContainer">
+    <div id="divLayerContentHolder" class="divLayerContentHolder" style="height: 100%;">
+      <table>
+        <tr>
+          <td align="center">
+            <div id="layerList" class="layerList">
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div id="divLayers" class="divLayers">
+              <table id="tblLayers" style="width: 100%;">
+                <tr>
+                  <td style="width: 50px;">
+                    Layers
+                  </td>
+                  <td>
+                    <hr />
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <!-- divShareContainer -->
+  <div id="divShareContainer" class="hideContainerHeight  divShareContainer">
+    <div class="divLayerContentHolder" style="height: 100%;">
+      <table cellpadding="0" cellspacing="0">
+        <tr>
+          <td>
+            <table cellpadding="2" cellspacing="2">
+              <tr>
+                <td align="center" colspan="3" style="color: #F5F5DC;">
+                  Share this map
+                </td>
+              </tr>
+              <tr>
+                <td style="width: 30px;" align="center">
+                  <img title="Facebook" class="imgShare" src="images/img_facebook.png" onclick="Share('facebook');" />
+                </td>
+                <td style="width: 30px;" align="center">
+                  <img title="Twitter" class="imgShare" src="images/img_twitter.png" onclick="Share('twitter');" />
+                </td>
+                <td style="width: 30px;" align="center">
+                  <img title="Email" class="imgShare" src="images/img_email.png" onclick="Share('mail');" />
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <!-- divLongLatContainer for Mobile -->
+  <div id="divLongLatContainer" class=" opacityHideAnimation divLongLatContainer" align="center"
+    style="display: none;">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divLongLatContent" class="showContainer divLongLatContent">
+            <table class="tblHeader" style="width: 100%;">
+              <tr style="height: 30px;" align="center" valign="top">
+                <td style="width: 5px;">
+                </td>
+                <td class="tdHeading" align="left" valign="middle">
+                  Long Lat
+                </td>
+                <td style="width: 25px;">
+                  <img src="images/close.png" class="imgOptions" title="Close" onclick="HideLongLatContainer();" />
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divPrintContainer for Mobile -->
+  <div id="divPrintContainer" class=" opacityHideAnimation divPrintContainer" align="center"
+    style="display: none;">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divPrintContent" class="showContainer divPrintContent">
+            <table class="tblHeader" style="width: 100%;">
+              <tr style="height: 30px;" align="center" valign="top">
+                <td style="width: 5px;">
+                </td>
+                <td class="tdHeading" align="left" valign="middle">
+                  Print Map
+                </td>
+                <td style="width: 25px;">
+                  <img src="images/close.png" class="imgOptions" title="Close" onclick="HidePrintContainer();" />
+                </td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divSidePanel BROWSER -->
+  <div id="divSidePanel" class="divSidePanel">
+    <div id="divDataContainer" class="divDataContainer">
+      <div id="divAddressSearch" class="divAddressSearch">
+      </div>
+      <div id="divFeedback" class="divFeedback" style="display: none; padding-top: 20px;">
+        <table>
+          <tr>
+            <td>
+              We strive to provide accurate and timely access to property information and your
+              feedback is important to us.
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <table style="margin-left: 10px;">
+          <tr>
+            <td style="width: 110px;">
+              Feedback On:
+            </td>
+            <td valign="middle">
+              <div id="divDropDownContainer" class="divDropDownContainer">
+                <input type="text" id="txtSelectedRequest" class="txtSelectedRequest" readonly="readonly"
+                  onclick="ToggleRequestTypesList();" />
+                <img src="images/DropDown.png" id="imgDropdownCarot" class="imgDropdownCarot" onclick="ToggleRequestTypesList();" />
+              </div>
+              <div id="divSelectedRequest" class="divRequestTypes">
+              </div>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <table style="margin-left: 10px;">
+          <tr id="trDrawFeedback" class="trDrawFeedback">
+            <td style="width: 110px;">
+              Where?
+            </td>
+            <td>
+              <div style="width: 75px; margin-top: 0px;" class="customButton" onclick="startDrawingFeedback(this);">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td id="btnDrawFeedback" class="btnDrawFeedback" align="center" valign="middle">
+                        Draw
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr id="trDraw" class="trDraw" style="display: none">
+            <td>
+              Draw your area of concern on the map
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table style="margin-left: 10px; width: 95%;">
+          <tr>
+            <td>
+              Detailed comments
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="textarea" id="txtComment" class="textarea" placeholder="Enter comments"></textarea>
+            </td>
+          </tr>
+        </table>
+        <hr />
+        <table style="margin-left: 10px;">
+          <tr>
+            <td>
+              Would you like to be contacted?
+            </td>
+          </tr>
+        </table>
+        <table style="margin-left: 20px; width: 95%;">
+          <tr>
+            <td>
+              Name:
+            </td>
+            <td>
+              <input type="text" id="txtName" class="text" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Phone:
+            </td>
+            <td>
+              <input type="text" id="txtPhone" class="text" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Email:
+            </td>
+            <td>
+              <input type="text" id="txtMail" class="text" />
+            </td>
+          </tr>
+        </table>
+        <hr />
+        <table style="width: 95%;">
+          <tr>
+            <td height="20" align="left" colspan="2">
+              <span id="spanServiceErrorMessage" class="spanServiceErrorMessage" style="color: Yellow;
+                display: none; margin-left: 10px;"></span>
+            </td>
+          </tr>
+          <tr>
+            <td align="right">
+              <div style="width: 130px;" class="customButton" onclick="SubmitFeedback();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Submit
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+            <td align="left">
+              <div style="width: 125px;" class="customButton" onclick="CancelFeedBack();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Cancel
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="divCreatePropertyReport" class="divCreatePropertyReport" style="display: none;
+        padding-top: 20px;">
+        <table>
+          <tr>
+            <td>
+              <b>Create Property Report</b>
+            </td>
+          </tr>
+          <tr>
+            <td>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table>
+          <tr>
+            <td id="taxParcelIdMap">
+            </td>
+            <td id="tdParcelId">
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <br />
+        <br />
+        <table style="width: 95%;">
+          <tr>
+            <td align="right">
+              <div class="customButton" style="width: 125px;" onclick="CreatePDF('PropertyReport');">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" id="tdPropertyReport" valign="middle">
+                        Add to cart
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+            <td align="left">
+              <div class="customButton" style="width: 125px;" onclick="CancelPdf();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Cancel
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <br />
+        <hr />
+        <br />
+        <table>
+          <tr>
+            <td>
+              <b>Create Property Map</b>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table>
+          <tr>
+            <td id="TaxParcelIdReport">
+            </td>
+            <td id="tdTaxParcelId">
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table>
+          <tr>
+            <td width="110px">
+              Select Layout:
+            </td>
+            <td valign="middle">
+              <div class="divDropDownContainer">
+                <input type="text" id="txtSelectedLayout" class="txtSelectedLayout" readonly="readonly"
+                  onclick="ToggleSelectedLayoutList();" />
+                <img src="images/DropDown.png" class="imgDropdownCarot" onclick="ToggleSelectedLayoutList();" />
+              </div>
+              <div id="divSelectedLayout" class="divRequestTypes">
+                <div id="divLayoutconatiner" class="scrollbar_container">
+                  <div id="divlayoutContent" class="scrollbar_content">
+                  </div>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table>
+          <tr>
+            <td width="110px">
+              Set Map Title:
+            </td>
+            <td>
+              <input id="txtMapTitle" type="text" class="text" style="width: 200px;" />
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <table style="width: 95%;">
+          <tr>
+            <td align="right">
+              <div style="width: 125px;" class="customButton" onclick="CreatePDF('PropertyMap');">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" id="tdPropertyMap" valign="middle">
+                        Add to cart
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+            <td align="left">
+              <div class="customButton" style="width: 125px;" onclick="CancelPdf();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Cancel
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="divShoppingCart" class="divShoppingCart" style="display: none; padding-top: 20px;">
+        <table>
+          <tr>
+            <td>
+              <b>Download Reports and Maps</b>
+            </td>
+          </tr>
+          <tr>
+            <td>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <br />
+        <div id="divSelectAll" class="divSelectAll">
+          <table style="border-bottom: 1px solid white; width: 100%;">
+            <tr>
+              <td style="width: 20px; height: 20px;">
+                <img src="images/checked.png" id="chkSelectAll" state="check" style="width: 15px;
+                  height: 15px;" onclick="SelectAll(this);" />
+              </td>
+              <td style="text-align: left;">
+                Select All
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div id="divItemsContainer" class="divItemsContainer" style="border-bottom: 1px solid white;
+          width: 100%;">
+          <div id="divItemsContent" class="divItemsContent">
+          </div>
+        </div>
+        <table style="border-bottom: 1px solid white; width: 100%;">
+          <tr>
+            <td align="center">
+              <div id="divShoppingSummary" class="divShoppingSummary">
+              </div>
+            </td>
+          </tr>
+        </table>
+        <table style="width: 95%;">
+          <tr>
+            <td style="width: 50%;" align="right">
+              <img src="images/paypal.png" onclick="ShowPayPal();" id="imgPaypal" style="width: 110px;
+                margin-top: 15px; cursor: pointer;" />
+            </td>
+            <td align="left">
+              <div style="width: 100px;" class="customButton" onclick="CancelShopping();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Cancel
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <table>
+          <tr>
+            <td>
+              Validation Code:
+            </td>
+            <td>
+              <input type="text" id="txtValidationCode" class="text" style="width: 190px;" />
+            </td>
+          </tr>
+          <tr>
+            <td align="center" colspan="2">
+              <div class="customButton" style="width: 150px; margin-top: 10px;" onclick="ValidateRequest();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td align="center" valign="middle">
+                        Download Reports
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+      <!-- sangamon -->
+      <div id="divLongLat" class="divLongLat" style="display: none; padding-top: 20px;">
+        <table>
+          <tr>
+            <td>
+              <b>Zoom Map to Latitude/Longitude</b>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <hr />
+        <table style="margin-left: 10px;">
+          <tr>
+            <td>
+              Enter Latitude and Longitude
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table style="margin-left: 20px; width: 95%;">
+          <tr>
+            <td>
+              Latitude (Y):
+            </td>
+            <td>
+              <input type="text" id="txtLatitude" class="text" value="39 47 59.774 N" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Longitude (X):
+            </td>
+            <td>
+              <input type="text" id="txtLongitude" class="text" value="89 38 34.398 W" />
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" style="text-align: center">
+              <div style="width: 90px; margin-top: 0px;" class="customButton" onclick="zoomLongLat();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td id="Tdzll" class="tdzll" align="center" valign="middle">
+                        Zoom Map
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <hr />
+        <table style="margin-left: 10px;">
+          <tr>
+            <th>
+              Valid Formats
+            </th>
+            <td>
+              Longitude
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Decimal Degree
+            </td>
+            <td>
+              -83.29199
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Deg Min Sec
+            </td>
+            <td>
+              -83 17 31.17
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Deg Min
+            </td>
+            <td>
+              -83 17.51
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Decimal Degree Dir&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+              83.29199 W
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Deg Min Sec Dir
+            </td>
+            <td>
+              83 17 31.17 W
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Deg Min Dir
+            </td>
+            <td>
+              83 17.51 W
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <hr />
+        <table style="margin-left: 10px;">
+          <tr id="trLongLatFeedback" class="trLongLatFeedback">
+            <td style="width: 110px;">
+              <b>Where?</b>
+            </td>
+            <td>
+              <div style="width: 90px; margin-top: 0px;" class="customButton" onclick="clickLongLat(this);">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td id="btnClickLongLat" class="btnClickLongLat" align="center" valign="middle">
+                        Click Map
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr id="trLongLat" class="trLongLat" style="display: none">
+            <td style="width: 110px;">
+              <b>Action:</b>
+            </td>
+            <td>
+              Click Map at Desired Location
+            </td>
+          </tr>
+        </table>
+        <table style="margin-left: 10px;">
+          <tr>
+            <td style="width: 110px;">
+              &nbsp;
+            </td>
+            <td>
+              <div style="width: 90px; margin-top: 0px" class="customButton" onclick="cancelLongLat(this);">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td id="td3" class="btnClickLongLat" align="center" valign="middle">
+                        Cancel
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+      </div>
+      <!-- sangamon -->
+      <div id="divPrint" class="divPrint" style="display: none; padding-top: 20px;">
+        <table>
+          <tr>
+            <td>
+              <b>Print Map</b>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <hr />
+        <table style="margin-left: 10px;">
+          <tr>
+            <td>
+              Print Parameters
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table style="margin-left: 20px;">
+          <tr>
+            <td>
+              Title:
+            </td>
+            <td>
+              <input type="text" id="txtPrintTitle" class="text" value="Title" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Note:
+            </td>
+            <td>
+              <input type="text" id="txtPrintNote" class="text" value="Note" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Copyright:
+            </td>
+            <td>
+              <input type="text" id="txtPrintCopyright" class="text" value="Copyright" />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Format:
+            </td>
+            <td>
+              <select id="selPrintFormats" class="select">
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              Page Size:
+            </td>
+            <td>
+              <select id="selPrintPageSizes" class="select">
+              </select>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <table style="margin-left: 20px;">
+          <tr id="trPrintMapFeedback" class="trPrintMapFeedback" style="display: block; text-align: center">
+            <td style="text-align: center">
+              <div style="width: 90px; margin-top: 0px;" class="customButton" onclick="printPrint();">
+                <div class="customButtonInner">
+                  <table style="width: 100%; height: 100%;">
+                    <tr>
+                      <td id="Td1" class="tdzll" align="center" valign="middle">
+                        Create Map
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr id="trPrintMap" class="trPrintMap" style="display: none; width: 200px">
+            <td>
+              Printing -- Please Wait...
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <a id="a_Print" href="" target="_blank"></a>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <br />
+        <hr />
+        <br />
+        <br />
+      </div>
+    </div>
+  </div>
+  <!-- divFeatureInformation MOBILE -->
+  <div id="divFeatureInformation" align="center" class="opacityHideAnimation divFeatureInformation">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divFeatureInfoWindow" class="hideContainer divFeatureInfoWindow">
+            <table class="tblHeader" style="width: 100%;">
+              <tr style="height: 30px;" align="center" valign="top">
+                <td style="width: 5px;">
+                  &nbsp;
+                </td>
+                <td id="tdFeatureHeading" align="left" valign="middle" class="tdInfoHeader">
+                </td>
+                <td style="width: 25px;">
+                  <img src="images/close.png" class="imgOptions" title="Close" onclick="HideFeatureInformationContainer();" />
+                </td>
+              </tr>
+            </table>
+            <div align="center" id="divFeatureDataScrollbarContainer" class="divFeatureDataScrollbarContainer">
+              <div id="divFeatureDataScrollbarContent" class="divFeatureDataScrollbarContent">
+              </div>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divParcelInformation BROWSER-->
+  <div id="divParcelInformation" align="center" class="opacityHideAnimation divParcelInformation">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <div id="divParcelInfoWindow" class="hideContainer divParcelInfoWindow">
+            <table id="divParcelInfoWindow_tblHeader" class="tblHeader" style="width: 100%;">
+              <tr style="height: 30px;" align="center" valign="top">
+                <td style="width: 5px;">
+                  &nbsp;
+                </td>
+                <td id="tdInfoHeader" align="left" valign="middle" class="tdInfoHeader">
+                </td>
+                <td id="tdList" style="display: none;" align="right">
+                  <img src="images/back.png" class="imgOptions" title="List" style="cursor: pointer;"
+                    onclick="" />
+                </td>
+                <td style="width: 25px;">
+                  <img src="images/close.png" class="imgOptions" title="Close" onclick="HideParcelInformationContainer();" />
+                </td>
+              </tr>
+            </table>
+            <div align="center" id="divParcelDataScrollContainer" class="divParcelDataScrollContainer">
+              <div id="divParcelScrollContent" class="divParcelScrollContent">
+              </div>
+            </div>
+            <div align="center" id="divNeighborhoodContainer" class="divNeighborhoodContainer"
+              style="display: none;">
+              <div id="divNeighborhoodContent" class="divNeighborhoodContent">
+                <table style="width: 95%;">
+                  <tr>
+                    <td style="border-bottom: 1px solid #fff; text-align: left;">
+                      <span id="spanHeader" class="spanHeader"></span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left">
+                      <span id="spanContent" class="spanContent" style="text-align: left;"></span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="width: 100%; text-align: left">
+                      <div id="divChartContainer" class="divChartContainer" style="display: none;">
+                        <div id="divChartContent" class="divChartContent">
+                        </div>
+                        <div id="divLegend" class="divLegend" style="text-align: left; width: 100%;">
+                        </div>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+            <div align="center" id="divBroadbandContainer" class="divBroadbandContainer" style="display: none;">
+              <div id="divBroadbandContent" class="divBroadbandContent">
+              </div>
+            </div>
+            <!-- sangamon -->
+            <div align="center" id="divLinksContainer" class="divLinksContainer" style="display: none;">
+              <div id="divLinksContent" class="divLinksContent">
+              </div>
+            </div>
+            <!-- Navigation buttons -->
+            <!--<table>
+              <tr>
+                <td align="center"  May 9 fix chrome tearing off bottom of  divmobiletabbar -->
+                <!-- width:330px;  -->
+               
+                  <div id="divMobileTabBar" dojotype="dojox.mobile.TabBar" style="padding-left: 0px;" bartype="slimTab">
+                    <div id="divProperty" dojotype="dojox.mobile.TabBarButton" selected="true" onclick="ShowProperty()">
+                      Property</div>
+                    <div id="divNeighborhoodButton" dojotype="dojox.mobile.TabBarButton" onclick="ShowNeighborhood()"
+                      style="display: none">
+                      Neighborhood</div>
+                    <div id="divBroadbandButton" dojotype="dojox.mobile.TabBarButton" onclick="ShowBroadband()"
+                      style="display: none">
+                      Broadband</div>
+                    <!-- sangamon -->
+                    <div id="divLinks" dojotype="dojox.mobile.TabBarButton" onclick="ShowLinks()" style="display: block">
+                      Parcel Links</div>
+                  </div>
+                 
+                <!--</td>
+              </tr>
+            </table>-->
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- divLoadingContainer -->
+  <div id="divLoadingIndicator" class="divLoadingIndicator" style="display: none;">
+    <table style="width: 100%; height: 100%;">
+      <tr align="center" valign="middle">
+        <td>
+          <img src="images/loader.gif" />
+        </td>
+      </tr>
+    </table>
+  </div>
+  <!-- ++++++ -->
+  <!-- TABLES -->
+  <!-- ++++++ width: 100%; -->
+  <table id="tblAddressSearch" class="tblAddressSearch" style="color: #fff;  margin-left: 5px; width:100%;">
+    <tr>
+      <td>
+        <table id="tblSearchBy" style="margin-top: 10px; width: 100%;">
+          <tr style="display: block">
+            <th align="center" class="thSearchBy">
+              <label class="lblSearchBy">Search By</label>
+            </th>
+          </tr>
+          <!-- feb8 add class below -->
+          <tr onclick="showSearchDialog('PIN')" style="display: block">
+            <th align="center" class="searchByRow">--- Parcel Number ---</th>
+          </tr>
+          <tr onclick="showSearchDialog('ADDRESS')" style="display: block">
+            <th align="center" class="searchByRow">--- Parcel Address ---</th>
+          </tr>
+          <tr onclick="showSearchDialog('NAME')" style="display: block">
+            <th align="center" class="searchByRow">--- Parcel Owner ---</th>
+          </tr>
+          <tr onclick="showSearchDialog('SUBDIV')" style="display: block">
+            <th align="center" class="searchByRow">--- Subdivision ---</th>
+          </tr>
+          <tr onclick="showSearchDialog('MAP');" style="display: block">
+            <th align="center" class="searchByRow">--- Clicking on Map ---</th>
+          </tr>
+          <tr id="trSearchBy" style="display: none">
+            <td align="center">
+              <input id="buSearchBy" type="button" onclick="showHideSearchTable()" value="Hide - Search By" />
+            </td>
+          </tr>
+        </table>
+        <br />
+        <!-- divSearchChoice -->
+        <div id="divSearchChoice">
+        </div>
+        <!-- divAddressHeader -->
+        <div id="divSearchHeader">
+        </div>
+        <div id="divAddressHeader">
+        </div>
+        <!-- divAddressList -->
+        <div id="divAddressList" class="divAddressList">
+          <div id="divAddressScrollContainer" class="divAddressScrollContainer">
+            <div id="divAddressScrollContent" class="divAddressScrollContent">
+              <table id="tblAddressResults" class="tblAddressResults">
+              </table>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+  <!-- sangamon PIN Search -->
+  <table id="tblSearchPIN" class="tblSearchPIN" style="color: #fff; width: 100%; margin-left: 5px;">
+    <tr>
+      <td>
+        <table style="margin-top: 5px; width: 100%;">
+          <tr>
+            <th align="left">
+              Parcel Number
+            </th>
+          </tr>
+          <tr>
+            <td>
+              <div id="divPINPlaceHolder" class="divPINPlaceHolder">
+                <input type="text" id="txtPIN" class="txtPIN" onkeyup="keyUp(event, 'PIN')" />
+                <img src="images/locate.png" class="imgMagnifier" title="Search" onclick="doSearchBY('PIN')" />
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <!-- sangamon NAME Search -->
+  <table id="tblSearchNAME" class="tblSearchNAME" style="color: #fff; width: 100%;
+    margin-left: 5px;">
+    <tr>
+      <td>
+        <table style="margin-top: 5px; width: 100%;">
+          <tr>
+            <th align="left">
+              Owner Name
+            </th>
+          </tr>
+          <tr>
+            <td>
+              <div id="divNAMEPlaceHolder" class="divNAMEPlaceHolder">
+                <input type="text" id="txtNAME" class="txtNAME" onkeyup="keyUp(event, 'NAME')" />
+                <img src="images/locate.png" class="imgMagnifier" title="Search" onclick="doSearchBY('NAME');" />
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <!-- sangamon ADDRESS Search  width: 100%; -->
+  <table id="tblSearchADDRESS" class="tblSearchADDRESS" style="color: #fff; margin-left: 5px;">
+    <tr>
+      <td>
+        <table style="margin-top: 5px; width: 100%;">
+          <tr>
+            <th align="left">
+              Parcel Address
+            </th>
+          </tr>
+          <tr>
+            <td>
+              <div id="divADDRESSPlaceHolder" class="divADDRESSPlaceHolder">
+                <input type="text" id="txtADDRESS" class="txtADDRESS" onkeyup="keyUp(event, 'ADDRESS')" />
+                <img src="images/locate.png" class="imgMagnifier" title="Search" onclick="doSearchBY('ADDRESS');" />
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <!-- sangamon SUBDIV Search -->
+  <table id="tblSearchSUBDIV" class="tblSearchSUBDIV" style="color: #fff; width: 100%;
+    margin-left: 5px;">
+    <tr>
+      <td>
+        <table style="margin-top: 5px; width: 100%;">
+          <tr>
+            <th align="left">
+              Subdivision
+            </th>
+          </tr>
+          <tr>
+            <td>
+              <div id="div1" class="divSUBDIVPlaceHolder">
+                <input type="text" id="txtSUBDIV" class="txtSUBDIV" onkeyup="keyUp(event, 'SUBDIV')" />
+                <img src="images/locate.png" class="imgMagnifier" title="Search" onclick="doSearchBY('SUBDIV');" />
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <!-- sangamon SUBDIV Search -->
+  <table id="tblSearchMAP" class="tblSearchMAP" style="color: #fff; width: 100%; margin-left: 5px;">
+    <tr>
+      <td>
+        <table style="margin-top: 5px; width: 100%;">
+          <tr>
+            <th align="left">
+              Click on the Map
+            </th>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
