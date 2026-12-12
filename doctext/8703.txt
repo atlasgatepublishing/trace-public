@@ -1,2 +1,0 @@
-ERROR HTTP Error 504: Gateway Time-out
-query https://index.commoncrawl.org/CC-MAIN-2015-32-index?url=http%3A%2F%2Frochesterilpolice.com%2FWebsites%2Frpdcms%2FPhotoGallery%2F4679704%2FPatterson%2520Henton%2520Active%2520Shooter.jpg%3F19766&output=json

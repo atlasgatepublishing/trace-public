@@ -1,6 +1,0 @@
-Capture date: 2026-12-09
-Platform: Illinois Times
-URL: https://www.illinoistimes.com/news/sheriffs-deputy-receives-multiple-citations/
-HTTP status (curl): 200
-Saved file: illinoistimes-second-deputy-citations.html (293502 bytes)
-Method: curl saved page copy (HTML source as returned)

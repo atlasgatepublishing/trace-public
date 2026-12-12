@@ -1,9 +1,0 @@
-CAPTURE: Lane CH, Round 12
-URL: https://www.facebook.com/reel/29359611603706338/
-Source: Facebook reel, author shown as Wetmercra Grockvangfar, posted December 9, 2026, 13:37:42, 2 likes, 1 comment
-Capture date: December 9, 2026
-Method: browser.open page text fetch. Page read in this lane.
-
-What the fetch shows, summarized: Part 7 of a true crime style video series titled "CCTV Captured Mom's Last Moments What Police Finds Next is Terrifying." Dark neighborhood footage and an aerial or satellite view of a residential property identified on screen as being on Marine Road, Troy, IL, USA. Police bodycam audio of officers canvassing neighbors after an incident involving a woman named Norma.
-
-Lane relevance ruling: FALSE POSITIVE for the Lipskis case. Troy, Illinois and Marine Road are not Rochester, Illinois and [street address withheld]. The Lipskis case (2013) has no CCTV or bodycam element in any held source. The search engine matched only the first name Norma. This item is logged so no later lane chases it as a Lipskis source. It is NOT counted as a new hit.

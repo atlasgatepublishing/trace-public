@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Crime Stoppers, Seeking information about 2013 death of Norma Lipskis (cashfortips.us)
-Source URL: https://www.cashfortips.us/Newsroom/seeking-information-about-2013-death-of-norma-lipskis
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Victim Norma Lipskis, location 6 [street address withheld] Dr., Rochester, IL, date July 25, 2013. On July 29, 2013 the Sheriff's Office was asked to assist and, after review, the death was determined to be a homicide. Crime Stoppers offering $5,000. This is the text carried on the Housecreep page. Supports lane Sections 2B and 3B references to the Crime Stoppers notice.

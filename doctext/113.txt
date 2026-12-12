@@ -1,6 +1,0 @@
-[["timestamp","original","statuscode"],
-["20260919143814","http://rochester.illinois.gov/files/block/bImgURL/size1180x1180/VoR-Police-home-banner.jpg","200"],
-["20260919143814","http://rochester.illinois.gov/files/block/bImgURL/size480x480/VoR-Police-home-intro-pic.png","200"],
-["20260718111710","http://rochester.illinois.gov/files/manual/2262/VoR-Police-tip-line-background.jpg","200"],
-["20260919143814","http://rochester.illinois.gov/files/manual/2262/VoR-Police_footer-logo.jpg","200"],
-["20260919143808","http://rochester.illinois.gov/police","200"]]

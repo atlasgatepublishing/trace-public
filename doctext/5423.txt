@@ -1,5 +1,0 @@
-Capture date: 2026-12-09 (America/Chicago)
-Platform: Wikipedia, Topix (website)
-URL: https://en.wikipedia.org/wiki/Topix_(website)
-Method: Public web search capture on 2026-12-09. The curl saved copy in this folder returned HTTP 429.
-Verified in the search capture: Topix local news and forums were shut down on December 20, 2018, and on September 23, 2019 Publishers Clearing House acquired Topix and topix.com was redirected. This backs the background explanation in Lane AS section 1.7 only. No Lipskis Topix thread is captured by this file, because none was found.

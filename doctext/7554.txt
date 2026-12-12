@@ -1,17 +1,0 @@
-Listen Notes show page route: Notorious Escapades (login wall)
-URL: https://www.listennotes.com/podcasts/notorious-escapades-casey-rae-V9fTCxzD_Zd/
-Captured: 2026-12-09 (CST), page fetched by Lane CI and saved as raw HTML in this evidence folder
-PDF print of the fetched page text (Lane CI, Round 12). The raw page file is held alongside this PDF.
-
-The direct fetch returned Listen Notes' 'Login to Continue' page (3,262 bytes, held as
-listennotes-show-2026-12-09.html). No episode or comment content is served without login on
-this route. Search-index crawls of Listen Notes (older, held in prior lanes) show episode
-listings only and no comment surface.
-Extracted visible text of the returned page follows.
-Login to Continue | Listen Notes
-Login to continue
-We are experiencing heavy load from malicious bots scraping our website content, so we ask you
-to log in to continue visiting the page.
-Thanks for your understanding.
-Login
-

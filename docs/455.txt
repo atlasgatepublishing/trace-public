@@ -1,9 +1,0 @@
-TEXT CAPTURE (not a screenshot), SEARCH INDEXED TEXT
-Source: Sangamon Sun (BlockShopper), Jessica Marie and Kaleb Dane Johnson purchase 9 Willimantic Road, Rochester, as indexed on the Sangamon County Recorder organization page
-URL: https://sangamonsun.com/organization/sangamon-county-recorder?after=WzE1MzQyNTgzMTIwMDAsIjI5YzA3YWU4LTFjZDgtMTFlZi04OWE5LTAyNmRlMDVjNDMxMSJd--55c8954c43ee5db5ffbfda7481024f8f2c28b341c6fb88229c3cdec23e07924f
-Capture date: December 9, 2026
-Method note: the individual article page was not separately fetched in this round. The text below is the search indexed text read on the capture date.
-
-On Aug. 13, 2018, Jessica Marie and Kaleb Dane Johnson purchased a home at 9 Willimantic Road, Rochester from John and Ashleigh Knudson for $218,500.
-
-Flag for the master file: this indexed item, if it holds on a full page fetch, answers the lane's Section 8, question 3 (who sold 9 Willimantic on August 13, 2018, and who bought it) with sellers John and Ashleigh Knudson and buyers Jessica Marie and Kaleb Dane Johnson. It is recorded here as search indexed text only, graded Reported, and the lane file itself has not been rewritten on the strength of it.

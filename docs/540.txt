@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Abraham Lincoln Presidential Library and Museum, Newspapers on Microfilm
-Source URL: https://presidentlincoln.illinois.gov/learn/scholars-researchers/Library-Collections/newspapers-on-microfilm
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Page returned in search states the Newspapers on Microfilm Collection holds more than 5,000 newspaper titles on over 100,000 reels, from every Illinois county, early 1800s to present day, with a newspaper holdings list by town and a newspaper index page. Collections must be used in the Reading Room. Supports lane Sections 1E and 5, pull P4 building choice. It does not by itself document a 2013 Rochester Times holding, as the lane file states.

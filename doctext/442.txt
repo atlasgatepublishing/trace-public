@@ -1,9 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: City-Data, Registered sex offenders in Rochester, Illinois
-URL: http://www.city-data.com/so/so-Rochester-Illinois.html
-Capture date: December 9, 2026
-Method: browser text fetch, page crawled 2026-12-10 02:49 UTC per fetch tool
-
-Capture date discrepancy, recorded plainly: the lane, written earlier on December 9, 2026, cited this page as counting twelve registrants as of August 8, 2026, which matches the search indexed text read on the capture date. The live text fetch on the capture date reads: According to our research of Illinois and other state lists, there were 13 registered sex offenders living in Rochester as of December 09, 2026. The ratio of all residents to sex offenders in Rochester is 282 to 1.
-The page lists thirteen crime entries (offense codes, victim and offender ages, and conviction counties) and carries the standard disclaimer: No representation is made that the persons listed here are currently on the state's sex offenders registry. All names presented here were gathered at a past date. Some persons listed might no longer be registered sex offenders and others might have been added. Some addresses or other data might no longer be current.
-Full crime entry text was read on capture and is held in the fetch record for this file; it is not reproduced here because the lane relies only on the count and its date, not on any individual entry.

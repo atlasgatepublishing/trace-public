@@ -1,1 +1,0 @@
-Error: facebook request was forbidden by the server (HTTP 403): this specific command is currently unavailable (likely disabled or gated server-side) — other commands may still work. It is not an authentication problem, so reconnecting will not help Server response: request failed (HTTP 403 Forbidden): Profile Not Accessible

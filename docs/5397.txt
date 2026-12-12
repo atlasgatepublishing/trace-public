@@ -1,7 +1,0 @@
-Capture date: 2026-12-09 (America/Chicago)
-Platform: Illinois Times
-URL: https://www.illinoistimes.com/news/sheriffs-office-releases-video-of-officer-striking-pedestrian-with-his-vehicle/
-Method: Public web fetch (browser.open text fetch, page crawled within minutes of capture) on 2026-12-09. This note records what the fetched page contained. The companion HTML saved copy in this folder, where present, is the curl saved page copy.
-
-Verified on the fetched page:
-Article published 2026-10-03 on the September 24, 2026 Henton pedestrian crash. The article itself contains the sentence, in substance, that several social media posts identify the pedestrian as an unhoused individual with a ruptured spleen and several broken ribs, with a link on that phrase to Facebook. That linked social media wording is the source behind item AS-13. No on page reader comment text was present in the fetched article text.

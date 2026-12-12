@@ -1,3 +1,0 @@
-[["timestamp","original","statuscode","digest"],
-["20260718111708","http://rochester.illinois.gov/","200","ZBSZFUH4IQS5KWKEIMZWNUCT36NK7TWU"],
-["20260719025105","http://rochester.illinois.gov/","200","ZBSZFUH4IQS5KWKEIMZWNUCT36NK7TWU"]]

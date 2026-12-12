@@ -1,6 +1,0 @@
-NOTE BASED (no capture made)
-Item: NewsDex, Lincoln Library Newspaper Index, Lipskis entries
-Recorded: December 9, 2026
-Reason no capture was made: The index search interface sits on the library catalog system and was not submittable by text fetch in the lane, and not in this capture pass. The library page stating NewsDex coverage is captured at 13-lincoln-library-indexes-newsdex.txt, but the Lipskis entries themselves are not.
-Exact physical route, from the lane file Section 5: Pull P2. Lincoln Library, Sangamon Valley Collection desk, third floor. Look up: Lipskis, Norma. Lipskis. Rochester, homicide. [street address withheld]. Coverage documented: State Journal Register 1981 to 2019, Illinois Times 1981 to 2017. Record every entry verbatim with date, page and headline as indexed, and photograph the entry. Add the Vertical File Index check at the same desk.
-No screenshot is claimed for this item. No file purporting to be the item itself exists in this evidence folder.

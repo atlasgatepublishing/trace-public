@@ -1,12 +1,0 @@
-Castbox channel page: Notorious Escapades
-URL: https://castbox.fm/channel/id5712429
-Captured: 2026-12-09 (CST), text fetch via browser.open, page crawl dated 2026-10-27 23:08 UTC
-
-Notorious Escapades | Listen Free on Castbox.
-Subscribed: 2 Played: 62
-Copyright Casey Rae
-Description: I cover true crime and pop culture.
-98 Episodes listed, episode 100 dated 2026-10-22 at top.
-A Comments heading appears at the foot of the fetched page with no comment text under it in the
-fetched copy. No comment naming Norma Lipskis or episode 55 was readable on this route.
-

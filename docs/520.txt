@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: South County Publications, About Us (publisher's own site)
-Source URL: https://www.southcountypublications.net/about-us/
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Short quoted passage from search text: South County Publications, based in Auburn, IL, publishes seven weekly newspapers, naming The Auburn Citizen, Chatham Clarion, Rochester Times, Pawnee Post, New Berlin Bee, Riverton Register (includes Tri City Register) and the Williamsville/Sherman Sun Times. All publications are based in Sangamon County, IL. Community based and family owned. Supports lane Sections 1B and 1C.

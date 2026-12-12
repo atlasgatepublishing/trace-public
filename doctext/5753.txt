@@ -1,8 +1,0 @@
-Capture 03, Lane CD, December 9, 2026 (CST), text fetch, not a screenshot. Aggregator republication, labeled alleged in a source for names (names are blanked on the page) and reported for document numbers and dates.
-Source: CountyOffice.org property record for 6 [street address withheld] Rd, Rochester, IL 62563
-URL: https://www.countyoffice.org:443/property-record-6-willimantic-rd-rochester-il-62563-60f/
-Key lines as fetched: APN Parcel Number 23-20.0-129-004. Legal Description OAK HILLS SUB L4. Last Sale $145,000 (2021). Deeds, Mortgages and Sale History table lists ONLY three entries: 24-Jun-2021 Deed of Trust, Mortgage, FHA Mortgage, Diamond Residential Mtg Co; 25-Jun-2021 Warranty Deed, Transfer, Cornerstone Title; 12-Oct-2021 Warranty Deed, Transfer, Cornerstone Title. No 2016 entry and no earlier entry appears in that table.
-Detail sections as fetched: June 2021 Warranty Deed, Recording Date Fri 25th June 2021, Document Number 2021R17410, Instrument Date Tue 22nd June 2021, Title Company Cornerstone Title, Tax $225.00, Additional: Arms Length Transaction. Grantor and grantee name fields show only the words Verified Name (names not displayed).
-Second deed section: Warranty Deed, Recording Date Tue 12th October 2021, Document Number 2021R28023, Instrument Date Tue 22nd June 2021, Tax $217.50, Arms Length Transaction. Names not displayed.
-Mortgage section: Document Number 2021R17411, Date 24-Jun-2021, Lender Diamond Residential Mtg Co, FHA Mortgage, Term 360 Months, Due July 1, 2051.
-Assessor deed record line: Deed Doc Number 2021R28023, Deed Book / Page 2 / 99.

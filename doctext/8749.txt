@@ -1,2 +1,0 @@
-ERROR HTTP Error 503: Service Unavailable
-https://web.archive.org/cdx/search/cdx?url=rochesterilpolice.com&matchType=domain&filter=original:.*([Ss]tats|[Cc]rime).*&fl=timestamp,original,statuscode,mimetype,digest&collapse=urlkey&limit=5000

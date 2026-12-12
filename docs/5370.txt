@@ -1,7 +1,0 @@
-Source: https://archive.org/details/gov.uscourts.ilcd.37600
-Capture date: December 9, 2026
-Captured by: Lane AO evidence capture pass, Atlas Gate Publishing
-
-CAPTURE FAILED in this pass.
-The text fetch of the item page for identifier gov.uscourts.ilcd.37600 returned no readable / extractable text (upstream fetch failed, page had no extractable content). No substitute was made.
-The lane report's statement about this item, an opinion in case 3:05-cv-03260 quoting a 2004 Rochester Police report by Officer Kent Bragg concerning an unrelated church incident, with no mention of Norma Lipskis, is therefore NOTE BASED in this pass, reason: item page not extractable by text fetch in this capture pass, live session required.

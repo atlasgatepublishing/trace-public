@@ -1,9 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Sangamon Sun, "Who are the Village of Rochester's highest-paid employees?"
-Source URL: https://sangamonsun.com/who-are-the-village-of-rochester-s-highest-paid-employees
-Capture date: December 9, 2026 (CST)
-Published: 2017-07-16T03:55:50-05:00 (page metadata)
-
-Captured text:
-Here are the 18 highest-paid employees of the Village of Rochester, according to 2015 Illinois Municipal Retirement Fund (IMRF) records: Name, Years Worked, Salary: Marass, William D., 34, $78,976, Bragg, Kent A., 18, $76,145, Schwartz, Jonathon P., 26, $71,698, Folder, Todd R., 12, $51,072, Elderton, Deborah R., < 1, $49,827, Sparling, Janet L., 1, $45,914, Johnson, Kaleb D., 2, $43,313, Henton, Andrew J., 2, $42,728, Patterson, Steven R., 2, $40,734, Verdun, Michael D., 2, $39,770, Siudyla, Josh A., 4, $31,883, Gordon, Lisa L., 4, $28,958, Collins, Thomas F., 9, $17,914, Anderson, Kurt L., < 1, $14,322, Summers, Warren S., < 1, $14,224, Crawford, Jonathan D., 4, $13,072, Borell, Jarred N., < 1, $11,552, Henton, David P., < 1, $11,127.
-Salary totals include gross wages, but not the cost of benefits or taxpayer-funded pension contributions.

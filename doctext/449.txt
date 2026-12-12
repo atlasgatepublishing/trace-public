@@ -1,9 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Illinois jail roster aggregator, Rochester Arrests and Warrants
-URL: https://illinoisjailroster.com/police/rochester-arrests-and-warrants/
-Capture date: December 9, 2026
-Method: browser text fetch, page crawled 2026-12-10 02:51 UTC per fetch tool
-
-Passage relied on by the lane:
-There are 3 registered sex offenders in the Village of Rochester as of June 2018. The ratio of residents to the number of sex offenders is 1,222 to 1.
-Context on the same page: the crime index in Rochester, Illinois as of 2016 was 47.4 crimes per 100,000 residents.

@@ -1,9 +1,0 @@
-# Lane G evidence: county compensation report line, December 9, 2026
-
-Source: Sangamon County, Employee Total Compensation Report, as of December 1, 2025, prepared by the Auditor's Office (Andy Goleman, County Auditor), published at sangamonil.gov under 5 ILCS 120/7.3.
-URL: https://sangamonil.gov/Portals/0/Departments/Auditor/Docs/Total-Compensation-Report.pdf
-
-Line read directly in the report:
-Employee Number 6591, Henton, Andrew, Total Compensation $123,015.97
-
-The detail version of the same report (Total-Compensation-Report-Detail.pdf) carries the same employee with rate, salary, vacation, sick, health insurance, and clothing allowance columns. The summary line above is the figure quoted in the Lane G deliverable.

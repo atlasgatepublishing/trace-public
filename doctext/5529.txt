@@ -1,9 +1,0 @@
-Capture note, Sublane A, Round 7. Fetched 2026-12-09 (browser.open, page crawled 2026-12-10 02:47 UTC).
-URL: https://www.ownerly.com/il/rochester/camelot-dr-home-details
-Source: Ownerly, a commercial property aggregator. Label: alleged in a source, unverified.
-
-Entry as fetched:
-"71 Camelot Dr, Rochester, IL 62563. Last Sale Price: $134.4K. Property Taxes: $2.7K/yr. Parcel Number: 23-16.0-229-012."
-The page gives no last sale date for this address and names no owner.
-
-DISCREPANCY FLAGGED: the parcel number Ownerly prints for 71 Camelot Dr, 23-16.0-229-012, does not match the parcel number in the parent tasking for the same address from the Dec. 9, 2026 live county tax and parcel pass, 24-30.0-151-003, held by HENTON WILLIAM F. A second aggregator check gave the same kind of mismatch on the other parcel: Ownerly's Jett Road page (https://www.ownerly.com/il/rochester/jett-rd-home-details, seen in search results 2026-12-09) printed parcel 31-06.0-400-010 for a listing shown as 7501 Jett Rd, against the parent tasking parcel 24-30.0-204-006 for HENTON NICOLE at 7501 Jett Rd. Ownerly is not treated as reliable on parcel numbers in this sublane. The county portal is the authoritative source and is a browser route, listed in the report.

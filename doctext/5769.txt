@@ -1,9 +1,0 @@
-CAPTURE RECORD
-Source: Bureau of Justice Assistance, Fact Sheet: Prosecuting Cold Cases Using DNA, NCJ 308786, April 2024
-URL: https://bja.ojp.gov/doc/archive_fs-prosecuting-cold-cases-using-dna_4-2024.pdf
-Captured: December 9, 2026 (CST), by text fetch of the page as published. Verbatim excerpts below; ellipses mark omissions.
-
-"Designed to aid prosecutors, the Prosecuting Cold Cases Using DNA Program provides funding to support agencies in the resolution of violent cold case crimes."
-Program Funding & Awards: FY 2019: 2 awards, $970,239. FY 2020: 10, $4,700,000. FY 2021: 13, $6,955,000. FY 2022: 15, $7,500,000. FY 2023: 15, $7,998,000.
-Program Accomplishments: "78 suspects who were initially unknown, are now identified. 19 cases have resulted in convictions. 30 suspects were identified via forensic genetic genealogy work. 46 cases have been charged and/or indicted. 78 cold cases have been resolved/closed."
-Program Requirements: "A prosecutorial body must be a fully engaged project partner. Suspects' DNA profiles have already been generated (can be known or unknown suspects). Utilization of Forensic Genetic Genealogy must follow the DOJ Interim Policy Forensic Genetic Genealogical DNA Analysis and Searching."

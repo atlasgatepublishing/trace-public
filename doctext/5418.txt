@@ -1,6 +1,0 @@
-Capture date: 2026-12-09
-Platform: Wikipedia (Topix background cited by lane as company profile type source)
-URL: https://en.wikipedia.org/wiki/Topix_(website)
-HTTP status (curl): 429
-Saved file: topix-shutdown-wikipedia.html (3597 bytes)
-Method: curl saved page copy (HTML source as returned)

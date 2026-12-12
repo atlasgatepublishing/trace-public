@@ -1,7 +1,0 @@
-NOTE BASED FLAG: Lane CH, Round 12, December 9, 2026
-
-The 20 queries in the lane report were run with browser.search, the only search tool available to this lane. Search result pages cannot be captured as page evidence through the available tooling, so no screenshot or page capture of any search session exists in this evidence folder, and none was faked. The report's query log records, for every query, the exact query string, the rank, title, URL, snippet substance, and date shown for every relevant result, so each search can be rerun and checked.
-
-The five sources this lane actually opened and read in full are captured as evidence files 01 to 05 in this folder. Every other source named in the report was already held from Rounds 1 to 10 and was not recaptured here.
-
-ENGINE LIMIT, stated plainly: browser.search is a single opaque backend. It does not identify itself as Bing, DuckDuckGo, Brave, Mojeek, Yandex, or Google, and this lane has no tool that queries any of those engines separately. browser.open fetches page text only from URLs returned by a tool or supplied in the task; constructing a search engine results URL would be inventing a URL, which this lane did not do. The named engines are therefore logged in the report as NOT ACTUALLY QUERIED, with the proxy work that was done instead described engine by engine.

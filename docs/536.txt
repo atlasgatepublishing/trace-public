@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Housecreep, 6 Willimantic, Rochester, IL
-Source URL: https://www.housecreep.com/ee/6-willimantic-rochester-il-62563-us
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Page carries the Crime Stoppers text for July 25 and July 29, 2013 and an external link to https://www.sj-r.com/story/news/crime/2014/08/04/police-pursuing-leads-in-rochester/36740671007/ with the opening line that the Sangamon County Sheriff's Office says it has developed people of interest in the mysterious death of 78 year old Norma Lipskis, found dead in her Rochester home the previous July. Supports lane Section 2A, item 3, headline, date and opening lines only. Full text: note based, pulls P1 and P3.

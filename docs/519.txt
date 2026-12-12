@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Illinois Press Association membership directory
-Source URL: https://illinoispress.org/Portals/1/RegularMembership-8_14_25.pdf
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Directory lines returned in search: Rochester Times, www.southcountypublications.com, NonDaily, Rochester. Riverton Register, www.southcountypublications.com, NonDaily, Riverton. Auburn Citizen and Chatham Clarion listed the same way with the same publisher website. An older edition was also returned at http://www.illinoispress.org/Portals/1/Member%20Newspapers%2011_13_17.pdf . Supports lane Sections 1A and 1C.

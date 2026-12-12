@@ -1,6 +1,0 @@
-NOT CAPTURED, December 9, 2026, Lane S evidence pass
-
-Source: State Journal Register, Police pursuing leads in Rochester, August 4, 2014
-Source URL: https://www.sj-r.com/story/news/crime/2014/08/04/police-pursuing-leads-in-rochester/36740671007/
-Attempts on December 9, 2026: direct download returned HTTP 402 with a 254 byte Access Restricted page, saved in this folder as file 06b-sjr-2014-08-04-direct-download-attempt-restricted.html. Text fetch in every round, including this investigation's earlier lanes, has returned only the headline and opening lines. No live browser session is available to this pass.
-Status: NOT CAPTURED. The finding in the lane file that rests on this source is limited to what the lane already states: the lane does not rely on the article's full text for any weekend fact, and Section 7, item 6 already lists the full article as a blocked route needing a live browser visit, a NewsBank or library copy, or microfilm. Any use of its headline and opening lines remains note based for now, for the reason stated here.

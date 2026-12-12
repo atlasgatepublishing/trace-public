@@ -1,6 +1,0 @@
-Capture date: 2026-12-09 (America/Chicago)
-Platform: WCIA
-URL: https://www.wcia.com/news/sangamon-county/sangamon-co-sheriffs-lieutenant-pleads-not-guilty-to-hitting-pedestrian-in-squad-car/
-Method: Public web search capture on 2026-12-09. The curl saved copy in this folder returned HTTP 403 (bot block page, 6,516 bytes), and a text fetch attempt was rate limited upstream, so no usable full page copy was obtained by this lane.
-Verified in the search capture: article headed Sangamon Co. Sheriff's Lieutenant pleads not guilty to hitting pedestrian in squad car, published 2026-10-16, reporting a not guilty plea, a ticket for failing to yield to a pedestrian, the September 24, 2026 incident, and a January return court date. No reader comment text was present in the search capture.
-Status: PARTIAL. The article existence and its reporting are search captured; its comment section, if any, is NOTE BASED.

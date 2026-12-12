@@ -1,2 +1,0 @@
-ERROR HTTP Error 503: Service Unavailable
-https://web.archive.org/cdx/search/cdx?url=rochesterilpolice.com/crime-stats*&fl=timestamp,original,statuscode,mimetype,digest

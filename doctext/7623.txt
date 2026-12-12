@@ -1,8 +1,0 @@
-# Round 12 Capture Standard, Coordinator Implementation Note
-
-Terry's direct order, December 9, 2026, received mid round: nothing counts as evidence unless it is held as the document itself or as a full page capture (PDF print or full screenshot with capture date and URL). Any source obtained by text fetch is flagged TEXT ONLY, NOT CAPTURED, with the exact URL, and enters the recapture worklist. A text fetch record is never presented as proof of anything. Where downloads or captures are blocked, the lane records the source, the URL, and the block, and moves on.
-
-Application:
-- Lanes CG, CI, and CL were still running when the order arrived; the standard was sent to each of them as a binding mid round instruction on December 9, 2026, with instructions to apply it retroactively to material already gathered and to add a TEXT ONLY, NOT CAPTURED register to their lane reports.
-- Lanes CF, CH, CJ, and CK had already completed. Their outputs are compiled under this standard at the coordinator level: during compilation, every source in those lanes that rests on a text fetch rather than a held document or full capture is entered in the round addendum's consolidated TEXT ONLY, NOT CAPTURED list with its exact URL, and any finding language resting on a text fetch is downgraded accordingly in the addendum. Connector exports and files saved as themselves (Lane CF's CLI captures and XML exports, Lane CJ's saved PDFs, Lane CK's saved evidence files) count as held documents; page text read through a fetch does not.
-- The consolidated TEXT ONLY list in round-12-master-addendum.md is the recapture worklist for the next pass.

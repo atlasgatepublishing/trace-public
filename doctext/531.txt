@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: GenealogyBank, State Journal Register (Springfield, Illinois) Newspaper Archives page
-Source URL: https://www.genealogybank.com/explore/newspapers/all/usa/illinois/springfield/state-journal-register
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Page heading returned in search: State Journal Register (Springfield, Illinois) Newspaper Archives (1974 to 2018). GenealogyBank title list lines also returned: Springfield, State Journal Register, 07/01/1974 to 12/31/2018, Newspaper Archives. Supports lane Sections 1E and 2B. Article level search sits behind subscription: see note based entry in the index.

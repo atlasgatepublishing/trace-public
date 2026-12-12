@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Gaebler advertising directory, Rochester Times entry
-Source URL: https://www.gaebler.com/Rochester+Times-IL-Newspaper-Advertising-Costs++563
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Rochester Times is a weekly newspaper serving the Springfield, Decatur, IL area, weekly circulation approximately 925, parent company South County Publications, 110 N 5th St, Auburn, IL 62615, phone (217) 438-6155. Supports lane Section 1B circulation and address, labeled Reported in the lane.

@@ -1,7 +1,0 @@
-Capture date: 2026-12-09 (America/Chicago)
-Platform: Legacy.com, State Journal Register obituary
-URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824
-Method: Public web fetch (browser.open text fetch, page crawled within minutes of capture) on 2026-12-09. This note records what the fetched page contained. The companion HTML saved copy in this folder, where present, is the curl saved page copy.
-
-Verified on the fetched page:
-Obituary text and Memories and Condolences section showing 11 Entries, dated July 30 and 31, 2013, with named entries for Deborah and Wayne Heitmann, Malou McQuillan, Conne Wagner, Tracey Gragg, Mel and Pat Creviston, Amy McBride, Susan Irwin, Robert and Carol Welch, Mary and Ron Carter, one entry with no name displayed in the fetch, and Bill Jackson. Entry dates and poster names match the guest book items harvested in the lane files. The curl HTML copy in this folder returned HTTP 403 (bot block page), so this fetch text capture is the usable capture for this source.

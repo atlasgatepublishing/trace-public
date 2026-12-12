@@ -1,8 +1,0 @@
-CAPTURE RECORD
-Source: FBI, Rapid DNA Analysis FAQ (ucr.fbi.gov)
-URL: https://ucr.fbi.gov/lab/biometric-analysis/codis/rapid-dna-analysis
-Captured: December 9, 2026 (CST), by text fetch of the page as published. Verbatim excerpts below; ellipses mark omissions.
-
-"Q: Can a Rapid DNA instrument/system be used by an accredited forensic laboratory to develop DNA profiles from crime scene (forensic) samples for upload to CODIS and NDIS? A: No, the analysis of crime scene (forensic) samples by a Rapid DNA instrument/system would not be compliant with the FBI Director's Quality Assurance Standards for Forensic DNA Testing Laboratories... Forensic DNA records that are not compliant with the FBI's QAS are not permitted to be searched in or uploaded to CODIS."
-"No Rapid DNA system has been approved for use in a law enforcement booking station or agency." (page as crawled; the FBI's April 10, 2024 Guide to All Things Rapid DNA states the same operative limit for CODIS purposes: "Rapid DNA is not currently approved for use on crime scene samples for enrollment and/or search in CODIS... Rapid DNA requires more sample than conventional laboratory processing.")
-Congressional Research Service, R41800 (updated January 29, 2021): "The Rapid DNA Act of 2017 (Rapid DNA Act, P.L. 115-50) authorized the FBI to 'issue standards and procedures for the use of Rapid DNA instruments and resulting DNA analyses.'... Rapid DNA instruments are not authorized for use in processing crime scene DNA evidence... such instruments destroy, or consume, the evidence they analyze. As a result, a crime scene sample analyzed by a Rapid DNA instrument cannot be retested."

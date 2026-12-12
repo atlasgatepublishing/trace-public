@@ -1,6 +1,0 @@
-Capture date: 2026-12-09
-Platform: Legacy.com / State Journal Register obituary
-URL: https://www.legacy.com/us/obituaries/sj-r/name/norma-lipskis-obituary?id=18358312&fhid=24824
-HTTP status (curl): 403000
-Saved file: legacy-lipskis-obituary-guestbook.html (1922 bytes)
-Method: curl saved page copy (HTML source as returned)

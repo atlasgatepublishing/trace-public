@@ -1,6 +1,0 @@
-Verification record, Lane J, Round 14. The register row described this Lane CL CDX file as a 504 error page or an unfinished pull. On disk this pass the file is a complete Wayback CDX pull.
-File: round-12-back-rooms/lane-cl-metadata-document-back-rooms/evidence/cdx-wcia.com.txt
-Bytes: 184621474
-SHA256: dd97e9ccfd596a34264e59f1c352c6bd800ba453c829aaf5b2eea540f53dcb72
-First line: 19981206043732 http://www.wcia.com:80/ 200 text/html ZKKJCLNQP2ROKZPBPKBRX6XWMWIWQQYW
-The 160 byte 504 page the register described is the separate file cdx-sj-r.com.INVALID-first-attempt.txt in the same folder (for sj-r.com).

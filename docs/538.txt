@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Vanderbilt Television News Archive scope, university library guide and Vanderbilt collection guide
-Source URL: https://www.libraries.rutgers.edu/databases/tv-newsearch
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Guide line returned in search: the archive focus is national evening news broadcasts, and local news programs and news magazine programs are not included. Vanderbilt's own collection guide, returned in search at researchguides.library.vanderbilt.edu, states the core is daily national evening news programs, with local Nashville stations added only starting February 2025. Supports lane Section 3C.

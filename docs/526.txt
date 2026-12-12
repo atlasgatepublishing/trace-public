@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Lincoln Library, Sangamon Valley Collection page
-Source URL: https://www.lincolnlibrary.info/learn/sangamon-valley-collection
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-The Sangamon Valley Collection, located on the third floor of Lincoln Library, 326 S. 7th St., Springfield, IL 62701, phone (217) 753-4900 ext. 5634, is a non circulating collection. SVC hours: Monday, Tuesday, Thursday, Friday, Saturday 10 a.m. to 5 p.m., Wednesday 10 a.m. to 8 p.m., Sunday closed. Supports lane Sections 1D, 1E and 5.

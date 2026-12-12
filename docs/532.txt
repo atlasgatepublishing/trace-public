@@ -1,8 +1,0 @@
-TEXT CAPTURE (not a screenshot)
-Source: Illinois BidBuy, ALPLM NewsBank annual subscription purchase order (ALPL contract record)
-Source URL: https://www.bidbuy.illinois.gov/bso/external/purchaseorder/poSummary.sda?docId=27-506ALPLM-ALPLM-P-98642&releaseNbr=0&external=true&parentUrl=close
-Capture date: December 9, 2026
-Method: Text capture. Not a screenshot. Text returned by web search in this evidence capture session on December 9, 2026. A direct page fetch attempt in this session was rate limited (429), so no page fetch beyond the returned search text is claimed for this file. Key lines are recorded briefly below, in paraphrase except for short quoted phrases.
-
-Captured content, key lines:
-Purchase Order 27-506ALPLM-ALPLM-P-98642. Organization: Abraham Lincoln Presidential Library and Museum. Vendor: NewsBank, inc. Actual Contract End Date June 30, 2027. Item: Annual Illinois Newspaper Archive Subscription and Customized Digital Collection, includes Springfield State Journal Register, and a customized collection including State Journal Register (IL) Historical 1848 to 1985 and State Journal Register (IL) Collection. Supports lane Section 1E: ALPL holds a NewsBank subscription through June 30, 2027, and the historical collection ends in 1985, so it does not reach 2013.

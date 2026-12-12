@@ -1,7 +1,0 @@
-Archive.today check, Lane CI, December 9, 2026 (CST).
-Route: https://archive.ph/newest/<target URL>, fetched directly.
-Targets checked:
-1. https://castbox.fm/channel/id5712429
-2. https://reason.fm/podcast/notorious-escapades/
-3. https://podcasters.spotify.com/pod/show/notoriousescapades/episodes/55-Norma-Lipskis-e2uakoh
-Result for each: the archive.ph response (HTTP 200, about 59 KB) was the service's own lookup page and contained no snapshot link (no archive.ph/<snapshot id> URL) for the target. Scoped negative: no archive.today capture of these three pages was located on this route on this date. This file is the lane's record of the check; it is not a capture of any target page.
