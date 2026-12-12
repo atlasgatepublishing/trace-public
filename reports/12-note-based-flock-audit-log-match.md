@@ -1,0 +1,9 @@
+NOTE BASED. No capture file exists for the underlying audit logs, and no screenshot was made.
+Capture note date: December 9, 2026 (CST)
+Grade warning, stated first as the task requires: this item is alleged in a source at the lowest grade used in the lane. Nothing in this note treats the Flock operator match as a finding.
+Source behind the note: Have I Been Flocked, operator detail page for A. Hen, Sangamon County IL SO.
+Source URL: https://haveibeenflocked.com/pd/5435-sangamon-county-il-so/operator/KLj2trpu
+What the search returned text for that page showed on December 9, 2026: a heading Andrew Henton, 95% Possible match, Operator at Sangamon County IL SO, Original name in audit logs: A. Hen, and the site's own words, This name was automatically matched to employment records. This is probabilistic matching and should be verified independently. Statistics shown included Total Searches 333, and an activity period of Jun 6, 2024 to Aug 22, 2025. The operators list page that feeds this note was captured as a text capture in file 09 of this folder.
+Reason note based: the operator detail page is script driven and, in the lane's own text fetch, rendered only its header. The underlying Flock Safety audit logs were not read by the lane or by this capture pass, and the logs themselves are held by the Sheriff's Office. The name match is the site's automated and probabilistic guess, not a record.
+Exact steps that would capture it: one, open the site's operator page in a live browser and screenshot the full rendered page, including its match warning. Two, obtain the Sheriff's Office Flock audit logs by records request and check the operator entry A. Hen against them, and establish what the count of 333 represents.
+Finding affected: Task 6, item 5, and master question 4 in the lane. Both stay at alleged in a source until the audit logs themselves are read.
