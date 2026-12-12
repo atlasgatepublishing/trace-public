@@ -1,16 +1,25 @@
-/* TRACE public build. A static workstation: the frame, the sign in, and
+/* The system named by SYS_NAME / SYS_FULL below, public build. A static
+   workstation: the frame, the sign in, and
    every screen render in the visitor's browser from the public export.
    Accounts live in this browser (see the limits stated on the admin
    screen); the records themselves are public paper and are never gated
    by the sign in, which changes presentation and identity only. */
 "use strict";
 
+/* The system name lives here and only here in this file: every masthead,
+   title, notice, footer and reference string below is built from these
+   two constants, so a rename is a two line change. (index.html carries
+   the same two strings in its <title> and loading line.) */
+const SYS_NAME = "TRACE";
+const SYS_FULL = "Tracking and Records Archive for Cold Evidence";
+const SYS_TITLE = SYS_NAME + ": " + SYS_FULL;
+
 const INTAKE = "tips@atlasgatepublishing.com";
-const NOTICE = "This tool is TRACE, Tracking and Records Archive for Cold Evidence, " +
+const NOTICE = "This tool is " + SYS_NAME + ", " + SYS_FULL + ", " +
   "published by Atlas Gate Publishing. Its records are public records, " +
   "published by the agencies named on them and by Atlas Gate Publishing. " +
   "Case tips belong to Crime Stoppers, not to this tool.";
-const FOOTER = "TRACE: Tracking and Records Archive for Cold Evidence · Atlas Gate Publishing. " +
+const FOOTER = SYS_TITLE + " · Atlas Gate Publishing. " +
   "Records are public records, published by the agencies named on them. " +
   "Street addresses of private residences are withheld in this build. Case tips belong to Crime Stoppers.";
 const IDLE_LIMIT_MS = 30 * 60 * 1000;
@@ -101,18 +110,19 @@ function shell(body, title, active) {
     ["#/cases", "Illinois Case Index"], ["#/opened", "Opened Investigations"],
     ["#/records", "Records Library"], ["#/shelf", "Your Shelf"]];
   if (u && u.admin) nav.push(["#/admin", "Administration"]);
-  const links = u ? nav.map(([h, t]) =>
-    `<a href="${h}" class="${active === h ? "act" : ""}">${t}</a>`).join("") : "";
+  const links = nav.map(([h, t]) =>
+    `<a href="${h}" class="${active === h ? "act" : ""}">${t}</a>`).join("");
   const who = u
     ? `<span class="who">${u.picture ? `<img class="avatar" src="${u.picture}" alt="">` : ""}${esc(u.name || u.username)}${u.admin ? " · administrator" : ""} · <a href="#/signout">Sign out</a></span>`
     : `<span class="who"><a href="#/signin">Sign in</a> · <a href="#/create">Create an account</a></span>`;
-  document.title = (title ? title + " · " : "") + "TRACE: Tracking and Records Archive for Cold Evidence";
+  document.title = (title ? title + " · " : "") + SYS_TITLE;
   document.getElementById("app").innerHTML = `
-<header class="sysbar"><div class="brand">TRACE</div>
-<div class="sub">Tracking and Records Archive for Cold Evidence</div>
-<div class="phase">PUBLIC BUILD</div>${who}</header>
+<header class="sysbar"><div class="brand">${SYS_NAME}</div>
+<div class="sub">${SYS_FULL}</div>
+<div class="phase">PUBLIC BUILD</div>
+<div class="statusline">SYSTEM STATUS: RECORDS OPEN · NO SIGN IN REQUIRED FOR RECORDS · SIGN IN GOVERNS YOUR SHELF AND ADMINISTRATION ONLY</div>${who}</header>
 <nav class="main">${links}</nav>
-<main>${body}</main>
+<main class="wrap">${body}</main>
 <footer>${esc(FOOTER)}</footer>`;
   window.scrollTo(0, 0);
 }
@@ -149,7 +159,7 @@ hold; the index carries the names as the sources published them.</p></div>`;
 /* ------------------------------------------------ auth screens */
 function pageSignin1(err) {
   shell(`<div class="card" style="max-width:520px;margin:30px auto">
-<h2>Sign in <span class="n">TRACE public build</span></h2>
+<h2>Sign in <span class="n">${SYS_NAME} public build</span></h2>
 ${err ? `<div class="err">${esc(err)}</div>` : ""}
 <form id="f-signin1"><label>Username<br>
 <input type="text" id="in-user" size="34" autocomplete="username"></label>
@@ -298,10 +308,14 @@ writes only into the private side of the system. It never enters the public buil
 
 /* ------------------------------------------------ workstation pages */
 async function pageHome() {
-  const u = currentUser(); if (!u) return pageSignin1();
+  const u = currentUser();
   const meta = (await loadMeta()).meta;
   let newHtml;
-  if (u.prev_login_at) {
+  if (!u) {
+    newHtml = "<p><b>Records open:</b> every case, record, and document in this public build opens " +
+      "without an account. Signing in adds a name in the system and a shelf for your submissions; " +
+      "it changes nothing about access.</p>";
+  } else if (u.prev_login_at) {
     const changes = await loadChanges();
     const n = changes.filter(c => c.detected_at > u.prev_login_at).length;
     newHtml = `<p><b>New since your last visit</b> (${esc(u.prev_login_at.slice(0, 10))}): ` +
@@ -309,7 +323,7 @@ async function pageHome() {
   } else {
     newHtml = "<p><b>New since your last visit:</b> this is your first visit under this name, so the shelf starts here.</p>";
   }
-  shell(`<div class="card"><h2>Workstation home <span class="n">signed in as ${esc(u.username)}</span></h2>
+  shell(`<div class="card"><h2>Workstation home <span class="n">${u ? "signed in as " + esc(u.username) : "public build: records open, no sign in required"}</span></h2>
 <form class="inline" id="f-home-search" style="margin-bottom:14px">
 <input type="text" id="h-q" size="52" placeholder="Search by name: the front door">
 <button type="submit">Search by name</button></form>
@@ -317,7 +331,10 @@ async function pageHome() {
 <a class="countbox" href="#/cases"><div class="n">${Number(meta.agency_cases).toLocaleString()}</div><div class="k">Illinois case index (agency layer)</div></a>
 <a class="countbox" href="#/opened"><div class="n">${meta.opened_cases}</div><div class="k">Opened investigations</div></a>
 <a class="countbox" href="#/records"><div class="n">${Number(meta.opened_documents).toLocaleString()}</div><div class="k">Records Library (released records)</div></a>
-<a class="countbox" href="#/shelf"><div class="n">${mySubs().length}</div><div class="k">Submission references on your shelf</div></a></div>
+<a class="countbox" href="#/shelf"><div class="n">${mySubs().length}</div><div class="k">Submission references on your shelf</div></a>
+<a class="countbox" href="#/opened/lipskis-2013"><div class="n">1</div><div class="k">Opened case file: Lipskis, 2013</div></a>
+<a class="countbox" href="#/opened/lipskis-2013/evidence"><div class="n">3</div><div class="k">Evidence log: opened case</div></a>
+<a class="countbox" href="#/opened/lipskis-2013/documents"><div class="n">${Number(meta.opened_documents).toLocaleString()}</div><div class="k">Documents register: opened case</div></a></div>
 ${newHtml}</div>
 <div class="card"><h2>How this tool works</h2>
 <p>Every Illinois case here carries the agency layer: what the public systems publish, in their
@@ -358,7 +375,6 @@ function miniOpenedPerson(e) {
 let openedSlug = "lipskis-2013";
 
 async function pageSearch(q, mode) {
-  const u = currentUser(); if (!u) return pageSignin1();
   mode = mode || "name";
   let results = "";
   if (q) {
@@ -385,7 +401,6 @@ async function pageSearch(q, mode) {
 }
 
 async function pageCases(source, page) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const data = await loadIndex();
   page = page || 1;
   let rows = data.index.filter(e => e.shard >= 0 && (!source || e.s === source));
@@ -407,7 +422,6 @@ ${blocks}</div>`, "Illinois Case Index", "#/cases");
 }
 
 async function pageAgencyCase(key) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const idx = (await loadIndex()).index;
   const e = idx.find(x => x.k === key && x.shard >= 0);
   if (!e) return shell(`<div class="card"><h2>Case not found</h2><p>No agency listing under that key in this build.</p></div>`, "Case");
@@ -470,8 +484,44 @@ ${p.name_variants ? `<div class="variants">Also in the record as: ${esc(p.name_v
 <div class="classline">${esc(p.role || "Person")}</div><div class="strip">${strip}</div></div></div></div>`;
 }
 
+
+/* -------------------------------------------- case header block */
+function caseBar(c) {
+  const cells = [["Case", c.name], ["Case number (agency)", c.agency_case_number || "None in the public record"],
+    ["System file", c.slug], ["Status", c.case_status_vocab || c.status || "Not stated in the record"],
+    ["Primary agency", c.first_agency || "Not stated in the record"],
+    ["Classification", c.case_type_vocab || "Not stated in the record"]]
+    .map(([k, v]) => `<div class="cbcell"><div class="k">${esc(k)}</div><div class="v mono">${esc(v)}</div></div>`).join("");
+  return `<div class="casebar">${cells}</div>
+<div class="caution">CAUTION: A status, title, or entry in a record is an operational entry in that record. It is not a finding of guilt or innocence, and no entry on this screen states one.</div>`;
+}
+
+/* -------------------------------------------- evidence matching */
+const EV_STOP = new Set(["evidence","submitted","submit","scene","the","and","for","with","from",
+  "items","item","itemized","examination","record","records","this","that","shown"]);
+const EV_SYN = { photographs: ["photo"], photograph: ["photo"], photos: ["photo"],
+  autopsy: ["coroner", "inquest"], coroner: ["autopsy", "inquest"] };
+function evidenceTerms(e) {
+  const raw = ((e.name || "") + " " + (e.item_type || "")).toLowerCase()
+    .split(/[^a-z0-9]+/).filter(Boolean);
+  const terms = [];
+  for (const t of raw) {
+    if (EV_STOP.has(t)) continue;
+    if (t.length < 3) continue;
+    if (t.length < 4 && t !== "fbi") continue;
+    if (!terms.includes(t)) terms.push(t);
+    for (const syn of (EV_SYN[t] || [])) if (!terms.includes(syn)) terms.push(syn);
+  }
+  return terms;
+}
+function evidenceMatches(e, docs) {
+  const terms = evidenceTerms(e);
+  const hay = d => ((d.rel_path || "") + " " + (d.title || "") + " " +
+    (d.source_url || "") + " " + (d.kind || "")).toLowerCase();
+  return { terms, matches: docs.filter(d => terms.some(t => hay(d).includes(t))) };
+}
+
 async function pageOpenedList() {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened();
   const c = o.case;
   const v = o.persons.find(p => p.role === "Victim");
@@ -483,7 +533,6 @@ async function pageOpenedList() {
 }
 
 async function pageOpenedCase(slug) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened(); const c = o.case;
   const victims = o.persons.filter(p => p.role === "Victim");
   const headers = victims.map(p => personHeader(o, p)).join("");
@@ -497,7 +546,7 @@ async function pageOpenedCase(slug) {
     `<tr><td class="mono">${r.factor_no}</td><td>${esc(r.factor_group || "")}</td>
 <td>${esc(r.factor_text || "")}</td><td>${esc((r.answer || "Not scored").slice(0, 200))}</td>
 <td>${chip(r.answer_label)}</td></tr>`).join("");
-  shell(`${tabsHtml(slug, "")}${headers}
+  shell(`${tabsHtml(slug, "")}${caseBar(c)}${headers}
 <div class="card"><h2>Case Administration</h2><div class="kv">
 ${kv("Case status", c.case_status_vocab || c.status)}
 ${kv("Primary investigating agency", c.first_agency)}
@@ -515,7 +564,6 @@ ${submissionSection(c.name)}`, c.name, "#/opened");
 }
 
 async function pageOpenedPersons(slug) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened();
   const blocks = o.persons.map(p =>
     `<div class="mini"><div><a class="nm" href="#/opened/${slug}/person/${encodeURIComponent(p.key.split("|").pop())}">${esc(p.name)}</a>
@@ -526,7 +574,6 @@ async function pageOpenedPersons(slug) {
 }
 
 async function pageOpenedPerson(slug, pnum) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened();
   const p = o.persons.find(x => x.key === slug + "|" + pnum);
   if (!p) return shell(`<div class="card"><h2>Person not found</h2></div>`, "Person");
@@ -541,6 +588,7 @@ async function pageOpenedPerson(slug, pnum) {
 <span class="mut">${esc(ph.credit_line || "")} · captured ${esc((ph.capture_date || "").slice(0, 10))}</span><br>
 <a href="photos/${esc(ph.image_file.split("/").pop())}" download>Download this photograph</a></p>`).join("");
   shell(`${tabsHtml(slug, "/persons")}${personHeader(o, p)}
+<div class="caution">CAUTION: A status or title in a record is an operational entry in that record. It does not in itself state any degree of guilt or innocence.</div>
 <div class="card"><h2>Person record <span class="n">the public facts and the locality; street addresses of private residences and of living persons are withheld, and the withheld fields do not exist in this build</span></h2>
 <div class="sect">Standing</div><div class="kv">
 ${kv("Role", p.role)}${kv("Status", p.status)}${kv("Locality", p.locality)}
@@ -582,19 +630,25 @@ function docRow(slug, d) {
 <td>${esc(d.title || "")}</td><td>${dl}</td></tr>`;
 }
 
-async function pageOpenedSimple(slug, which) {
-  const u = currentUser(); if (!u) return pageSignin1();
+async function pageOpenedSimple(slug, which, evKey) {
   const o = await loadOpened(); const c = o.case;
-  let inner = "";
+  let inner = ""; let evDocs = null;
   if (which === "evidence") {
-    const trs = o.evidence.map(e =>
-      `<tr><td class="mono">${esc(e.item_key)}</td><td><b>${esc(e.name)}</b><br><span class="mut">${esc(e.item_type || "")}</span></td>
+    const trs = o.evidence.map(e => {
+      const m = evidenceMatches(e, o.documents);
+      const link = m.matches.length
+        ? `<a href="#/opened/${slug}/documents?ev=${encodeURIComponent(e.item_key)}">Open the register: ${m.matches.length.toLocaleString()} record(s) naming ${esc(m.terms.join(", "))}</a>`
+        : `<span class="gap">No file carried in this build names this item, and the item itself is not held.</span><br><a href="#/opened/${slug}/documents?ev=${encodeURIComponent(e.item_key)}">Open the register anyway</a>`;
+      return `<tr><td class="mono">${esc(e.item_key)}</td><td><b>${esc(e.name)}</b><br><span class="mut">${esc(e.item_type || "")}</span></td>
 <td>${esc(e.what_record_says || "")}</td><td>${esc(e.collected_by || "Not stated")}</td>
 <td>${esc(e.testing_shown || "")}</td><td><b>${esc(e.status_ladder || "Not stated in the record")}</b><br><span class="mut">${esc(e.status_detail || "")}</span></td>
-<td>${esc(e.custody_disposition || "Not stated in the record")}</td></tr>`).join("");
-    inner = `<h2>Evidence log <span class="n">the public record's inventory only; the agency's own log is not public</span></h2>
-<table><tr><th>Item</th><th>Name</th><th>What the record says</th><th>Collected by</th><th>Testing shown</th><th>Status</th><th>Custody and disposition</th></tr>${trs}</table>
-<p class="mut">The released files behind this case stand in the <a href="#/opened/${slug}/documents">documents register</a>; every file the build carries downloads free from its own screen.</p>`;
+<td>${esc(e.custody_disposition || "Not stated in the record")}</td>
+<td>${esc(e.metadata_gap || "Not stated in the record")}</td>
+<td>${link}</td></tr>`;
+    }).join("");
+    inner = `<h2>Evidence log <span class="n">the public record's inventory only; the agency's own evidence and property log is not public</span></h2>
+<table><tr><th>Item</th><th>Name</th><th>What the record says</th><th>Collected by</th><th>Testing shown</th><th>Status</th><th>Custody and disposition</th><th>Gap</th><th>Records</th></tr>${trs}</table>
+<p class="mut">Each item links into the <a href="#/opened/${slug}/documents">documents register</a> filtered to the records whose file, title, or source names it. Every file the build carries downloads free from its own screen in the register.</p>`;
   } else if (which === "leads") {
     const trs = o.leads.map(l =>
       `<tr><td class="mono">${esc(l.lead_number)}</td><td>${esc(l.substance || "")}</td>
@@ -618,7 +672,21 @@ async function pageOpenedSimple(slug, which) {
     inner = `<h2>Link view <span class="n">a comparison that found nothing is a row with basis No: a documented negative is a result</span></h2>
 <table><tr><th>Compared case or set</th><th>Agency</th><th>Linkage basis</th><th>Route and result</th><th>Label</th></tr>${trs}</table>`;
   } else if (which === "documents") {
+    let evBanner = "";
+    if (evKey) {
+      const e = o.evidence.find(x => x.item_key === evKey);
+      if (e) {
+        const m = evidenceMatches(e, o.documents);
+        evBanner = `<div class="caution">REGISTER FILTERED TO EVIDENCE ITEM <span class="mono">${esc(e.item_key)}</span>: ${esc(e.name)}. ` +
+          (m.matches.length
+            ? `${m.matches.length.toLocaleString()} record(s) name ${esc(m.terms.join(", "))} in their file, title, or source. `
+            : `No file carried in this build names this item, and the item itself is not held; the full register stands below. `) +
+          `<a href="#/opened/${slug}/documents">Show the full register</a></div>`;
+        evDocs = m.matches.length ? m.matches : null;
+      }
+    }
     inner = `<h2>Documents register <span class="n">${o.documents.length.toLocaleString()} released records; open a row to read the document, or download it from the row</span></h2>
+${evBanner}
 <form class="inline" id="f-docfilter"><input type="text" id="d-q" size="46" placeholder="Filter by file, title, or source">
 <button type="submit">Filter</button></form>
 <p class="mut" id="d-count"></p>
@@ -643,7 +711,7 @@ async function pageOpenedSimple(slug, which) {
   shell(`${tabsHtml(slug, "/" + which)}<div class="card">${inner}</div>${submissionSection(c.name)}`,
     c.name, "#/opened");
   wireShelfButtons();
-  if (which === "documents") wireDocFilter(slug, o.documents);
+  if (which === "documents") wireDocFilter(slug, evDocs || o.documents);
 }
 
 function wireDocFilter(slug, docs) {
@@ -668,7 +736,6 @@ function wireDocFilter(slug, docs) {
 }
 
 async function pageOpenedDocument(slug, did) {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened();
   const d = o.documents.find(x => x.id === Number(did));
   if (!d) return shell(`<div class="card"><h2>Document not found</h2></div>`, "Document");
@@ -712,7 +779,6 @@ carried in this build. Its register entry and text layer stand here as the recor
 }
 
 async function pageRecords() {
-  const u = currentUser(); if (!u) return pageSignin1();
   const o = await loadOpened();
   shell(`<div class="card"><h2>Records Library <span class="n">the released records of opened investigations</span></h2>
 <form class="inline" id="f-docfilter"><input type="text" id="d-q" size="46" placeholder="Filter by file, title, or source">
@@ -758,7 +824,7 @@ function wireShelfButtons() {
     b.addEventListener("click", () => {
       const subs = mySubs();
       const year = new Date().getFullYear();
-      const ref = "TRACE-" + year + "-" + String(subs.length + 1).padStart(4, "0");
+      const ref = SYS_NAME + "-" + year + "-" + String(subs.length + 1).padStart(4, "0");
       subs.push({ reference_number: ref,
         kind: b.dataset.act === "shelf-doc" ? "document" : "listing matter",
         state: "Sent to intake, recorded on this shelf", received_at: new Date().toISOString() });
@@ -827,14 +893,14 @@ async function route() {
   const s = session();
   if (s && Date.now() - (s.last_activity || 0) > IDLE_LIMIT_MS) {
     saveSession(null);
-    return pageSignin1("This session ended after thirty minutes without activity. Nothing of the session is left on the screen.");
   }
   if (s) { s.last_activity = Date.now(); saveSession(s); }
   const [a, b, c, d] = parts;
   try {
-    if (!a || a === "signin") return pageSignin1();
+    if (!a) return await pageHome();
+    if (a === "signin") return pageSignin1();
     if (a === "create") return pageCreate();
-    if (a === "signout") { saveSession(null); return pageSignin1(); }
+    if (a === "signout") { saveSession(null); return await pageHome(); }
     if (a === "home") return await pageHome();
     if (a === "search") return await pageSearch(params.get("q") || "", params.get("mode") || "name");
     if (a === "cases") return await pageCases(params.get("source") || "", Number(params.get("page") || 1));
@@ -844,11 +910,11 @@ async function route() {
     if (a === "opened" && c === "persons" && !d) return await pageOpenedPersons(b);
     if (a === "opened" && c === "person") return await pageOpenedPerson(b, d);
     if (a === "opened" && c === "doc") return await pageOpenedDocument(b, d);
-    if (a === "opened" && c) return await pageOpenedSimple(b, c);
+    if (a === "opened" && c) return await pageOpenedSimple(b, c, params.get("ev") || "");
     if (a === "records") return await pageRecords();
     if (a === "shelf") return await pageShelf(params.get("ref") || "");
     if (a === "admin") return await pageAdmin();
-    return pageSignin1();
+    return await pageHome();
   } catch (err) {
     shell(`<div class="card"><h2>Something failed to load</h2><p class="err">${esc(err.message || String(err))}</p></div>`, "Error");
   }
